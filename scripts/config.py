@@ -88,3 +88,35 @@ CNN_FEEDS = [
     ("CNN", "https://news.google.com/rss/search?q=site:cnn.com+(Iran+OR+Israel+OR+%22Middle+East%22)+when:1d&hl=en-US&gl=US&ceid=US:en"),
 ]
 MAX_CNN = 8
+
+# اخبار سیاسی و جنگ (بخش جداگانه) — منابع معتبر
+POLITICS_FEEDS = [
+    ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml", "en"),
+    ("BBC Middle East", "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml", "en"),
+    ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml", "en"),
+    ("The Guardian", "https://www.theguardian.com/world/rss", "en"),
+    ("New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "en"),
+    ("New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml", "en"),
+    ("WSJ World", "https://feeds.content.dowjones.io/public/rss/RSSWorldNews", "en"),
+    ("France 24", "https://www.france24.com/en/rss", "en"),
+    ("NPR", "https://feeds.npr.org/1004/rss.xml", "en"),
+    ("Reuters", "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:reuters.com+(war+OR+military+OR+missile+OR+attack+OR+Iran+OR+Israel+OR+Ukraine+OR+Russia+OR+sanctions+OR+election+OR+ceasefire)+when:1d", "en"),
+    ("AP", "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:apnews.com+(war+OR+military+OR+missile+OR+attack+OR+Iran+OR+Israel+OR+Ukraine+OR+Russia+OR+sanctions+OR+election+OR+ceasefire)+when:1d", "en"),
+    ("Bloomberg", "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:bloomberg.com+(war+OR+military+OR+missile+OR+attack+OR+Iran+OR+Israel+OR+Ukraine+OR+Russia+OR+sanctions+OR+election+OR+ceasefire)+when:1d", "en"),
+    ("Iran International", "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=site:iranintl.com+when:1d", "en"),
+    ("BBC فارسی", "https://feeds.bbci.co.uk/persian/rss.xml", "fa"),
+]
+POL_KEYWORDS = {
+    "war": 5, "attack": 4, "strike": 4, "missile": 5, "military": 4, "troops": 3, "ceasefire": 4,
+    "peace talks": 4, "invasion": 4, "drone": 3, "nuclear": 4, "sanction": 4, "election": 3,
+    "president": 2, "minister": 2, "parliament": 2, "coup": 4, "protest": 3, "hostage": 3,
+    "iran": 5, "israel": 4, "gaza": 4, "ukraine": 4, "russia": 4, "china": 3, "taiwan": 3,
+    "hezbollah": 4, "houthi": 4, "hormuz": 5, "nato": 3, "security council": 3, "diplomat": 3,
+    "talks": 2, "putin": 3, "khamenei": 4, "irgc": 4, "killed": 3, "bomb": 4,
+    "جنگ": 5, "حمله": 4, "موشک": 5, "نظامی": 4, "آتش‌بس": 4, "مذاکره": 3, "تحریم": 4,
+    "انتخابات": 3, "هسته‌ای": 4, "اسرائیل": 4, "غزه": 4, "اوکراین": 4, "روسیه": 3, "سپاه": 4,
+}
+WAR_WORDS = ["war", "attack", "strike", "missile", "military", "troops", "invasion", "drone", "bomb",
+             "killed", "ceasefire", "hostage", "جنگ", "حمله", "موشک", "نظامی", "آتش‌بس"]
+MAX_POLITICS = 12
+MAX_PER_SOURCE = 3

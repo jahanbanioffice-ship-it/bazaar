@@ -81,7 +81,7 @@ def build(report, site_url=""):
         s += ["", "📰 <b>مهم‌ترین خبرها:</b>"] + [f"• {e(n.get('title_fa') or n['title'])}" for n in top]
     s += ["", "<b>بخش‌های این گزارش:</b>",
           "🟡 طلا  |  💵 دلار و تومان  |  🪙 سکه و طلای داخلی",
-          "🌍 بازارهای جهانی  |  📰 اخبار  |  📺 CNN  |  🧠 تحلیلگران"]
+          "🌍 بازارهای جهانی  |  ⚔️ سیاست و جنگ  |  📰 اخبار  |  📺 CNN  |  🧠 تحلیلگران"]
     if site_url:
         s.append(f'\n🌐 <a href="{e(site_url)}">نسخهٔ کامل با نمودار در سایت</a>')
     summary = "\n".join(s)
@@ -162,6 +162,19 @@ def build(report, site_url=""):
     if not news_msgs:
         news_msgs = [head("📰", "اخبار") + "\nدر این نوبت خبری دریافت نشد."]
 
+    # ---------- سیاست و جنگ
+    pol = report.get("politics", [])
+    pol_parts, last = [], None
+    for i, n in enumerate(pol, 1):
+        sub = ""
+        if n["kind"] != last:
+            last = n["kind"]
+            sub = ("⚔️ <b>جنگ و درگیری</b>\n\n" if last == "war" else "🏛 <b>سیاست و دیپلماسی</b>\n\n")
+        pol_parts.append(sub + news_item(i, n))
+    pol_head = head("⚔️", "اخبار سیاسی و جنگ", "منابع معتبر") + \
+        "\n<i>BBC، رویترز، AP، الجزیره، نیویورک‌تایمز، گاردین، وال‌استریت ژورنال، فرانس۲۴، NPR، بلومبرگ، ایران اینترنشنال</i>"
+    pol_msgs = chunk(pol_parts, pol_head) if pol_parts else [pol_head + "\nدر این نوبت خبر تازه‌ای پیدا نشد."]
+
     # ---------- ۷) CNN
     cnn_items = report.get("cnn", [])
     cnn_msgs = chunk([news_item(i, n) for i, n in enumerate(cnn_items, 1)], head("📺", "اخبار CNN")) \
@@ -189,7 +202,7 @@ def build(report, site_url=""):
     end = f"{LINE}\n<i>{e(report['disclaimer'])}</i>\n✅ پایان گزارش {e(title.split('—')[-1].strip())}"
     ana.append(end)
 
-    sequence = [summary, gold, toman, coin, world] + news_msgs + cnn_msgs + an_msgs + ana
+    sequence = [summary, gold, toman, coin, world] + pol_msgs + news_msgs + cnn_msgs + an_msgs + ana
     return {"summary": summary, "gold": gold, "iran": toman + "\n\n" + coin, "toman": toman, "coin": coin,
-            "world": world, "news": news_msgs, "cnn": cnn_msgs, "analysts": an_msgs,
+            "world": world, "news": news_msgs, "politics": pol_msgs, "cnn": cnn_msgs, "analysts": an_msgs,
             "analysis": [gold] + ana, "sequence": sequence}

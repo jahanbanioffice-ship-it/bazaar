@@ -171,6 +171,51 @@ def collect_cnn(now):
         it.pop("_score", None)
     return picked
 
+def collect_politics(now, exclude):
+    """اخبار سیاسی و جنگ از منابع معتبر؛ حداکثر ۳ خبر از هر منبع تا تنوع حفظ شود."""
+    skip = {norm_title(x["title"]) for x in exclude}
+    items = []
+    for name, url, lang in cfg.POLITICS_FEEDS:
+        items += fx.fetch_feed(name, url, lang)
+    cutoff = now - timedelta(hours=24)
+    seen, fresh = set(skip), []
+    for it in items:
+        if not it["title"] or datetime.fromisoformat(it["published"]) < cutoff:
+            continue
+        k = norm_title(it["title"])
+        if k in seen:
+            continue
+        t = (it["title"] + " " + it["summary"]).lower()
+        pscore = sum(w for kw, w in cfg.POL_KEYWORDS.items() if kw in t)
+        if pscore < 4:
+            continue
+        seen.add(k)
+        age_h = (now - datetime.fromisoformat(it["published"])).total_seconds() / 3600
+        it["_score"] = pscore + max(0, 8 - age_h / 3)
+        it["kind"] = "war" if any(w in t for w in cfg.WAR_WORDS) else "politics"
+        fresh.append(it)
+    fresh.sort(key=lambda x: x["_score"], reverse=True)
+    picked, per = [], {}
+    for it in fresh:
+        if per.get(it["source"], 0) >= cfg.MAX_PER_SOURCE:
+            continue
+        per[it["source"]] = per.get(it["source"], 0) + 1
+        picked.append(it)
+        if len(picked) >= cfg.MAX_POLITICS:
+            break
+    for it in picked:
+        text = it["title"] + " " + it["summary"]
+        it["category"] = "جنگ و درگیری" if it["kind"] == "war" else "سیاست و دیپلماسی"
+        it["impact"] = impact(text)
+        if it["lang"] == "en":
+            it["title_fa"] = to_fa(it["title"])
+            it["summary_fa"] = to_fa(it["summary"]) if it["summary"] else ""
+        else:
+            it["title_fa"], it["summary_fa"] = it["title"], it["summary"]
+        it.pop("_score", None)
+    picked.sort(key=lambda x: 0 if x["kind"] == "war" else 1)
+    return picked
+
 
 # ---------------------------------------------------------------- تلگرام
 def tg_send(chat_id, text):
@@ -224,6 +269,7 @@ def main():
     news = collect_news(now)
     analysts = collect_analysts()
     cnn = collect_cnn(now)
+    politics = collect_politics(now, news + cnn)
 
     # ۴) تحلیل
     go = an.gold_outlook(market["gold"]["stats"], market["dxy"]["stats"], market["us10y"]["stats"])
@@ -231,7 +277,7 @@ def main():
         "title": f"گزارش بازار — {local.strftime('%Y-%m-%d')} — نوبت {slot_name(local)}",
         "generated_utc": now.isoformat(), "generated_local": local.strftime("%Y-%m-%d %H:%M"),
         "tz": cfg.TZ_NAME, "market": market, "iran": iran, "iran_text": an.toman_text(iran),
-        "gold_outlook": go, "news": news, "cnn": cnn, "analysts": analysts,
+        "gold_outlook": go, "news": news, "politics": politics, "cnn": cnn, "analysts": analysts,
         "disclaimer": "این تحلیل صرفاً جهت اطلاع است و توصیهٔ مالی برای خرید یا فروش نیست.",
     }
     report["ai_analysis"] = an.gemini_analysis({
