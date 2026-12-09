@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>گزارش بازار طلا و ارز</title>
+<meta name="theme-color" content="#1c1a17">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1 id="title">گزارش بازار</h1>
+    <div class="muted" id="updated">در حال بارگذاری…</div>
+  </div>
+  <button id="reload" class="ghost" title="بارگذاری دوباره">↻</button>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button class="tab active" data-tab="summary">خلاصه</button>
+  <button class="tab" data-tab="news">اخبار</button>
+  <button class="tab" data-tab="analysts">تحلیلگران</button>
+  <button class="tab" data-tab="analysis">تحلیل</button>
+  <button class="tab" data-tab="archive">آرشیو</button>
+</nav>
+
+<main>
+  <section id="summary" class="panel active">
+    <div id="archiveNote" class="note hidden"></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="card">
+      <div class="chart-head">
+        <div class="seg" id="assetSel">
+          <button data-a="gold" class="on">طلا</button>
+          <button data-a="toman">دلار/تومان</button>
+          <button data-a="dxy">شاخص دلار</button>
+          <button data-a="brent">نفت برنت</button>
+          <button data-a="us10y">بازده ۱۰ ساله</button>
+        </div>
+        <div class="seg" id="rangeSel">
+          <button data-r="22">۱ ماه</button>
+          <button data-r="66" class="on">۳ ماه</button>
+          <button data-r="260">۱ سال</button>
+        </div>
+      </div>
+      <div class="chart-wrap"><canvas id="chart" aria-label="نمودار قیمت"></canvas></div>
+      <div class="muted small" id="chartNote"></div>
+    </div>
+    <div class="card" id="quick"></div>
+  </section>
+
+  <section id="news" class="panel"></section>
+  <section id="analysts" class="panel"></section>
+  <section id="analysis" class="panel"></section>
+  <section id="archive" class="panel"></section>
+</main>
+
+<footer class="muted small" id="disclaimer"></footer>
+</body>
+</html>
