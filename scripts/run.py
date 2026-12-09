@@ -171,6 +171,13 @@ def collect_cnn(now):
         it.pop("_score", None)
     return picked
 
+def has_word(kw, text):
+    """تطبیق کلمهٔ کامل انگلیسی (war با toward یا award اشتباه نشود)."""
+    if kw.isascii():
+        return re.search(r"\b" + re.escape(kw) + r"(s|es|ed|ing)?\b", text) is not None
+    return kw in text
+
+
 def collect_politics(now, exclude):
     """اخبار سیاسی و جنگ از منابع معتبر؛ حداکثر ۳ خبر از هر منبع تا تنوع حفظ شود."""
     skip = {norm_title(x["title"]) for x in exclude}
@@ -186,23 +193,28 @@ def collect_politics(now, exclude):
         if k in seen:
             continue
         t = (it["title"] + " " + it["summary"]).lower()
-        pscore = sum(w for kw, w in cfg.POL_KEYWORDS.items() if kw in t)
+        pscore = sum(w for kw, w in cfg.POL_KEYWORDS.items() if has_word(kw, t))
         if pscore < 4:
             continue
         seen.add(k)
         age_h = (now - datetime.fromisoformat(it["published"])).total_seconds() / 3600
         it["_score"] = pscore + max(0, 8 - age_h / 3)
-        it["kind"] = "war" if any(w in t for w in cfg.WAR_WORDS) else "politics"
+        it["kind"] = "war" if any(has_word(w, t) for w in cfg.WAR_WORDS) else "politics"
         fresh.append(it)
     fresh.sort(key=lambda x: x["_score"], reverse=True)
-    picked, per = [], {}
-    for it in fresh:
-        if per.get(it["source"], 0) >= cfg.MAX_PER_SOURCE:
-            continue
-        per[it["source"]] = per.get(it["source"], 0) + 1
-        picked.append(it)
-        if len(picked) >= cfg.MAX_POLITICS:
-            break
+    # تعادل: تا ۸ خبر جنگ و تا ۴ خبر سیاسی؛ اگر یکی کم بود، بقیه با دیگری پر می‌شود
+    picked, per, kinds, caps = [], {}, {"war": 0, "politics": 0}, {"war": 8, "politics": 4}
+    for rnd in (0, 1):
+        for it in fresh:
+            if len(picked) >= cfg.MAX_POLITICS:
+                break
+            if any(it is p for p in picked) or per.get(it["source"], 0) >= cfg.MAX_PER_SOURCE:
+                continue
+            if rnd == 0 and kinds[it["kind"]] >= caps[it["kind"]]:
+                continue
+            per[it["source"]] = per.get(it["source"], 0) + 1
+            kinds[it["kind"]] += 1
+            picked.append(it)
     for it in picked:
         text = it["title"] + " " + it["summary"]
         it["category"] = "جنگ و درگیری" if it["kind"] == "war" else "سیاست و دیپلماسی"
