@@ -100,6 +100,26 @@ function renderNews(r) {
   $("news").innerHTML = h;
 }
 
+function renderPolitics(r) {
+  const items = r.politics || [];
+  let h = `<h2>اخبار سیاسی و جنگ</h2><p class="muted small">از BBC، رویترز، AP، الجزیره، نیویورک‌تایمز، گاردین، وال‌استریت ژورنال، فرانس۲۴، NPR، بلومبرگ و ایران اینترنشنال. متن کامل و عکس را در لینک منبع ببین.</p>`;
+  if (!items.length) h += `<div class="card muted">در این نوبت خبر تازه‌ای پیدا نشد.</div>`;
+  let last = null;
+  for (const n of items) {
+    if (n.kind !== last) { last = n.kind; h += `<h2>${n.kind === "war" ? "⚔️ جنگ و درگیری" : "🏛 سیاست و دیپلماسی"}</h2>`; }
+    const en = n.lang === "en";
+    h += `<article class="news">
+    <div class="meta"><span class="chip">${esc(n.source)}</span><span>${fmtTime(n.published)}</span></div>
+    <div class="fa-title">${esc(n.title_fa || n.title)}</div>
+    ${n.summary_fa ? `<div>${esc(n.summary_fa)}</div>` : ""}
+    ${en ? `<div class="en"><b>${esc(n.title)}</b>${n.summary ? `<br>“${esc(n.summary)}”` : ""}</div>` : ""}
+    <div class="impact">${esc(n.impact)}</div>
+    <div class="small" style="margin-top:6px"><a href="${esc(n.link)}" target="_blank" rel="noopener">مشاهدهٔ خبر اصلی، عکس و متن کامل ←</a></div>
+  </article>`;
+  }
+  $("politics").innerHTML = h;
+}
+
 function renderCnn(r) {
   const items = r.cnn || [];
   let h = `<h2>اخبار CNN</h2><p class="muted small">تیتر و بخش کوتاهی از متن اصلی انگلیسی همراه ترجمهٔ فارسی. متن کامل و عکس را در لینک CNN ببین.</p>`;
@@ -177,7 +197,7 @@ function showReport(r, fromArchive = false) {
   $("archiveNote").classList.toggle("hidden", !fromArchive);
   $("archiveNote").innerHTML = fromArchive ? 'در حال دیدن گزارش آرشیوی. <a href="#" id="backLatest">برگشت به آخرین گزارش</a>' : "";
   if (fromArchive) $("backLatest").onclick = e => { e.preventDefault(); load(); };
-  renderTiles(r); renderNews(r); renderCnn(r); renderAnalysts(r); renderAnalysis(r); renderChart();
+  renderTiles(r); renderPolitics(r); renderNews(r); renderCnn(r); renderAnalysts(r); renderAnalysis(r); renderChart();
 }
 
 function switchTab(t) {
