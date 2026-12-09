@@ -1,11 +1,10 @@
-"""ساخت پیام‌های مرتب و بخش‌بندی‌شدهٔ تلگرام از گزارش (HTML تلگرام)."""
+"""ساخت پیام‌های مرتب تلگرام: هر بخش در پیام جدا، با عنوان شماره‌دار، درشت و رنگی."""
 import html
 
 from analysis import fa_num
 
 LIMIT = 3800  # سقف تلگرام ۴۰۹۶ کاراکتر است
-LINE = "━━━━━━━━━━━━━━"
-NUMS = "۰۱۲۳۴۵۶۷۸۹"
+SEP = "\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n"
 
 
 def e(s):
@@ -13,7 +12,7 @@ def e(s):
 
 
 def n_fa(i):
-    return str(i).translate(str.maketrans("0123456789", NUMS))
+    return str(i).translate(str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹"))
 
 
 def arrow(v):
@@ -22,25 +21,12 @@ def arrow(v):
     return f"{'🟢▲' if v > 0 else '🔴▼' if v < 0 else '⚪'} {fa_num(abs(v), 2)}٪"
 
 
-def head(icon, title, sub=""):
-    return f"{LINE}\n{icon} <b>{title}</b>{f'  <i>{e(sub)}</i>' if sub else ''}\n{LINE}"
-
-
 def row(label, value):
     return f"▫️ {label}: {value}"
 
 
-def chunk(parts, header=""):
-    """تکه‌ها را طوری کنار هم می‌گذارد که هر پیام از سقف تلگرام بیشتر نشود."""
-    out, cur = [], (header + "\n\n") if header else ""
-    for p in parts:
-        if len(cur) + len(p) + 2 > LIMIT and cur.strip():
-            out.append(cur.strip())
-            cur = ""
-        cur += p + "\n\n"
-    if cur.strip():
-        out.append(cur.strip())
-    return out
+def sub(title):
+    return f"▶️ <b><u>{title}</u></b>"
 
 
 def news_item(i, n):
@@ -59,150 +45,185 @@ def news_item(i, n):
     return t
 
 
+class Section:
+    def __init__(self, key, color, icon, title, parts, note=""):
+        self.key, self.color, self.icon, self.title = key, color, icon, title
+        self.parts, self.note = parts, note
+
+
+def render(sec, num, total):
+    """یک بخش را به یک یا چند پیام تبدیل می‌کند؛ هر پیام عنوان کامل بخش را دارد."""
+    bar = sec.color * 9
+
+    def header(cont):
+        t = f"{bar}\n{sec.icon} <b><u>بخش {n_fa(num)} از {n_fa(total)}: {sec.title}</u></b>"
+        if cont:
+            t += "  <i>(ادامه)</i>"
+        t += f"\n{bar}"
+        if sec.note and not cont:
+            t += f"\n<i>{sec.note}</i>"
+        return t + "\n\n"
+
+    footer = f"\n\n{sec.color} <i>پایان بخش {sec.title}</i>"
+    msgs, cur, cont = [], header(False), False
+    for i, p in enumerate(sec.parts):
+        piece = (SEP if i and not cur.endswith("\n\n") else "") + p
+        if len(cur) + len(piece) + len(footer) > LIMIT and cur.strip() != header(cont).strip():
+            msgs.append(cur.rstrip())
+            cont = True
+            cur = header(True)
+            piece = p
+        cur += piece
+    msgs.append(cur.rstrip() + footer)
+    return msgs
+
+
 def build(report, site_url=""):
     m, im, go = report["market"], report.get("iran"), report.get("gold_outlook")
     g = (m.get("gold") or {}).get("stats")
     title = report["title"]
+    secs = []
 
-    # ---------- ۱) خلاصه
-    s = [f"📊 <b>{e(title)}</b>", LINE]
+    # ---------- طلا
+    p = []
     if g:
-        s.append(f"🟡 طلا: <b>{fa_num(g['last'], 1)}</b> دلار  {arrow(g['chg_1d'])}")
-    if im:
-        s.append(f"💵 دلار آزاد: <b>{fa_num(im['usd'])}</b> تومان")
-        if im.get("coin"):
-            s.append(f"🪙 سکه امامی: <b>{fa_num(im['coin'])}</b> تومان")
+        p.append("\n".join([row("قیمت", f"<b>{fa_num(g['last'], 1)}</b> دلار"),
+                            row("روزانه", arrow(g["chg_1d"])), row("هفتگی", arrow(g["chg_1w"])),
+                            row("ماهانه", arrow(g["chg_1m"])), row("از ابتدای سال", arrow(g["chg_ytd"])),
+                            row("سقف / کف ۵۲ هفته", f"{fa_num(g['hi52'])} / {fa_num(g['lo52'])}")]))
     else:
-        s.append("💵 دلار آزاد: در این نوبت دریافت نشد")
-    if go:
-        s.append(f"📈 جهت کوتاه‌مدت طلا: <b>{go['bias']}</b>")
-    top = report.get("news", [])[:3]
-    if top:
-        s += ["", "📰 <b>مهم‌ترین خبرها:</b>"] + [f"• {e(n.get('title_fa') or n['title'])}" for n in top]
-    s += ["", "<b>بخش‌های این گزارش:</b>",
-          "🟡 طلا  |  💵 دلار و تومان  |  🪙 سکه و طلای داخلی",
-          "🌍 بازارهای جهانی  |  ⚔️ سیاست و جنگ  |  📰 اخبار  |  📺 CNN  |  🧠 تحلیلگران"]
-    if site_url:
-        s.append(f'\n🌐 <a href="{e(site_url)}">نسخهٔ کامل با نمودار در سایت</a>')
-    summary = "\n".join(s)
-
-    # ---------- ۲) طلا (قیمت + تحلیل فنی + سناریوها)
-    gl = [head("🟡", "طلا (اونس جهانی)")]
-    if g:
-        gl += [row("قیمت", f"<b>{fa_num(g['last'], 1)}</b> دلار"),
-               row("روزانه", arrow(g["chg_1d"])), row("هفتگی", arrow(g["chg_1w"])),
-               row("ماهانه", arrow(g["chg_1m"])), row("از ابتدای سال", arrow(g["chg_ytd"])),
-               row("سقف / کف ۵۲ هفته", f"{fa_num(g['hi52'])} / {fa_num(g['lo52'])}")]
-    else:
-        gl.append("قیمت طلا در این نوبت دریافت نشد.")
+        p.append("قیمت طلا در این نوبت دریافت نشد.")
     if go:
         lv = go["levels"]
-        gl += ["", f"📈 <b>جهت کوتاه‌مدت: {go['bias']}</b>  (امتیاز {fa_num(go['score'], 1)} از -۵ تا +۵)"]
-        gl += [f"• {e(r)}" for r in go["reasons"]]
-        gl += ["", "<b>سطح‌های کلیدی:</b>",
-               row("مقاومت", f"{fa_num(lv['res1'])}  ،  {fa_num(lv['res2'])}"),
-               row("حمایت", f"{fa_num(lv['sup1'])}  ،  {fa_num(lv['sup2'])}"),
-               "", "<b>سناریوها (۲ تا ۶ هفته):</b>"]
+        p.append(sub("جهت کوتاه‌مدت") + f"\n<b>{go['bias']}</b>  (امتیاز {fa_num(go['score'], 1)} از -۵ تا +۵)\n"
+                 + "\n".join(f"• {e(r)}" for r in go["reasons"]))
+        p.append(sub("سطح‌های کلیدی") + "\n" + row("مقاومت", f"{fa_num(lv['res1'])}  ،  {fa_num(lv['res2'])}")
+                 + "\n" + row("حمایت", f"{fa_num(lv['sup1'])}  ،  {fa_num(lv['sup2'])}"))
         icons = {"پایه": "⚪", "صعودی": "🟢", "نزولی": "🔴"}
-        gl += [f"{icons.get(sc['name'], '•')} <b>{sc['name']} ({fa_num(sc['prob'])}٪)</b>\n{e(sc['text'])}"
-               for sc in go["scenarios"]]
-    gold = "\n".join(gl)
+        p.append(sub("سناریوها (۲ تا ۶ هفته)") + "\n" + "\n\n".join(
+            f"{icons.get(sc['name'], '•')} <b>{sc['name']} — {fa_num(sc['prob'])}٪</b>\n{e(sc['text'])}"
+            for sc in go["scenarios"]))
+    secs.append(Section("gold", "🟨", "🟡", "طلا (اونس جهانی)", p))
 
-    # ---------- ۳) دلار و تومان
-    tl = [head("💵", "دلار و تومان", "بازار آزاد")]
+    # ---------- دلار و تومان
     if im:
-        tl += [row("دلار آزاد", f"<b>{fa_num(im['usd'])}</b> تومان"),
-               row("نسبت به نوبت قبل", arrow(im.get("chg_prev"))),
-               row("یک هفته", arrow(im.get("chg_1w")))]
+        lines = [row("دلار آزاد", f"<b>{fa_num(im['usd'])}</b> تومان"),
+                 row("نسبت به نوبت قبل", arrow(im.get("chg_prev"))), row("یک هفته", arrow(im.get("chg_1w")))]
         if im.get("eur"):
-            tl.append(row("یورو", f"{fa_num(im['eur'])} تومان"))
-        tl.append(f"\n<i>منبع: {e(im.get('source'))}</i>")
+            lines.append(row("یورو", f"{fa_num(im['eur'])} تومان"))
+        p = ["\n".join(lines), f"<i>منبع: {e(im.get('source'))}</i>"]
     else:
-        tl.append("نرخ بازار آزاد در این نوبت دریافت نشد.")
-    toman = "\n".join(tl)
+        p = ["نرخ بازار آزاد در این نوبت دریافت نشد."]
+    secs.append(Section("toman", "🟩", "💵", "دلار و تومان", p, "بازار آزاد"))
 
-    # ---------- ۴) سکه و طلای داخلی
-    cl = [head("🪙", "سکه و طلای داخلی")]
+    # ---------- سکه و طلای داخلی
     if im and (im.get("coin") or im.get("gold18")):
+        lines = []
         if im.get("coin"):
-            cl.append(row("سکه امامی", f"<b>{fa_num(im['coin'])}</b> تومان"))
+            lines.append(row("سکه امامی", f"<b>{fa_num(im['coin'])}</b> تومان"))
             if im.get("coin_intrinsic"):
-                cl.append(row("ارزش ذاتی سکه", f"{fa_num(im['coin_intrinsic'])} تومان"))
+                lines.append(row("ارزش ذاتی سکه", f"{fa_num(im['coin_intrinsic'])} تومان"))
             if im.get("coin_bubble") is not None:
-                cl.append(row("حباب سکه", f"<b>{fa_num(im['coin_bubble'], 1)}٪</b>"))
+                lines.append(row("حباب سکه", f"<b>{fa_num(im['coin_bubble'], 1)}٪</b>"))
         if im.get("gold18"):
-            cl.append(row("طلای ۱۸ عیار (گرم)", f"<b>{fa_num(im['gold18'])}</b> تومان"))
+            lines.append(row("طلای ۱۸ عیار (گرم)", f"<b>{fa_num(im['gold18'])}</b> تومان"))
             if im.get("gold18_bubble") is not None:
-                cl.append(row("حباب طلای ۱۸", f"{fa_num(im['gold18_bubble'], 1)}٪"))
-        cl.append("\n💡 قیمت طلا و سکه در ایران ≈ اونس جهانی × دلار آزاد + حباب. "
-                  "افت اونس می‌تواند با گران شدن دلار خنثی شود.")
+                lines.append(row("حباب طلای ۱۸", f"{fa_num(im['gold18_bubble'], 1)}٪"))
+        p = ["\n".join(lines), "💡 قیمت طلا و سکه در ایران ≈ اونس جهانی × دلار آزاد + حباب. "
+                               "افت اونس می‌تواند با گران شدن دلار خنثی شود."]
     else:
-        cl.append("قیمت سکه و طلای داخلی در این نوبت دریافت نشد.")
-    coin = "\n".join(cl)
+        p = ["قیمت سکه و طلای داخلی در این نوبت دریافت نشد."]
+    secs.append(Section("coin", "🟧", "🪙", "سکه و طلای داخلی", p))
 
-    # ---------- ۵) بازارهای جهانی
-    wl = [head("🌍", "بازارهای جهانی")]
+    # ---------- بازارهای جهانی
+    lines = []
     for k in ("dxy", "us10y", "brent", "silver", "sp500"):
         st = (m.get(k) or {}).get("stats")
         if st:
             unit = "٪" if m[k]["unit"] == "%" else ""
-            wl.append(row(e(m[k]["name"]),
-                          f"<b>{fa_num(st['last'], 2 if k == 'us10y' else 1)}{unit}</b>  "
-                          f"روز {arrow(st['chg_1d'])} · هفته {arrow(st['chg_1w'])}"))
-    world = "\n".join(wl)
+            lines.append(f"▫️ <b>{e(m[k]['name'])}</b>: {fa_num(st['last'], 2 if k == 'us10y' else 1)}{unit}\n"
+                         f"      روز {arrow(st['chg_1d'])} · هفته {arrow(st['chg_1w'])}")
+    secs.append(Section("world", "🟦", "🌍", "بازارهای جهانی", ["\n".join(lines) or "داده‌ای دریافت نشد."]))
 
-    # ---------- ۶) اخبار، هر دسته جدا
-    news_msgs, groups = [], {}
+    # ---------- سیاست و جنگ
+    p, last, i = [], None, 0
+    for n in report.get("politics", []):
+        i += 1
+        head = ""
+        if n["kind"] != last:
+            last = n["kind"]
+            head = sub("⚔️ جنگ و درگیری" if last == "war" else "🏛 سیاست و دیپلماسی") + "\n\n"
+        p.append(head + news_item(i, n))
+    secs.append(Section("politics", "🟥", "⚔️", "اخبار سیاسی و جنگ", p or ["در این نوبت خبر تازه‌ای پیدا نشد."],
+                        "BBC، رویترز، AP، الجزیره، نیویورک‌تایمز، گاردین، وال‌استریت ژورنال، فرانس۲۴، NPR، بلومبرگ، ایران اینترنشنال"))
+
+    # ---------- اخبار اقتصادی و بازار
+    p, groups = [], {}
     for n in report.get("news", []):
         groups.setdefault(n["category"], []).append(n)
     icons = {"ایران و منطقه": "🇮🇷", "اقتصاد جهانی": "💹", "نفت و انرژی": "🛢", "سیاست جهانی": "🌐"}
+    i = 0
     for cat, items in groups.items():
-        news_msgs += chunk([news_item(i, n) for i, n in enumerate(items, 1)],
-                           head(icons.get(cat, "📰"), f"اخبار — {e(cat)}"))
-    if not news_msgs:
-        news_msgs = [head("📰", "اخبار") + "\nدر این نوبت خبری دریافت نشد."]
+        for j, n in enumerate(items):
+            i += 1
+            p.append((sub(f"{icons.get(cat, '📰')} {e(cat)}") + "\n\n" if j == 0 else "") + news_item(i, n))
+    secs.append(Section("news", "⬜", "📰", "اخبار اقتصادی و بازار", p or ["در این نوبت خبری دریافت نشد."]))
 
-    # ---------- سیاست و جنگ
-    pol = report.get("politics", [])
-    pol_parts, last = [], None
-    for i, n in enumerate(pol, 1):
-        sub = ""
-        if n["kind"] != last:
-            last = n["kind"]
-            sub = ("⚔️ <b>جنگ و درگیری</b>\n\n" if last == "war" else "🏛 <b>سیاست و دیپلماسی</b>\n\n")
-        pol_parts.append(sub + news_item(i, n))
-    pol_head = head("⚔️", "اخبار سیاسی و جنگ", "منابع معتبر") + \
-        "\n<i>BBC، رویترز، AP، الجزیره، نیویورک‌تایمز، گاردین، وال‌استریت ژورنال، فرانس۲۴، NPR، بلومبرگ، ایران اینترنشنال</i>"
-    pol_msgs = chunk(pol_parts, pol_head) if pol_parts else [pol_head + "\nدر این نوبت خبر تازه‌ای پیدا نشد."]
+    # ---------- CNN
+    p = [news_item(i, n) for i, n in enumerate(report.get("cnn", []), 1)]
+    secs.append(Section("cnn", "🟪", "📺", "اخبار CNN", p or ["در این نوبت خبر تازه‌ای از CNN دریافت نشد."]))
 
-    # ---------- ۷) CNN
-    cnn_items = report.get("cnn", [])
-    cnn_msgs = chunk([news_item(i, n) for i, n in enumerate(cnn_items, 1)], head("📺", "اخبار CNN")) \
-        if cnn_items else [head("📺", "اخبار CNN") + "\nدر این نوبت خبر تازه‌ای از CNN دریافت نشد."]
-
-    # ---------- ۸) تحلیلگران
-    an_parts, who = [], {}
+    # ---------- تحلیلگران
+    p, who = [], {}
     for a in report.get("analysts", []):
         who.setdefault(a["analyst"], []).append(a)
     for name, lst in who.items():
-        p = f"👤 <b>{e(name)}</b>"
+        t = f"👤 <b><u>{e(name)}</u></b>"
         for a in lst:
-            p += (f"\n• {e(a['title_fa'])}\n<blockquote>{e(a['title'])}</blockquote>"
+            t += (f"\n• {e(a['title_fa'])}\n<blockquote>{e(a['title'])}</blockquote>"
                   f'<a href="{e(a["link"])}">{e(a["source"])}</a> · {e(a["published"][:10])}')
-        an_parts.append(p)
-    an_head = head("🧠", "دیدگاه تحلیلگران", "۷ روز اخیر") + \
-        "\n<i>پیش‌بینی بانک‌ها در ۲۰۲۶ بارها اصلاح شد؛ جهت کلی را ببین، نه عدد دقیق را.</i>"
-    an_msgs = chunk(an_parts, an_head) if an_parts else [an_head + "\nموردی پیدا نشد."]
+        p.append(t)
+    secs.append(Section("analysts", "🟫", "🧠", "دیدگاه تحلیلگران", p or ["موردی پیدا نشد."],
+                        "۷ روز اخیر — پیش‌بینی بانک‌ها در ۲۰۲۶ بارها اصلاح شد؛ جهت کلی را ببین، نه عدد دقیق را."))
 
-    # ---------- ۹) تحلیل هوشمند (اختیاری) + هشدار
-    ana = []
+    # ---------- تحلیل هوشمند (اختیاری)
     if report.get("ai_analysis"):
-        txt = e(report["ai_analysis"]).replace("### ", "▪️ ").replace("## ", "▪️ ").replace("**", "")
-        ana = chunk([x for x in txt.split("\n\n") if x.strip()], head("🤖", "تحلیل هوشمند"))
-    end = f"{LINE}\n<i>{e(report['disclaimer'])}</i>\n✅ پایان گزارش {e(title.split('—')[-1].strip())}"
-    ana.append(end)
+        txt = e(report["ai_analysis"]).replace("### ", "▶️ ").replace("## ", "▶️ ").replace("**", "")
+        secs.append(Section("ai", "⬛", "🤖", "تحلیل هوشمند", [x for x in txt.split("\n\n") if x.strip()]))
 
-    sequence = [summary, gold, toman, coin, world] + pol_msgs + news_msgs + cnn_msgs + an_msgs + ana
-    return {"summary": summary, "gold": gold, "iran": toman + "\n\n" + coin, "toman": toman, "coin": coin,
-            "world": world, "news": news_msgs, "politics": pol_msgs, "cnn": cnn_msgs, "analysts": an_msgs,
-            "analysis": [gold] + ana, "sequence": sequence}
+    total = len(secs)
+    rendered = {s.key: render(s, k, total) for k, s in enumerate(secs, 1)}
+
+    # ---------- جلد / خلاصه
+    c = [f"📊 <b><u>{e(title)}</u></b>", "━━━━━━━━━━━━━━"]
+    if g:
+        c.append(f"🟡 طلا: <b>{fa_num(g['last'], 1)}</b> دلار  {arrow(g['chg_1d'])}")
+    if im:
+        c.append(f"💵 دلار آزاد: <b>{fa_num(im['usd'])}</b> تومان")
+        if im.get("coin"):
+            c.append(f"🪙 سکه امامی: <b>{fa_num(im['coin'])}</b> تومان")
+    else:
+        c.append("💵 دلار آزاد: در این نوبت دریافت نشد")
+    if go:
+        c.append(f"📈 جهت کوتاه‌مدت طلا: <b>{go['bias']}</b>")
+    top = (report.get("politics") or [])[:2] + (report.get("news") or [])[:2]
+    if top:
+        c += ["", "📌 <b>مهم‌ترین خبرها:</b>"] + [f"• {e(n.get('title_fa') or n['title'])}" for n in top]
+    c += ["", "📑 <b><u>فهرست بخش‌ها</u></b>"]
+    c += [f"{s.color} {n_fa(k)}. {s.title}" for k, s in enumerate(secs, 1)]
+    if site_url:
+        c.append(f'\n🌐 <a href="{e(site_url)}">نسخهٔ کامل با نمودار در سایت</a>')
+    summary = "\n".join(c)
+
+    end = f"━━━━━━━━━━━━━━\n✅ <b>پایان گزارش {e(title.split('—')[-1].strip())}</b>\n<i>{e(report['disclaimer'])}</i>"
+
+    sequence = [summary]
+    for s in secs:
+        sequence += rendered[s.key]
+    sequence.append(end)
+
+    r = rendered
+    return {"summary": summary, "gold": r["gold"][0], "toman": r["toman"][0], "coin": r["coin"][0],
+            "iran": r["toman"][0] + "\n\n" + r["coin"][0], "world": r["world"][0],
+            "politics": r["politics"], "news": r["news"], "cnn": r["cnn"], "analysts": r["analysts"],
+            "analysis": r["gold"] + r.get("ai", []) + [end], "sequence": sequence}
