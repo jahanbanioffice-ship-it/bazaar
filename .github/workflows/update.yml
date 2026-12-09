@@ -1,0 +1,59 @@
+name: گزارش بازار
+
+on:
+  schedule:
+    # زمان‌ها به UTC هستند. ۰۵:۴۵، ۰۹:۴۵، ۱۳:۴۵ و ۱۸:۴۵ UTC
+    # = حدود ۸:۴۵، ۱۲:۴۵، ۱۶:۴۵ و ۲۱:۴۵ به وقت UTC+3 (گزارش سر ساعت ۹، ۱، ۵ و ۱۰ آماده است)
+    - cron: "45 5,9,13,18 * * *"
+  workflow_dispatch: {}   # دکمهٔ اجرای دستی در بخش Actions
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: report
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: نصب کتابخانه‌ها
+        run: pip install -r requirements.txt
+
+      - name: ساخت گزارش
+        env:
+          TZ_NAME: ${{ vars.TZ_NAME || 'Etc/GMT-3' }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://jahanbanioffice-ship-it.github.io/bazaar/' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_MODE: ${{ vars.TELEGRAM_MODE || 'full' }}
+        run: python scripts/run.py
+
+      - name: ذخیرهٔ داده‌ها در مخزن
+        run: |
+          git config user.name "report-bot"
+          git config user.email "report-bot@users.noreply.github.com"
+          git add site/data
+          git commit -m "گزارش $(date -u +%Y-%m-%dT%H:%M)" || echo "تغییری نبود"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
