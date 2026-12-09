@@ -84,5 +84,7 @@ CNN_FEEDS = [
     ("CNN Business", "http://rss.cnn.com/rss/money_news_international.rss"),
     ("CNN Middle East", "http://rss.cnn.com/rss/edition_meast.rss"),
     ("CNN", "https://news.google.com/rss/search?q=site:cnn.com+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("CNN", "https://news.google.com/rss/search?q=site:cnn.com+(economy+OR+markets+OR+gold+OR+oil+OR+Fed)+when:1d&hl=en-US&gl=US&ceid=US:en"),
+    ("CNN", "https://news.google.com/rss/search?q=site:cnn.com+(Iran+OR+Israel+OR+%22Middle+East%22)+when:1d&hl=en-US&gl=US&ceid=US:en"),
 ]
 MAX_CNN = 8

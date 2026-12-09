@@ -170,11 +170,13 @@ def parse_feed(xml_text, source, lang):
         desc = clean(txt("description") or txt("summary"))
         if source in ("Reuters", "Bloomberg", "Gold news") or "news.google" in link:
             desc = ""  # توضیحات Google News فقط تکرار تیتر است
+        pub = _parse_date(txt("pubDate") or txt("published") or txt("updated"))
+        if pub is None:
+            continue  # خبر بدون تاریخ (معمولاً قدیمی) کنار گذاشته می‌شود
         items.append({
             "title": title, "summary": clean(desc, 220), "link": link.strip(),
             "source": src, "lang": lang,
-            "published": (_parse_date(txt("pubDate") or txt("published") or txt("updated")) or
-                          datetime.now(timezone.utc)).isoformat(),
+            "published": pub.isoformat(),
         })
     return items
 
