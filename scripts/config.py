@@ -77,3 +77,12 @@ ANALYSTS = [
 
 MAX_NEWS = 14
 MAX_ANALYST_ITEMS = 2
+
+# اخبار CNN (بخش جداگانه)
+CNN_FEEDS = [
+    ("CNN World", "http://rss.cnn.com/rss/edition_world.rss"),
+    ("CNN Business", "http://rss.cnn.com/rss/money_news_international.rss"),
+    ("CNN Middle East", "http://rss.cnn.com/rss/edition_meast.rss"),
+    ("CNN", "https://news.google.com/rss/search?q=site:cnn.com+when:1d&hl=en-US&gl=US&ceid=US:en"),
+]
+MAX_CNN = 8

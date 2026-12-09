@@ -102,6 +102,16 @@ def build(report, site_url=""):
         news_parts.append(p)
     news_msgs = chunk(news_parts, "📰 <b>اخبار مهم</b>\n\n") if news_parts else ["📰 در این نوبت خبری دریافت نشد."]
 
+    # ---------- CNN
+    cnn_parts = []
+    for n in report.get("cnn", []):
+        en = f"<b>{e(n['title'])}</b>" + (f"\n“{e(n['summary'])}”" if n.get("summary") else "")
+        cnn_parts.append(f"<b>{e(n['title_fa'] or n['title'])}</b>\n"
+                         + (f"{e(n['summary_fa'])}\n" if n.get("summary_fa") else "")
+                         + f"<blockquote>{en}</blockquote>\n🔎 {e(n['impact'])}\n"
+                         + f'🗞 {e(n["source"])} · <a href="{e(n["link"])}">خبر اصلی، عکس و متن کامل</a>')
+    cnn_msgs = chunk(cnn_parts, "📺 <b>اخبار CNN</b>\n\n") if cnn_parts else ["📺 در این نوبت خبر تازه‌ای از CNN دریافت نشد."]
+
     # ---------- تحلیلگران
     an_parts, who = [], None
     for a in report.get("analysts", []):
@@ -134,4 +144,4 @@ def build(report, site_url=""):
     ana_msgs = chunk(ana)
 
     return {"summary": summary_txt, "gold": gold_txt, "iran": iran_txt,
-            "news": news_msgs, "analysts": an_msgs, "analysis": ana_msgs}
+            "news": news_msgs, "cnn": cnn_msgs, "analysts": an_msgs, "analysis": ana_msgs}

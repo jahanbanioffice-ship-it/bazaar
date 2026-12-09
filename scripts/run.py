@@ -145,6 +145,32 @@ def collect_analysts():
                         "source": it["source"], "link": it["link"], "published": it["published"]})
     return out
 
+def collect_cnn(now):
+    items = []
+    for name, url in cfg.CNN_FEEDS:
+        items += fx.fetch_feed(name, url, "en")
+    cutoff = now - timedelta(hours=30)
+    seen, fresh = set(), []
+    for it in items:
+        if not it["title"] or datetime.fromisoformat(it["published"]) < cutoff:
+            continue
+        k = norm_title(it["title"])
+        if k in seen:
+            continue
+        seen.add(k)
+        it["_score"] = score(it, now)
+        fresh.append(it)
+    fresh.sort(key=lambda x: x["_score"], reverse=True)
+    picked = fresh[: cfg.MAX_CNN]
+    for it in picked:
+        text = it["title"] + " " + it["summary"]
+        it["category"] = categorize(text)
+        it["impact"] = impact(text)
+        it["title_fa"] = to_fa(it["title"])
+        it["summary_fa"] = to_fa(it["summary"]) if it["summary"] else ""
+        it.pop("_score", None)
+    return picked
+
 
 # ---------------------------------------------------------------- تلگرام
 def tg_send(chat_id, text):
@@ -161,7 +187,7 @@ def send_telegram(tg):
         return
     msgs = [tg["summary"]]
     if cfg.TELEGRAM_MODE == "full":
-        msgs += [tg["gold"], tg["iran"]] + tg["news"] + tg["analysts"] + tg["analysis"]
+        msgs += [tg["gold"], tg["iran"]] + tg["news"] + tg.get("cnn", []) + tg["analysts"] + tg["analysis"]
     for chat in [c.strip() for c in cfg.TELEGRAM_CHAT_ID.split(",") if c.strip()]:
         for m in msgs:
             try:
@@ -199,6 +225,7 @@ def main():
     # ۳) اخبار و تحلیلگران
     news = collect_news(now)
     analysts = collect_analysts()
+    cnn = collect_cnn(now)
 
     # ۴) تحلیل
     go = an.gold_outlook(market["gold"]["stats"], market["dxy"]["stats"], market["us10y"]["stats"])
@@ -206,7 +233,7 @@ def main():
         "title": f"گزارش بازار — {local.strftime('%Y-%m-%d')} — نوبت {slot_name(local)}",
         "generated_utc": now.isoformat(), "generated_local": local.strftime("%Y-%m-%d %H:%M"),
         "tz": cfg.TZ_NAME, "market": market, "iran": iran, "iran_text": an.toman_text(iran),
-        "gold_outlook": go, "news": news, "analysts": analysts,
+        "gold_outlook": go, "news": news, "cnn": cnn, "analysts": analysts,
         "disclaimer": "این تحلیل صرفاً جهت اطلاع است و توصیهٔ مالی برای خرید یا فروش نیست.",
     }
     report["ai_analysis"] = an.gemini_analysis({
