@@ -164,7 +164,7 @@ def parse_feed(xml_text, source, lang):
         title = clean(txt("title"))
         src = source
         src_node = it.find("source")
-        if src_node is not None and src_node.text:  # Google News
+        if src_node is not None and src_node.text and "news.google" in link:  # Google News
             src = clean(src_node.text)
             title = re.sub(r"\s+-\s+" + re.escape(src) + r"$", "", title)
         desc = clean(txt("description") or txt("summary"))
