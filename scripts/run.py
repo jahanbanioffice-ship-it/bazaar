@@ -185,9 +185,7 @@ def send_telegram(tg):
     """ارسال خودکار به همهٔ شناسه‌ها (با کاما جدا). حالت full همهٔ بخش‌ها، حالت short فقط خلاصه."""
     if not (cfg.TELEGRAM_BOT_TOKEN and cfg.TELEGRAM_CHAT_ID):
         return
-    msgs = [tg["summary"]]
-    if cfg.TELEGRAM_MODE == "full":
-        msgs += [tg["gold"], tg["iran"]] + tg["news"] + tg.get("cnn", []) + tg["analysts"] + tg["analysis"]
+    msgs = tg["sequence"] if cfg.TELEGRAM_MODE == "full" else [tg["summary"]]
     for chat in [c.strip() for c in cfg.TELEGRAM_CHAT_ID.split(",") if c.strip()]:
         for m in msgs:
             try:
