@@ -1,0 +1,912 @@
+{
+ "title": "گزارش بازار — 2026-12-15 — نوبت ۹ صبح",
+ "generated_utc": "2026-12-15T07:19:19.053452+00:00",
+ "generated_local": "2026-12-15 10:19",
+ "tz": "Etc/GMT-3",
+ "market": {
+  "gold": {
+   "symbol": "GC=F",
+   "name": "طلا (اونس)",
+   "unit": "$",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 3723.6,
+    "date": "2026-12-15",
+    "chg_1d": 0.921506371381553,
+    "chg_1w": -1.9356903443235596,
+    "d_1w": -73.5001000000002,
+    "chg_1m": -4.186501299436484,
+    "chg_ytd": -13.996676044053114,
+    "sma20": 3700.4649899999995,
+    "sma50": 3921.8899939999997,
+    "sma200": 4332.897497,
+    "rsi14": 65.71430459531851,
+    "hi20": 3864.2,
+    "lo20": 3515.3999,
+    "hi60": 4376.3999,
+    "lo60": 3515.3999,
+    "hi52": 5318.3999,
+    "lo52": 3515.3999,
+    "vol20": 31.449523349674628
+   }
+  },
+  "silver": {
+   "symbol": "SI=F",
+   "name": "نقره (اونس)",
+   "unit": "$",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 42.835,
+    "date": "2026-12-15",
+    "chg_1d": 2.647975077881637,
+    "chg_1w": -4.650075683376365,
+    "d_1w": -2.0889999999999986,
+    "chg_1m": -12.636903183700099,
+    "chg_ytd": -39.28935880718861,
+    "sma20": 43.655649999999994,
+    "sma50": 50.08236,
+    "sma200": 64.387925,
+    "rsi14": 57.261846433820956,
+    "hi20": 47.288,
+    "lo20": 40.052,
+    "hi60": 65.932,
+    "lo60": 40.052,
+    "hi52": 115.08,
+    "lo52": 40.052,
+    "vol20": 58.01205976736187
+   }
+  },
+  "dxy": {
+   "symbol": "DX-Y.NYB",
+   "name": "شاخص دلار (DXY)",
+   "unit": "",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 106.034,
+    "date": "2026-12-15",
+    "chg_1d": 0.10762839879154829,
+    "chg_1w": 1.2354401374833124,
+    "d_1w": 1.2940000000000111,
+    "chg_1m": 2.537472198046631,
+    "chg_ytd": 7.736232473074578,
+    "sma20": 104.5962,
+    "sma50": 103.13388,
+    "sma200": 100.59522000000001,
+    "rsi14": 79.23238696109372,
+    "hi20": 106.034,
+    "lo20": 103.49,
+    "hi60": 106.034,
+    "lo60": 100.6,
+    "hi52": 106.034,
+    "lo52": 96.22,
+    "vol20": 4.9907447519419375
+   }
+  },
+  "us10y": {
+   "symbol": "^TNX",
+   "name": "بازده اوراق ۱۰ ساله آمریکا",
+   "unit": "%",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 4.859,
+    "date": "2026-12-14",
+    "chg_1d": -0.4915011263567526,
+    "chg_1w": -2.8976818545163763,
+    "d_1w": -0.14499999999999957,
+    "chg_1m": -4.781501077797367,
+    "chg_ytd": 16.0496775734416,
+    "sma20": 4.98135,
+    "sma50": 5.03226,
+    "sma200": 4.66848,
+    "rsi14": 44.547134935304975,
+    "hi20": 5.121,
+    "lo20": 4.848,
+    "hi60": 5.311,
+    "lo60": 4.837,
+    "hi52": 5.311,
+    "lo52": 3.962,
+    "vol20": 17.16259306861425
+   }
+  },
+  "brent": {
+   "symbol": "BZ=F",
+   "name": "نفت برنت",
+   "unit": "$",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 84.8,
+    "date": "2026-12-15",
+    "chg_1d": 0.02359046945032972,
+    "chg_1w": -6.556473829201104,
+    "d_1w": -5.950000000000003,
+    "chg_1m": -11.519198664440744,
+    "chg_ytd": 39.58847736625515,
+    "sma20": 91.284,
+    "sma50": 99.2948,
+    "sma200": 96.24950000000001,
+    "rsi14": 32.57655755015837,
+    "hi20": 95.66,
+    "lo20": 84.77,
+    "hi60": 117.64,
+    "lo60": 84.77,
+    "hi52": 118.35,
+    "lo52": 58.92,
+    "vol20": 31.963824144117048
+   }
+  },
+  "sp500": {
+   "symbol": "^GSPC",
+   "name": "شاخص S&P 500",
+   "unit": "",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 6984.58,
+    "date": "2026-12-14",
+    "chg_1d": -1.1546552255982445,
+    "chg_1w": -3.2946858030554305,
+    "d_1w": -237.96000000000004,
+    "chg_1m": -8.005636004499717,
+    "chg_ytd": 1.8387453225356287,
+    "sma20": 7238.68744,
+    "sma50": 7494.913382,
+    "sma200": 7374.579462999999,
+    "rsi14": 34.50617563387671,
+    "hi20": 7416.5898,
+    "lo20": 6910.3901,
+    "hi60": 7818.9302,
+    "lo60": 6910.3901,
+    "hi52": 7818.9302,
+    "lo52": 6343.7202,
+    "vol20": 27.328804291699083
+   }
+  }
+ },
+ "iran": {
+  "usd": 285200,
+  "eur": 308210,
+  "coin": 248685000,
+  "gold18": 24624600,
+  "source": "tgju.org",
+  "chg_prev": 0.0,
+  "coin_intrinsic": 249917439.49021813,
+  "gold18_intrinsic": 25607344.511067886,
+  "coin_bubble": -0.4931386512009972,
+  "gold18_bubble": -3.837744716728153,
+  "implied_usd_from_gold18": 274254.7520678913
+ },
+ "iran_text": [
+  "دلار بازار آزاد: ۲۸۵٬۲۰۰ تومان (منبع: tgju.org).",
+  "تغییر نسبت به نوبت قبل: ۰٫۰۰٪.",
+  "ارزش ذاتی سکه امامی با اونس و دلار فعلی حدود ۲۴۹٬۹۱۷٬۴۳۹ تومان است؛ حباب سکه -۰٫۵٪ (منفی — قیمت بازار زیر ارزش ذاتی است؛ احتمالاً نرخ دلار یا قیمت سکه به‌روز نیست).",
+  "حباب طلای ۱۸ عیار نسبت به ارزش جهانی: -۳٫۸٪.",
+  "قیمت طلا و سکه در ایران ≈ قیمت اونس × نرخ دلار آزاد + حباب. پس افت اونس می‌تواند با گران شدن دلار خنثی شود؛ هر دو را با هم ببین."
+ ],
+ "gold_outlook": {
+  "score": -2.5,
+  "bias": "نزولی",
+  "reasons": [
+   "قیمت زیر میانگین ۵۰ روزه است (روند کوتاه‌مدت منفی).",
+   "میانگین ۵۰ روزه زیر ۲۰۰ روزه است (روند میان‌مدت نزولی).",
+   "RSI برابر ۶۶ و در محدودهٔ خنثی است.",
+   "دلار جهانی در هفتهٔ گذشته قوی شده که به ضرر طلاست.",
+   "بازده اوراق ۱۰ ساله آمریکا پایین آمده؛ هزینهٔ نگهداری طلا کمتر شده."
+  ],
+  "levels": {
+   "res1": 3864.2,
+   "res2": 4376.3999,
+   "sup1": 3515.3999,
+   "sup2": 3515.3999
+  },
+  "scenarios": [
+   {
+    "name": "پایه",
+    "prob": 50,
+    "text": "نوسان بین ۳٬۵۱۵ و ۳٬۸۶۴ دلار در چند هفتهٔ آینده."
+   },
+   {
+    "name": "صعودی",
+    "prob": 12,
+    "text": "عبور از ۳٬۸۶۴ و حرکت به سمت ۴٬۳۷۶ دلار؛ محرک: ضعیف شدن دلار، افت بازده اوراق یا لحن ملایم فدرال رزرو."
+   },
+   {
+    "name": "نزولی",
+    "prob": 38,
+    "text": "شکست ۳٬۵۱۵ و افت به سمت ۳٬۵۱۵ دلار؛ محرک: تورم داغ آمریکا، افزایش بیشتر نرخ بهره یا فروش صندوق‌ها."
+   }
+  ]
+ },
+ "news": [
+  {
+   "title": "Iran war live: Qatari ship hit in Hormuz; Houthi missile downed near Riyadh",
+   "summary": "Iran's armed forces say eight tankers hit naval mines in the Strait of Hormuz over past day.",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "published": "2026-12-15T00:00:00+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "زنده جنگ ایران: کشتی قطری در هرمز مورد اصابت قرار گرفت. موشک حوثی ها در نزدیکی ریاض سرنگون شد",
+   "summary_fa": "نیروهای مسلح ایران می گویند طی روز گذشته هشت نفتکش با مین های دریایی در تنگه هرمز برخورد کردند."
+  },
+  {
+   "title": "Gold rises as lower oil prices ease inflation concerns, dollar caps gains",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOck1iUGJMd2lMdkFhTEgxYUx6aUFQcWhpTFkyZnBkQms4SWNSWkpvSHdfV2hodkd6MnZNLXFvVVUwd01rX3owcktMdVdqb1VWOWFkczBWc3NUaXZiRlpoS0Ytb1ViOVJIR0pBYTVKWV9KcFhMNVJ1NVFNbW1KS2hqcWItOW42Z0pNaGN6U2tmRTVmbzBSTWFNWElLVWNuNzk0Z01ET1NtamF1YzhNU2s5R0RwUXhGSlFoSjZ4UzNVakx5RV9xeVc0?oc=5",
+   "source": "Investing.com",
+   "lang": "en",
+   "published": "2026-12-15T04:45:04+00:00",
+   "category": "نفت و انرژی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "قیمت طلا با کاهش نگرانی های تورم و افزایش سقف دلار کاهش می یابد",
+   "summary_fa": ""
+  },
+  {
+   "title": "Gold price falls on dollar strength, higher energy prices stir hawkish Fed bets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk9OeFFObDZxMEt0a2hMSjMzbE1xOHlyRGo5WElZM3dZbng1SzhhOGhlRXpjSGVpMUpqMWdyYzNmeElVUXNsajNBaC1vbEtfTnFYVVdBSTQtOThTeDRRRFR5M0NENUFXTzQwa1lvVTlTRHFfUXFmVTFhWC1EZ3hpeWMwN3ZFZXc5QkdDNlNBUUsyYlBLMzJPWFo0VVFIbHI2NzVmM3hmaXNnUQ?oc=5",
+   "source": "Mining.com",
+   "lang": "en",
+   "published": "2026-12-15T04:23:47+00:00",
+   "category": "نفت و انرژی",
+   "impact": "طلا: احتمالاً منفی ▼",
+   "title_fa": "قیمت طلا با تقویت دلار کاهش می‌یابد، قیمت‌های بالاتر انرژی باعث تحریک فدرال‌رزرو می‌شود",
+   "summary_fa": ""
+  },
+  {
+   "title": "Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar",
+   "summary": "Gold futures fell for a third straight session since the Federal Reserve raised its benchmark interest rate and signaled the likelihood of more increases to come.",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main",
+   "source": "WSJ Markets",
+   "lang": "en",
+   "published": "2026-12-14T20:29:00+00:00",
+   "category": "اقتصاد جهانی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "آتی طلا باعث افزایش زیان در چشم انداز فدرال رزرو، دلار قوی آمریکا شد",
+   "summary_fa": "از زمانی که فدرال رزرو نرخ بهره پایه خود را افزایش داد و احتمال افزایش بیشتر در آینده را نشان داد، معاملات آتی طلا برای سومین جلسه متوالی کاهش یافت."
+  },
+  {
+   "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (GLD:NYSEARCA)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbEMtbk1mSi1CYVhrRWJWMWlkbzlzZE1OX0ZlSGEyR1Vnb1JGOVE4cWlyTnV1Z2lBZlNPb3ZlSlM4QzhhcjV6d3prdU1XNE5JQU9LWW44QWFTWF9QTHhTQUYzX0owOUY3Y2Z1M056TU1CeGE5TF9zV2hVdlM2bWc0ZFZCZFJMLTcta2dSMGlTbWxIQnpzR2NKZExMblFwVGxLVkxKUWtjallwaEZuVnM3MGZSTQ?oc=5",
+   "source": "Seeking Alpha",
+   "lang": "en",
+   "published": "2026-12-14T22:40:04+00:00",
+   "category": "اقتصاد جهانی",
+   "impact": "طلا: احتمالاً منفی ▼",
+   "title_fa": "کاهش قیمت طلا در برابر دلار قوی، چشم انداز افزایش بیشتر نرخ بهره فدرال رزرو (GLD:NYSEARCA)",
+   "summary_fa": ""
+  },
+  {
+   "title": "Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeldTZFd6b2VySUJ1V21HX0c5Y0xTRjgxaWhZaHcwMEk3WFp4dHR1VjdMZVFjWnlWY2xMT0hoMXlZcklaVkRvTUR2MGR2TlFTc2c0cEgzZWc4MWNZaG5XWWdjQW0tbk9ic0JhMnJYalAtOGtMYm1La2hMMFRjd2FYclh4TEs3TDN0WDRBckF4NWJsWVRpWVp0SHhQVkpiRXZVdjlNSWJVdXI3SDdlc0JZ?oc=5",
+   "source": "Coinpaper",
+   "lang": "en",
+   "published": "2026-12-14T21:11:11+00:00",
+   "category": "اقتصاد جهانی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "قیمت طلا امروز: XAU به 3700 دلار سقوط کرد زیرا افزایش نرخ بهره فدرال رزرو بر فلزات گرانبها فشار می آورد",
+   "summary_fa": ""
+  },
+  {
+   "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5",
+   "source": "Bloomberg",
+   "lang": "en",
+   "published": "2026-12-15T04:14:00+00:00",
+   "category": "اقتصاد جهانی",
+   "impact": "طلا: احتمالاً منفی ▼",
+   "title_fa": "طلا کاهش قیمت دلار شناور را حفظ می کند و برای افزایش نرخ بیشتر شرط بندی می کند",
+   "summary_fa": ""
+  },
+  {
+   "title": "Gold climbs to $3,700 as lower bond yields offset Fed rate rise bets and USD strength",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMVNsYkMzVWJmUmRWSkpleUtwLVJFQ0dlS01OdGpaN2F3d0J3ZDlFaGtkbXZjQ0RaMUJZbV9ZZWdRVWtsZFBTWVozNXZrZ2JsUVZmYlhsSnJOdDdpVENTQ1IzYWFRRGllX3RlUERlRmRYUFJZdm1NR1hETVA0N20tLTh0VVg5cmZBOTA4MXhxR2p6cnp4cXNuUWk4TFhEV2RsaXRzT2VTb3VfNkt5WjZCMmx5WFR3WWNTTWRrOXNKS3BNQU5tT3lKbjlEVzJzV1hjZTlDMnRsN19vczVXbk1VODBzQmpuQ1k?oc=5",
+   "source": "www.tmgm.com",
+   "lang": "en",
+   "published": "2026-12-15T04:56:08+00:00",
+   "category": "اقتصاد جهانی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "طلا به 3700 دلار صعود کرد زیرا بازدهی اوراق قرضه پایین، شرط‌های افزایش نرخ فدرال رزرو و تقویت دلار را جبران کرد.",
+   "summary_fa": ""
+  },
+  {
+   "title": "$3,700: Gold climbs as falling bond yields offset Fed rate-hike bets and USD strength",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMHN4ZEw1cVZNZm1VbmVaemhObEE3SVNQSVVhYVp5N3I5M1pvMTdmZk4xU1pvcnhGWFp2dFk3blJUMFFkWVRSTEZoN21VRWE4bHlReXRxT1BqUlRKRkUyS3YtYk1MZFd4TUVVTTVKZU9EYkRZd0hBb0JvT0VWanFKenVaYTFMTEpCbm16NjZZaUVTdE5QY1hVVy1uSkhLamU3MEFpSmVVWjR3YXJCODFIQW5IY21UY2hIX3pKNUZNdEVnWVpnWHdJSlNWaGFILThpTkg5X0J1STU1TVZ4WnVGQkZnYlU?oc=5",
+   "source": "www.tmgm.com",
+   "lang": "en",
+   "published": "2026-12-15T04:50:09+00:00",
+   "category": "اقتصاد جهانی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "3700 دلار: طلا با کاهش بازده اوراق قرضه افزایش نرخ‌های فدرال رزرو و تقویت دلار را جبران کرد.",
+   "summary_fa": ""
+  },
+  {
+   "title": "Gold advances to $3,700 as sliding bond yields counter Fed hike bets and bullish USD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbllOZm9EWk5FSUZZVkdVZWV1a1pIQzVGV3hlTVExY3U3LVgxdjdqcUhNV1FKbWFuR0pmVG9tSXhidEpoMWRjcWFVTlc5cDhyYUpIc29hMUxHTmJXal9xd3V4bE5TcjluVndaVGVicDI1ZEFnN3lLcEluOThWZ1ZsczFURG5qbFZzZGJ5NVI5R0thMHNnRElLaDQ4MERsSjFBempzY3BXRE9KMmplYWNSTl80c1FmSnFIM0ZpcmNmVWFIZUdJYU8zdnhWU3NhNlcyUkRvSUZSWGJyS21pOHF0bzlPYw?oc=5",
+   "source": "www.tmgm.com",
+   "lang": "en",
+   "published": "2026-12-15T04:46:08+00:00",
+   "category": "اقتصاد جهانی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "طلا به 3700 دلار رسید زیرا بازده اوراق قرضه کاهشی در مقابل شرط‌های افزایش فدرال رزرو و افزایش دلار آمریکا قرار گرفت.",
+   "summary_fa": ""
+  },
+  {
+   "title": "Gold holds drop on strong dollar, US rate hike expectations",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZktWdnZSVE9MY2xRTjZXcHUtVHRndmRyR0ZzcmczWFBhRGdjcTJaUWo3NW96Z0wyQnRQdXM2UG1OMGctMmM0SENobC16eW4zaHhEV2hVMlFyUWZacjJ1ajA1QkgyRjFhTmxXdEx0RUlZQ1pOazk4QmZQeFBZTnJjQ2tUX3ZHdHJGdkd2UzYxSQ?oc=5",
+   "source": "Crypto Briefing",
+   "lang": "en",
+   "published": "2026-12-15T00:17:14+00:00",
+   "category": "اقتصاد جهانی",
+   "impact": "طلا: احتمالاً منفی ▼",
+   "title_fa": "طلا تحت تاثیر انتظارات دلار قوی و افزایش نرخ بهره آمریکا افت می کند",
+   "summary_fa": ""
+  },
+  {
+   "title": "گلشن فتحی از کوچک‌زاده برای «توهین» به زنان شکایت کرد",
+   "summary": "گلشن فتحی، فعال مدنی، از مهدی کوچک‌زاده، نماینده مجلس، به دلیل اظهارات «توهین‌ و هتک حیثیت» زنان شکایت کیفری کرده است. در همین حال، کارزاری اینترنتی برای جمع‌آوری امضا در اعتراض به سخنان این نماینده و درخواست عذرخواهی…",
+   "link": "https://www.bbc.com/persian/articles/cv2d9w2re3wzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC فارسی",
+   "lang": "fa",
+   "published": "2026-12-14T15:28:51+00:00",
+   "category": "اقتصاد جهانی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "گلشن فتحی از کوچک‌زاده برای «توهین» به زنان شکایت کرد",
+   "summary_fa": "گلشن فتحی، فعال مدنی، از مهدی کوچک‌زاده، نماینده مجلس، به دلیل اظهارات «توهین‌ و هتک حیثیت» زنان شکایت کیفری کرده است. در همین حال، کارزاری اینترنتی برای جمع‌آوری امضا در اعتراض به سخنان این نماینده و درخواست عذرخواهی…"
+  },
+  {
+   "title": "«چرا مرا تهدیدی برای اقتصاد جهانی می‌نامند؟»؛ ماجرای جنجال‌ها بر سر فرانچسکا آلبانزه",
+   "summary": "فرانچسکا آلبانزه، نخستین زنی که به سمت گزارشگر ویژه سازمان ملل در امور سرزمین‌های اشغالی فلسطینی منصوب شده، می‌گوید علاقه‌ای ندارد سوژه خبرها باشد. با این حال، پس از آنکه دولت کاستاریکا با استناد به «دلایل امنیتی» از…",
+   "link": "https://www.bbc.com/persian/articles/c9kgm26z31e4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC فارسی",
+   "lang": "fa",
+   "published": "2026-12-15T05:30:45+00:00",
+   "category": "سیاست جهانی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "«چرا مرا تهدیدی برای اقتصاد جهانی می‌نامند؟»؛ ماجرای جنجال‌ها بر سر فرانچسکا آلبانزه",
+   "summary_fa": "فرانچسکا آلبانزه، نخستین زنی که به سمت گزارشگر ویژه سازمان ملل در امور سرزمین‌های اشغالی فلسطینی منصوب شده، می‌گوید علاقه‌ای ندارد سوژه خبرها باشد. با این حال، پس از آنکه دولت کاستاریکا با استناد به «دلایل امنیتی» از…"
+  },
+  {
+   "title": "از کشف کرم نواری یک‌متری تا ۳۸ انگل در مغز؛ داستان بیماری نادر یک زن بریتانیایی",
+   "summary": "لوری دنمن، زن ۴۲ ساله اهل ولز، نخستین بار زمانی متوجه مشکلی در سلامتی خود شد که یک کرم نواری یک‌متری در مدفوعش دید. چند سال بعد، پزشکان دریافتند که ۳۸ انگل در مغز او وجود دارد؛ عفونتی نادر که باعث سردردهای شدید، تشنج و…",
+   "link": "https://www.bbc.com/persian/articles/czrxe5n31z6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC فارسی",
+   "lang": "fa",
+   "published": "2026-12-15T03:20:09+00:00",
+   "category": "سیاست جهانی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "از کشف کرم نواری یک‌متری تا ۳۸ انگل در مغز؛ داستان بیماری نادر یک زن بریتانیایی",
+   "summary_fa": "لوری دنمن، زن ۴۲ ساله اهل ولز، نخستین بار زمانی متوجه مشکلی در سلامتی خود شد که یک کرم نواری یک‌متری در مدفوعش دید. چند سال بعد، پزشکان دریافتند که ۳۸ انگل در مغز او وجود دارد؛ عفونتی نادر که باعث سردردهای شدید، تشنج و…"
+  }
+ ],
+ "politics": [
+  {
+   "title": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
+   "summary": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
+   "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+   "source": "New York Times",
+   "lang": "en",
+   "published": "2026-12-15T05:29:03+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲",
+   "title_fa": "اختلافات بر سر جنگ در اوکراین در حالی که پوتین در اجلاس G20 سخنرانی می کند",
+   "summary_fa": "پرزیدنت ترامپ این نشست دو روزه را در استراحتگاه گلف خود در خارج از میامی برگزار می کند. او قرار است با شی جین پینگ، رهبر چین دیدار و با ویتنام توافقنامه تجاری امضا کند."
+  },
+  {
+   "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
+   "summary": "Missile strikes on the Tara Gas lay bare the human cost of keeping oil and gas flowing from Gulf waters.",
+   "link": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews",
+   "source": "WSJ World",
+   "lang": "en",
+   "published": "2026-12-15T02:00:00+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "12 ساعت وحشت در تانکری که دو بار توسط ایران مورد حمله قرار گرفت",
+   "summary_fa": "حملات موشکی به گاز تارا هزینه های انسانی را برای حفظ جریان نفت و گاز از آب های خلیج فارس به همراه داشت."
+  },
+  {
+   "title": "European leaders confront Putin over Ukraine war at G20 summit",
+   "summary": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President…",
+   "link": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+   "source": "France 24",
+   "lang": "en",
+   "published": "2026-12-15T00:55:58+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲",
+   "title_fa": "رودرروی رهبران اروپایی با پوتین بر سر جنگ اوکراین در اجلاس G20",
+   "summary_fa": "رهبران اروپایی روز دوشنبه در نشست سران گروه 20 در میامی با ولادیمیر پوتین، رئیس‌جمهور روسیه روبرو شدند و از او خواستند که پس از دفاع از تهاجم مسکو طی یک سخنرانی ویدئویی نادر، به جنگ در اوکراین پایان دهد. رئیس جمهور آمریکا…"
+  },
+  {
+   "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+   "summary": "The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.",
+   "link": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "published": "2026-12-15T02:22:15+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲",
+   "title_fa": "اسرائیل در اولین حمله تحت دولت جدید آیزنکوت به لبنان حمله کرد",
+   "summary_fa": "ارتش اسرائیل مدعی است که هدف از این حملات توقف تولید تسلیحات در شرق لبنان بوده است."
+  },
+  {
+   "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
+   "summary": "President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote video link to the summit in Doral, Florida, Putin said that…",
+   "link": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
+   "source": "France 24",
+   "lang": "en",
+   "published": "2026-12-14T20:07:37+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "پوتین در سخنرانی خود در G20 تهاجم روسیه به اوکراین را رد کرد",
+   "summary_fa": "ولادیمیر پوتین، رئیس جمهور روسیه روز دوشنبه در نشست گروه 20 که به میزبانی همتای آمریکایی خود دونالد ترامپ برگزار شد، تاکید کرد که روسیه به اوکراین حمله نکرده است. پوتین در سخنانی از طریق لینک ویدئویی از راه دور به نشست سران در دورال، فلوریدا، گفت که…"
+  },
+  {
+   "title": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnRPZmI0bF9sOUR4cm1XRnc5VjlLZ3ZLZGNZTTl1VVFkemhteUJBSWJRVUZPRjBmX2VuTWtwY1dXRWdiMDBRWlR5OVZhbnpsVXlwWlhXMHB0WjVFSFlCeDdRNXZlR3NLdHRhaFJVVlJId0ZiQ3c2T1NOV0tSSjhsZmd6QkxaOU43TXpBQzY4Yi1kbU5PQVlXRkx4alloUUZObXhIZ3UzS2RJU1BzdXc?oc=5",
+   "source": "AP News",
+   "lang": "en",
+   "published": "2026-12-15T05:01:00+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲",
+   "title_fa": "دریانوردان سوری در حملات پهپادی دریای سیاه در سواحل همسایگان اوکراین کشته شدند",
+   "summary_fa": ""
+  },
+  {
+   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "lang": "en",
+   "published": "2026-12-15T04:15:13+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲",
+   "title_fa": "ترامپ پس از سخنرانی پوتین در گروه 20 می گوید برای پایان دادن به جنگ در اوکراین برای تانگو دو نفر لازم است",
+   "summary_fa": "سه‌شنبه آخرین روز مذاکرات در میامی قبل از واگذاری ریاست گروه ۲۰ به بریتانیا برای رویداد سال آینده است."
+  },
+  {
+   "title": "Russia confirms three holiday ceasefires in Ukraine",
+   "summary": "Russia's armed forces on Monday pledged to observe ceasefires in Ukraine over Christmas and New Year holidays as the United Nations released figures showing the numbers of civilians killed and injured on Ukraine…",
+   "link": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine",
+   "source": "France 24",
+   "lang": "en",
+   "published": "2026-12-14T15:12:51+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً منفی ▼",
+   "title_fa": "روسیه سه آتش بس تعطیلات در اوکراین را تایید کرد",
+   "summary_fa": "نیروهای مسلح روسیه روز دوشنبه متعهد شدند که در تعطیلات کریسمس و سال نو در اوکراین آتش بس را رعایت کنند، زیرا سازمان ملل آماری را نشان می دهد که تعداد غیرنظامیان کشته و زخمی شده در اوکراین را نشان می دهد."
+  },
+  {
+   "title": "Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGxBdkxDbTFSaGg5OE5aQndlY3NBbjRlTkhnT1A3U0N0R184MXlmUWVqaXZnQWwzcEhZa0haVDkwcFF4ZFNiZHZVVmo3Qm8xdExKNS1Udl9Zd3I4d0VabTYyVldmZmZ6aHFlbk0yYU9MYVpuSDVwODY1TEJ5R1N2X0ZrTDhWc0xwZ3Bfa18zdm42QTI3cWxTRlVGVHpuV25oUTBB?oc=5",
+   "source": "AP News",
+   "lang": "en",
+   "published": "2026-12-14T22:27:00+00:00",
+   "kind": "politics",
+   "category": "سیاست و دیپلماسی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "پوتین به گروه 20 می گوید که روسیه برای صلح با اوکراین باز است، اما رهبران اروپایی به شدت پاسخ دادند",
+   "summary_fa": ""
+  },
+  {
+   "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+   "summary": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
+   "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+   "source": "New York Times",
+   "lang": "en",
+   "published": "2026-12-14T10:24:59+00:00",
+   "kind": "politics",
+   "category": "سیاست و دیپلماسی",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "چگونه آیزنکوت می تواند از نتانیاهو در مورد رویکرد اسرائیل به ایران جدا شود؟",
+   "summary_fa": "نخست‌وزیر جدید اسرائیل همچنان قول می‌دهد که از ایران مجهز به سلاح هسته‌ای جلوگیری کند. اما تحلیلگران می گویند که او به دیپلماسی، نه فقط زور، باز است."
+  },
+  {
+   "title": "Can Iran reform clerical rule under Mojtaba Khamenei?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JM0hLQjhwZExadkh6ME9yTkljZUJKelp0OURvQnJRSDV6NUVreDRYRVZMbW16OGxfTUYtQkxtQm1Cc0VtZDdqbXVxUi1SUmp4UFE?oc=5",
+   "source": "Iran International",
+   "lang": "en",
+   "published": "2026-12-15T02:12:33+00:00",
+   "kind": "politics",
+   "category": "سیاست و دیپلماسی",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "آیا ایران می تواند حکومت روحانیت در دوره مجتبی خامنه ای را اصلاح کند؟",
+   "summary_fa": ""
+  },
+  {
+   "title": "Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc080ZlZYX0doMkVCTGtBZU5pV1h2bWpEZHpOOWR2dzhseEY2OTZTSTNRRmpNWGpSQjRzazVsQ1dPZXRzY2hveURhNDlCXzBVTm03TUVzY0lteW04bTRvdGNIdm5JZGx3S0NKMFlWVHpIaHVKWjBwVGhIT0Vma0hMVHd3TlY1WkNQMU5ORGFRMzVYM2dlOFdselNOcHJDUjAwUHhyYmVVclBsWG93MnJETFI4RlVjNFBDYlNVQg?oc=5",
+   "source": "Reuters",
+   "lang": "en",
+   "published": "2026-12-14T19:26:45+00:00",
+   "kind": "politics",
+   "category": "سیاست و دیپلماسی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "پوتین می گوید روسیه آماده همکاری با اوکراین، آمریکا و اروپا برای حل و فصل صلح است",
+   "summary_fa": ""
+  }
+ ],
+ "cnn": [
+  {
+   "title": "Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjFmQVdHR0FMMFB3cXIwcmZWQm1KN3NIYXFNSXRqdk4wUXpPSUxWQlhNMkQ3MGNWWTZKQlNlU216SXpUbXhIUEFkdGd1NHoxSUppclV1bmEwbEtWTng4NzNkQUxzV2tkWk9vVGc3aU5RYTFCalZ4ZzNVYWhkTlJTTnlFVXM4VjRLX1R4Rl94ek9yN3M5V0o4SUZwb3VqT3kwVGZ3Sw?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2026-12-14T13:06:56+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "تماشا کنید: چگونه ایران به حمله به کشتی‌ها در تنگه هرمز، حتی در کریدور حفاظت‌شده آمریکا ادامه می‌دهد.",
+   "summary_fa": ""
+  },
+  {
+   "title": "G20 leaders greeted at Trump’s luxury resort with merch and gold statue",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13U1dOLUhfaXo4S3hqRF9PNndLVlpvS1EyekctbXd2OFFfOXBaSTVSd2RQWlo1bE9sTHFzMVplcEl2TzdLaHdDQ1kwWjhxZkZNcGh5aXZ6eGNyV0FJZU82azVld0Vtd2lYcEJKMW1rdVc4aFdKRFJhUFpMQ0FqQQ?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2026-12-15T00:28:00+00:00",
+   "category": "اقتصاد جهانی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "رهبران گروه 20 در اقامتگاه مجلل ترامپ با اجناس و مجسمه طلا استقبال کردند",
+   "summary_fa": ""
+  },
+  {
+   "title": "In a desert halfway across the world, Trump’s dream of escaping China’s stranglehold on critical minerals just took a hit",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxGVXRYcGNtNThHTlpTODRvMk5MQVpNVWZvR1dEa0VBaHdwSG9BdlpQSjZjQVlqdUR2aktOdmpzTkFiRnlUQU8ybDhwM3ZYYUlEeUtkVXpUd3p6Y2Y5ZjdjbGZ1U1hscTFFa2Vkd2ZSeUZBOUV0MENWcTdXZlk3RVhodkJuNkxY?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2026-12-15T06:38:39+00:00",
+   "category": "سیاست جهانی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "در صحرای نیمه راه جهان، رویای ترامپ برای فرار از چنگ چین بر روی مواد معدنی حیاتی ضربه خورد.",
+   "summary_fa": ""
+  },
+  {
+   "title": "CNN investigates Iranian strikes on Tara gas tanker",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORFVKYm05RU1VaWlGb2lkTk56cTdEdmtLSHlsQ0lXSi1icXJhZzk5Mjl3Uzlsd19aWGgzeUVpOFh0cWxvSElpRHlnNlJOR3NULUNRUHVSSmNkRnBpRWh3VEFqYlNBLWxJdXM2YmdqbFI2WGY4MlItNWZhemFPUFFzUXM3a28weEpkU1FSUS1haDRFM3NYNUNQbldRQ3R6WXd5Wk9KQlJTYTBkQVgzTlZUd2FVOTFBcmZQbHc?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2026-12-14T17:23:09+00:00",
+   "category": "ایران و منطقه",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "سی ان ان در حال بررسی حملات ایران به نفتکش تارا است",
+   "summary_fa": ""
+  },
+  {
+   "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXBoaXQ2TzVkR2FxdHdEM2dIa3I0R1dnYWRleHZPdkoxRTBfUTh0SC05ajRza3BvaVd5bFFDNnppUllESm41Ymt1UUxoV3paN3NDZFJKbjcza3RCaXMwRlU3MHdKYWFySGQ2N3NqZGtyaVZvQjFZd0hmSjI3UTBpV2JiNA?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2026-12-15T01:03:00+00:00",
+   "category": "سیاست جهانی",
+   "impact": "طلا: احتمالاً مثبت ▲",
+   "title_fa": "میلیاردر وارن بافت برای خانواده و همه کارمندان قدیمی دفتر مرکزی خود پول می گذارد",
+   "summary_fa": ""
+  },
+  {
+   "title": "Netanyahu vows to topple new Israeli government as protesters block Tel Aviv highway",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3eFlGVDZDNklNeTVZZURubmI2X0szRlBNc1RhNjJJUEtmWVVDQkdUb0VLbk9DY2hsRTB2QVpDTmZBQXlwRTdqbGJOdnA5ZDloWGtYN19wUWJicmp5NG9CM2MwNkpETUgxWlpsWjVR?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2026-12-14T23:55:19+00:00",
+   "category": "ایران و منطقه",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "در حالی که معترضان بزرگراه تل آویو را مسدود کرده اند، نتانیاهو قول داد دولت جدید اسرائیل را سرنگون کند",
+   "summary_fa": ""
+  },
+  {
+   "title": "Putin joins G20 via video conference, criticizes economic sanctions",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1FqREpxREduWHprZFZvRVJnU2xjUFB1RkJsemdDOWFOZVNvNUQ0X0R4eURraWJtdXRQdEN6bk85aVoxdk5GeWJpSlpkb1dfWmlNelg4MGFQaFV1eE8zSU04bThrZkdubW9HalFzMXlQb1BlWXpNM0I5YkRfODJFcElRUTlMOGQyQ3VlanlNUTFSQ2FuN1E?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2026-12-14T19:33:00+00:00",
+   "category": "سیاست جهانی",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "پوتین از طریق ویدئو کنفرانس به گروه 20 می پیوندد و از تحریم های اقتصادی انتقاد می کند",
+   "summary_fa": ""
+  },
+  {
+   "title": "Putin to G20: The War on Ukraine is Justified",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOEVCMUtaa0RCREZRcjhtU05XNGxoOUZpZGk1bkNrWmdOVW9HNkNDLTdLbmpzcnhNZEZXUkZNODl1bGpQVE9YeFJEWTRZZUtnR2NxdnZDYmJWcWJ3RHdJczYxMlFFNzNmeEsyOC1BZUQzY0h3MGo2cF9URzZhYlQzLWpIaVFQSmo5WTU5dTk0NXdBSXM?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2026-12-14T22:05:55+00:00",
+   "category": "سیاست جهانی",
+   "impact": "طلا: احتمالاً مثبت ▲",
+   "title_fa": "پوتین خطاب به گروه 20: جنگ با اوکراین موجه است",
+   "summary_fa": ""
+  }
+ ],
+ "analysts": [
+  {
+   "analyst": "Goldman Sachs",
+   "title": "Goldman Sachs forecasts that the price of gold could reach $5,600 per ounce by the end of 2028.",
+   "title_fa": "گلدمن ساکس پیش بینی می کند که قیمت طلا تا پایان سال 2028 به 5600 دلار در هر اونس برسد.",
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWk3dUV2YUM4WHUwMUJOT2MtZEMzLUtqTXVnLWlFYXNBUVY1VFJrV2daRTZjYUxJOXp6b0ZGc1JGb0RicXFPYmV4Y1lRU2lua3FHNnBZVWlycE5CYmZLd3pPMXFqeWpsRFBaMkVCMmxXWmhVUDhRQ1JuRHpiaHVyMTNmLXZCdlc2ck9GWDBBMEpULU9uX3VNVGhBMVBfTnRUR1YyR2taUnU?oc=5",
+   "published": "2026-12-15T05:31:59+00:00"
+  },
+  {
+   "analyst": "Goldman Sachs",
+   "title": "Was the RBA's gold sale a mistake? How it compares with 1997 and Britain's 'Brown's Bottom'",
+   "title_fa": "آیا فروش طلای RBA اشتباه بود؟ چگونه با سال 1997 و \"پایین قهوه ای\" بریتانیا مقایسه می شود؟",
+   "source": "Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkxJWDVHVjl4dXhEcFV4a0t2M09BdFc4UnhfOTMyODdEZ184RkZuVnBlTlpCWC1iNXJLeS1hdTlhT0FIT2pMNEFJUHh1S25teFJJZzVrcWFKTDZtRWVwRjJkUXJYNVJ2TU4tbkRhX1RxZmRIcVVPUDM4NkRBRTloNDJtLVhHaXVzTi00eXBLcU55SlhYRnpsYUI5VVh6cUU?oc=5",
+   "published": "2026-12-15T04:50:33+00:00"
+  },
+  {
+   "analyst": "J.P. Morgan",
+   "title": "JPMorgan Picks RWE and Centrica as Top European Utilities for 2027",
+   "title_fa": "JPMorgan RWE و Centrica را به عنوان برترین ابزارهای اروپایی برای سال 2027 انتخاب می کند",
+   "source": "JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTZtcFliU0Y2aFFrWmRPd0FMUnhuNm8wbWtvcUdmUVEzSUtRT1VfWjVfVUMxTW80dEZ6eURpOS0xMmxWLTNiRUt6QVQ3THItMnBpbTFXRzg5dWVjVVAyX0hxX19MQXl4b3VFaks4cC1DY290aVhuUjM2Nk5NNHBpX1NXek5kTXhqZGdTRDc2Sk9KcnNFM2ZVZg?oc=5",
+   "published": "2026-12-15T06:58:19+00:00"
+  },
+  {
+   "analyst": "J.P. Morgan",
+   "title": "Gold price can fall further on back of US Fed rate hikes – Former MIIF CEO warns",
+   "title_fa": "مدیر عامل سابق MIIF هشدار داد که قیمت طلا می تواند به دلیل افزایش نرخ بهره فدرال رزرو آمریکا بیشتر کاهش یابد",
+   "source": "MyJoyOnline",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlNIVGxiQjlSaWFnb1Byd3RPWFFkUktvT1JCZ0JlYWRqN3NHelRCQklXZkRiOU55Sm5UZWF5cjZpX0ZoMTlWMWxfcUdqNkZlOGZJeVg5M0diZmtGWkwwdm1lUV81WGZtQnNQOWJNejNyRlpHRFBLNHNoTTU1enF0dTROQjI3NWJYY3dGNUR3enpIbjd1dmhXQXVqQWd0Z2lxZXRIaEdoSjZZODQ?oc=5",
+   "published": "2026-12-14T18:53:13+00:00"
+  },
+  {
+   "analyst": "UBS",
+   "title": "Gold price prediction 2027: Down 14% in 2026 YTD, can gold recover from its worst year since 2013? Should you still buy?",
+   "title_fa": "پیش بینی قیمت طلا در سال 2027: کاهش 14 درصدی در سال 2026 YTD، آیا طلا می تواند از بدترین سال خود از سال 2013 به بعد بازگردد؟ آیا هنوز باید خرید کنید؟",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZHR2YXFVbmpMZDRjZTNmWER1V0lqVExMZjFvcEt2VE1uVXQ0dExhbjlXbjRheWZ1NDh4cmEyaWhXNnN5Y0NZbnlGREg2VnFwb0hJVGJDZ2hicGgwOE9TV0k4dmFRUmQ1cjFJeUg1dVpWeWxaRjgxZW1TcV9hV2JtZDZXUllPS1ZDM2pPYTNvWTVtd0ZycWcwVzlVSW1kbU9qNWpiZEdNNjJkbDRaZEVNeG5vOHFyYlhPR3ZzT0xwM0dkMm1RdFh1T2pQdm9HUkRtdGFTX25lUlRGa3BwVEN3NmNlYnVLNkxldlVTdGVPY1FEV0Jvb0V0bl9VOFYzT2MzTEwxZ21qeFd6alHSAZACQVVfeXFMUE9WTkRkZ0E0Q2VjOHRIek9DVHhWT2RQQUZqeHRpUlRudFZmSXFCZUhWemFtazZBZjRXUDNPUHFtckVhLVRScTB5ZkR0Z29sUDBmWGRJR0dWRTM1dXZLYlpLSTVlcE45YU1rc2RKWUM4dTVwY2w3RzJ4MEFtYWNyaVpLb3dnR1BjWEFZdm1LeG42aV9ibkp1ZHlUZnBFRHdlQ1VCeDJJUmZoa2Q3ZVJmQUhFeVA4eXQ5WUNZYW1GWHhSWUZzTUtud3JYU2t4dDdoTWhJYnNDbG9uYWtxRTUtYm1XR1I3RWphaGpURG5FTGREUTBsVmZnS2g2NThGWFlOVG1Dbm9fRG8wd3BVV1c5bEE?oc=5",
+   "published": "2026-12-15T07:13:21+00:00"
+  },
+  {
+   "analyst": "UBS",
+   "title": "Anthropic wins bullish initiations from UBS and BofA",
+   "title_fa": "Anthropic برنده شروع صعودی از UBS و BofA است",
+   "source": "Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUnIzaGp3VWpfWUJyQnpENzRmcDNzaG1NYV9UdnVnR1l6TkFaNWtmWjVWMmlGSTA0a0lwSktHZ2JDQnZsWnE2Sk96OVU1LUdZbnJ4TU1TRmxZX3cxbjFEamNLZUxxQ2xxeXBYTmR2allMeTZjS2szaWdtZ2RmZ2p2ckZBSnFaTTMwZXV0dFY2WjQyVi05Nm9EMDRvSEw2TDlKQWphWlp6ZDY4dWtha1hnYnV0UXJrN0ZucXlpeWZ6RGQ?oc=5",
+   "published": "2026-12-14T17:17:00+00:00"
+  },
+  {
+   "analyst": "Morgan Stanley",
+   "title": "Gold price prediction 2027: Down 14% in 2026 YTD, can gold recover from its worst year since 2013? Should you still buy?",
+   "title_fa": "پیش بینی قیمت طلا در سال 2027: کاهش 14 درصدی در سال 2026 YTD، آیا طلا می تواند از بدترین سال خود از سال 2013 به بعد بازگردد؟ آیا هنوز باید خرید کنید؟",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZHR2YXFVbmpMZDRjZTNmWER1V0lqVExMZjFvcEt2VE1uVXQ0dExhbjlXbjRheWZ1NDh4cmEyaWhXNnN5Y0NZbnlGREg2VnFwb0hJVGJDZ2hicGgwOE9TV0k4dmFRUmQ1cjFJeUg1dVpWeWxaRjgxZW1TcV9hV2JtZDZXUllPS1ZDM2pPYTNvWTVtd0ZycWcwVzlVSW1kbU9qNWpiZEdNNjJkbDRaZEVNeG5vOHFyYlhPR3ZzT0xwM0dkMm1RdFh1T2pQdm9HUkRtdGFTX25lUlRGa3BwVEN3NmNlYnVLNkxldlVTdGVPY1FEV0Jvb0V0bl9VOFYzT2MzTEwxZ21qeFd6alHSAZACQVVfeXFMUE9WTkRkZ0E0Q2VjOHRIek9DVHhWT2RQQUZqeHRpUlRudFZmSXFCZUhWemFtazZBZjRXUDNPUHFtckVhLVRScTB5ZkR0Z29sUDBmWGRJR0dWRTM1dXZLYlpLSTVlcE45YU1rc2RKWUM4dTVwY2w3RzJ4MEFtYWNyaVpLb3dnR1BjWEFZdm1LeG42aV9ibkp1ZHlUZnBFRHdlQ1VCeDJJUmZoa2Q3ZVJmQUhFeVA4eXQ5WUNZYW1GWHhSWUZzTUtud3JYU2t4dDdoTWhJYnNDbG9uYWtxRTUtYm1XR1I3RWphaGpURG5FTGREUTBsVmZnS2g2NThGWFlOVG1Dbm9fRG8wd3BVV1c5bEE?oc=5",
+   "published": "2026-12-15T07:13:21+00:00"
+  },
+  {
+   "analyst": "Morgan Stanley",
+   "title": "India Was The World's Favourite Underweight. Morgan Stanley Sees Six Triggers For A 2027 Comeback",
+   "title_fa": "هند کم وزن مورد علاقه جهان بود. مورگان استنلی شش محرک برای بازگشت در سال 2027 می بیند",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRTVYeTVJVUIwS2VUejNmRHlkTFEwQ1pKOGd1UEI4enA4ZGhjNGNfejJjUFdraThZaTVOVW44eXFGbk1nTjFUV01BTVk3cEM1WFkzSE5nV1h0OXlwLTlvaDNzbVFzbFF1YVltZnZXS3B5azY2WTR0U2JfS3lONFY2QzBwSWV3dHpHd01MTGsxUmZzUjRmQnRlTVk1SkhCRDE0OUFUdEk2anQ5bEpMNXBObW9XcDlhSUlKY1c2R0Z5RGdsQ29RdkF6QUFnaXVXNnUyd2xjQ1RRLXN1T1RiRFkwM1R0UWZ6ckpNa3lUU2JSUnY0VkNseFVKN0VlYlVYbmlCMmtyTjR1M1BLak1LUWVOeTJrazBXcDVRRzR3MGIySdIBpwJBVV95cUxPa3F4Ykl0Zmg0b0phSGZScFdOVWFlTWV3VVh0X0RlVlljeU1JOGJjQlpyRzR5ckkzWGRCQVBab0UzTXdDcDdYU1hiRUZ1dHhhLU14RzdPRmtpSjh6cjR0eGJCOHNTWWhITm1GVXBuRkdHcmxDNVVhM1B4RUFHdmhlRGVsUVE3aTBDYkVWU0RiSGxnMUNqZUtHNFJSTG9ZdDJNem81R0Q2dktZTzNmajBvMFA0Q0p0cUdmbk54dU80elV5aEFqMFVMSWEyMnhMREpCOXJORnZRejBmRmhrU0hzUUxpbk1nMEh2Q1VBeUFXcno4WGUzc1RvclE0a1huU0tBYUNZMFUtZldOekY1am9DeGgxUktnRjRHNTVrRGpoQlh6amZLSldF?oc=5",
+   "published": "2026-12-15T02:07:45+00:00"
+  },
+  {
+   "analyst": "Citi",
+   "title": "Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists",
+   "title_fa": "سیتی پیش بینی برنت برای سال 2026 را افزایش داد. در صورت تداوم اختلال در هرمز، شاهد نفت 150 دلاری خواهیم بود",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5UVWpBQWFNVy1reG1ZeFlEdlQxcWlxWkMzTFNfUmFKdVFZaWRqNm4zTFo5V05Pd2o5b3hpOXNLeWJ3Tm9XdzR1aEk1VWd1S29vaW1GUVZ1OTU5c0hsUE5fWnhUV1RoakRubVlGcW14cHBhaER0VzZmeDVFNGZkeEVUb2l6WGhtTVlBUXBMTFFYNkMwalRYZmYzQUItWEhDLUhiVkdaOFBoU0Q4Vnc?oc=5",
+   "published": "2026-12-14T22:56:16+00:00"
+  },
+  {
+   "analyst": "Citi",
+   "title": "Apple price forecast: Citi lifts target to $400 on higher earnings multiple",
+   "title_fa": "پیش‌بینی قیمت اپل: سیتی هدف خود را به 400 دلار در صورت افزایش درآمد چند برابر افزایش می‌دهد",
+   "source": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWF5a0dTdlRGR0FQU25TdW1OTk5YWHg4LV81eWhjeFliYWx6NTB5VEdQczFXeXJaNUNkY1RFZ21UelUwZThTN3dDS1FYbU5qLThYT2E3RVp3V1VHSktEWEJpNTFnenpwUnkzLWF4Q2lBTHk4UXlmRXBldmFCc2lBQ3JmWFE3YTRvaXpTQXZ5RnpMYlE?oc=5",
+   "published": "2026-12-14T13:56:47+00:00"
+  },
+  {
+   "analyst": "Bank of America",
+   "title": "Gold: Has the RBA Just Pulled Another Gordon Brown?",
+   "title_fa": "طلا: آیا RBA به تازگی گوردون براون دیگری را کشیده است؟",
+   "source": "The Dark Side Of The Boom",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV1c1RXFKMVJBYk5QcXlrYU9MdGFCeGVnM2VwdnRVWGhSSHlPSFI4RjcxSExnRjM1ZjFSWHhDb3VDS2w1ODY2Y3VkOEVDQjZPd2tlcEluVnV0bkwxa1RJQXoxNVdkQm5HZi1hbmxuN09CN2hxdERwckhQVjd1cjBuTVdEV3ZUdWc?oc=5",
+   "published": "2026-12-15T04:03:05+00:00"
+  },
+  {
+   "analyst": "Bank of America",
+   "title": "US Stocks Plunge Across the Board: Dow Falls Nearly 500 Points, Philadelphia Semiconductor Index Tumbles Over 3%, Gold and Silver Sink in Tandem",
+   "title_fa": "سهام ایالات متحده در سراسر جهان سقوط کرد: داو تقریباً 500 امتیاز سقوط کرد، شاخص نیمه هادی فیلادلفیا بیش از 3 درصد سقوط کرد، طلا و نقره پشت سر هم کاهش یافت.",
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44bzZTZjRWQUdIc1FidVZfOG9zaFU0Z3pWR2tjUmw1ekdoMDRtaENVUmR2N1FZdlJLTGtFSnJpZWNhUzh6bGdibE1CQVF0bDZHa01GT1N3c3IzWkI2ZmJSZE1iYU1hODVrWVJLR256eE9lLXl3Y3c?oc=5",
+   "published": "2026-12-14T23:35:00+00:00"
+  },
+  {
+   "analyst": "World Gold Council",
+   "title": "November Low May Be Back in Play for Gold Price As DXY Hits 21-Month High",
+   "title_fa": "پایین نوامبر ممکن است برای قیمت طلا به بازی بازگردد زیرا DXY به بالاترین سطح 21 ماهه می رسد",
+   "source": "BeInCrypto",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZ3FoMnJPNUhIblhUaVowSWRhaWY0bW9PcFR0QVZaOGFiUWJHRGpCZUNXUlJIOUEwMW40VGtnRHFUamdGdVRMU0swUTdKalFhN1QwT0R6aUZtLVI0YVpsT3FSMjFMSWZYTEh3?oc=5",
+   "published": "2026-12-15T02:37:28+00:00"
+  },
+  {
+   "analyst": "World Gold Council",
+   "title": "Gold’s November Low May Be Back in Play as DXY Hits 21-Month High",
+   "title_fa": "پایین ترین قیمت نوامبر طلا ممکن است به عنوان DXY به بالاترین سطح 21 ماهه بازگردد",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTGZNM05HdjVQQnpFbTBmOThqMmRxSXBMS3dmUU42RE1iaERGcHRsRE5YVzZIeHJIM0ZIa2FBTVNCMjQ0NGVkbWhWVlQ2NHlERGxpTV9fVnpnUUxyelFEYmlEaFB3RkdKNTA1eE1DZUNPSmd6WE9RR2h3MW10Rklwa3F4TmhTWDJaUzZOVkdfQTJOamhQY2hqV2h3RmI5UVdsWmxSUmp1VF83aTZ2TU55VDFXdm5MRXRib20wd0k2YmhhalE4LXBv?oc=5",
+   "published": "2026-12-14T20:45:04+00:00"
+  },
+  {
+   "analyst": "Saxo – Ole Hansen",
+   "title": "Gold price today slips 0.8% as key central banks decisions loom",
+   "title_fa": "قیمت طلا امروز با نزدیک شدن به تصمیمات کلیدی بانک مرکزی 0.8 درصد کاهش یافت",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYTJBTDRPNmZXWkxjYWdRNmg5dy1oV2IzQmExMFpiNlFFT1Y4U0NlMGl1cF8xVmFuV3l5VS15WVo4Y3NKWWFSS0JCdElCeXZJRFZoQ29UNjhUc0dNcnNfNHJQZEtOeVJxZUtuSTRWV2JXNGRFVnpNVmpuYjJmc3hwd1dCN1ExOUpHSTFLcGlHek9NNnZRdERnR0tZRXM0T2tBSGxqMm04OUlfcDBZb1ZDbWFHM1VsWWJHLXZj?oc=5",
+   "published": "2026-12-14T10:37:37+00:00"
+  },
+  {
+   "analyst": "Saxo – Ole Hansen",
+   "title": "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes",
+   "title_fa": "فدرال رزرو پس از اعلام افزایش بیشتر نرخ بهره، امید به افزایش قیمت طلا را کاهش داد",
+   "source": "Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOallCRkFjbW9OcFowQzdKaEdUcF9IMnp5aTBVMjh5LS1UaVlraDlCOTBkNUVoZ2hrdFVVQmJINHhyMFNmUVBrZlFEUHcxMnI0YlJYSU4xVnVoZkR0LWFUOHZQNk1EM2dxVUdVaWlvbFpOSVEtaU5CXzJWQW9BUHJKd3pRR185dGZJNXU5dHVKNXllck4xLTVFRlVxekhlOHlOeFRWRDRkdHVJU0RwTW1tOGtuRHFCUzczNmc?oc=5",
+   "published": "2026-12-09T20:45:39+00:00"
+  },
+  {
+   "analyst": "Ray Dalio",
+   "title": "Ray Dalio Says Heavily Indebted Governments Will ‘Almost Always Devalue’ Rather Than Default When Debt Becomes Unsustainable",
+   "title_fa": "ری دالیو می‌گوید زمانی که بدهی‌ها ناپایدار می‌شود، دولت‌های به شدت بدهکار «تقریباً همیشه به جای اینکه بدهی‌ها را پیش‌فرض کنند، ارزششان را کاهش می‌دهند»",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeElCcWlUdlRKMEVEbDZNNUVMTllqbFlxV1h6djJTLVE4Q3oyNWo2aVVzUXF4YlhkMjJCM1UwSXJONVB1SmU1WllhNzVrTGpCcFdUZlM1Rl9EclJ6YW9feVRxM2V3R29qbTJmaEI1NUUwNUFaMktTckRKXzQ1YlRGT0EyeWNKeXdpRWFLZlJ4RGY4RFE1UV9fdS1CeFM?oc=5",
+   "published": "2026-12-14T22:30:04+00:00"
+  },
+  {
+   "analyst": "Ray Dalio",
+   "title": "Anthropic’s Behind-the-Scenes CEO Revealed as Claude? Ray Dalio Admits He \"Consults\" It First for Guidance When Stuck on Critical Decisions",
+   "title_fa": "مدیر عامل پشت صحنه آنتروپیک به عنوان کلود معرفی شد؟ ری دالیو اعتراف می کند که وقتی در تصمیم گیری های حیاتی گیر می کند ابتدا برای راهنمایی با آن مشورت می کند.",
+   "source": "36Kr",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FMHdfREV2OGlPemdkVkg1a1pNSVFEZ3RESmJSNmU3QVgzQk9CLWlzTUoyWWFWd0d5ZHg0M1pORC1jbnpMYnpzRVlJU2lRV2pSM0NZ?oc=5",
+   "published": "2026-12-14T04:21:11+00:00"
+  },
+  {
+   "analyst": "Mohamed El-Erian",
+   "title": "Watch The more you tax, the more people will move, economist says - FNC",
+   "title_fa": "تماشا کنید، اقتصاددان می گوید - FNC هر چه بیشتر مالیات بدهید، افراد بیشتری جابجا می شوند",
+   "source": "FOX One",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRjgyR0wxX0RkRTlLcGhXOEd2QW04bjMzbF9tMjBjdmdSRXhob2RXRVBWR2c2WnpYbFBtdUxYVGVXaF85aWswLWduVmVUOVBCWEdnd1V6MXZqbW91RXNmdXdNcFlEdDlZVk5ON2FIWXh1eXlNNWdCblZkUHRxNzBUcnQ4SWdlUkllOGEyZ3lYRzNMWElEUGZVdUJZbExxQ0dfcGV1Mg?oc=5",
+   "published": "2026-12-15T00:55:59+00:00"
+  },
+  {
+   "analyst": "Mohamed El-Erian",
+   "title": "Mohamed A. El-Erian: U.S. dollar continues to strengthen",
+   "title_fa": "محمد الاریان: دلار آمریکا همچنان در حال تقویت است",
+   "source": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMFh0dlhUNFBQbm5FakF2elprTWU4VDJHdW5MblF2Q19qY1ZidlNJQ3ltY05wLVNJSFI5Y0t5X2xZSG1UNWRGU0RIYjhpWkcwb0xXSW9hbWdZUEY3aURoSFFHZDdoQ0ZScm5ISDRSaDJ1ZkJMeURJTUhRbkk3OWR2TmlEa1lNdw?oc=5",
+   "published": "2026-12-14T13:55:59+00:00"
+  },
+  {
+   "analyst": "Nouriel Roubini",
+   "title": "SP-Congress Seat-Sharing Deadlock Deepens As Rahul Gandhi Faces Village Advice | Newshour",
+   "title_fa": "وقتی راهول گاندی با مشاوره دهکده روبرو می شود، بن بست اشتراک صندلی های کنگره عمیق تر می شود | نیوشور",
+   "source": "Times Now",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdjVrSlBpNDY4akdLcWNlTzhZemdXVnB0X3FSZXJrVjEwd0xoQnpyZmZiNEE5azBySGt2WlFsSVg3RjVfNTd5azhWaU9GdVZTSW1qUEQ5eEs3UEhoQS1oM0FaeXJpNWl5S2RpamJKandJdTIxMHg4cjBCUFA5b3dwSVJDSEVJR19tSFA2SUs0c3dUSXI4MncwcVMtRktReGhZLU9LRW04bUZiS042Rmx2d3ZKSExEVWhxWWNhYURvcnoxOEJCeXZqMnhMdVBVREF5cVlqZlhvQQ?oc=5",
+   "published": "2026-12-13T18:28:12+00:00"
+  },
+  {
+   "analyst": "Nouriel Roubini",
+   "title": "Nouriel Roubini's 2027 Warning: Iran War, Trump's Turmoil & India's Global Rise | Frankly Speaking",
+   "title_fa": "هشدار 2027 نوریل روبینی: جنگ ایران، آشفتگی ترامپ و ظهور جهانی هند | صادقانه صحبت کردن",
+   "source": "Times Now",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdEFVMnlFLURzcF85dTB1RExELVJjaU9pYXZ2UVFBdjlvUVBwSEVQMG1zYUFYa3Y3VkxHYThUVFFONjZTYVVZQVdIcEhZRXhxcWVmREtXUlVfMGV0eUhlU2RLZF9Rdy1iQVRzMm53R2ZiNE5UY0tYaUVoUk1vTklyX0pqV0taQy1VTnM1XzRqS3F5NEp0bkxxSEtsbzlmUk16YmxEcmVGYjd2TEFSVVBhT2pzbUtxc1JOQzctR3pZUTlJc3RBNkpzNkR4ZjFTTTg0Vmxid0h6eEVLbFZ3bWc?oc=5",
+   "published": "2026-12-12T14:16:03+00:00"
+  },
+  {
+   "analyst": "Kenneth Rogoff",
+   "title": "Bradley Lecture: Can AI Solve the World’s Growing Debt Problem? – Lubar College of Business",
+   "title_fa": "سخنرانی بردلی: آیا هوش مصنوعی می‌تواند مشکل رو به رشد بدهی جهان را حل کند؟ – کالج بازرگانی لوبار",
+   "source": "UW-Milwaukee",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd3h3SklIaXBidDlGcFphbFNBVjBMMW05WEVaaHNXZzlHV3FMcVluX3BRdXVNSlBxTnloM1Q3d3h1ZXlfUms1NTk0UEdvdTN2MVJWelhGNWV6cGk5Zks1UzB3X09ueU1MTlUxY1BXRUhHUDM4d1BRTmMwVTJBeU1Ub2J1MXZPam0yUWl0RW5BMA?oc=5",
+   "published": "2026-12-14T18:58:33+00:00"
+  },
+  {
+   "analyst": "Kenneth Rogoff",
+   "title": "Second Stage’s Work of Devotion Announces Off-Broadway Cast",
+   "title_fa": "مرحله دوم Work of Devotion بازیگران خارج از برادوی را اعلام می کند",
+   "source": "Broadway Shows",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0h2Y0NQVFF3SjZJd24zbFN1c2VwNnRaVUlJWHUwb2FfMl9SUjlrdUhaNWJOSUdTdzYwVFU0clVXS1Z1RXQ4cjZiaEhFNndLZW41eHZhWjd1UFNnQkZ3QklGLUp0ZzhxU0sxRHRsZ1RxdWpqbTZneTJNUGtrTE1qNXZTSUZaX0tOTXhna21OOG8zU0hRNTRIZm1hS2w?oc=5",
+   "published": "2026-12-14T18:33:41+00:00"
+  },
+  {
+   "analyst": "Larry Summers",
+   "title": "Cullen Roche: Commodity and oil declines look real bad for Larry Summers inflation overlay",
+   "title_fa": "کالن روش: کاهش قیمت کالا و نفت برای پوشش تورمی لری سامرز بسیار بد به نظر می رسد",
+   "source": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR3ktTDJFRUxqMDc5X2p6WGpZem1fSElfdDk5aGVnQzdCRjBTX1M4SkV3am1sQmRqYVFyUXVCZC1pLUx6WW5Cd0tqaGhSQWVmd3BHTDJyd1VFVjVlemZKRjUyQ0djWTI3UVdhOGxTSS1FX1NaSWNWYVcycHNaV243QUFDLVUzQV90dUVWcjBEbGtUbW8?oc=5",
+   "published": "2026-12-14T23:55:44+00:00"
+  },
+  {
+   "analyst": "Larry Summers",
+   "title": "Paul Martin’s G20 Vision Reflected a Canada Bigger than its Borders",
+   "title_fa": "چشم انداز G20 پل مارتین، کانادایی بزرگتر از مرزهایش را منعکس می کند",
+   "source": "Policy Magazine",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWhHTEViYmdyTVRfT2MyRWtFNVotQzVqb3NVbVU4UnJQdFo2c1FJUGdRRHYzbDRRR0ZNb3hGeFhjREpWUXRBNERVWVZ6djFqRzJ1S1hqRWV3UFE4S3JwMHJkbFpzS2dnbXNnUUlTbnVUTHVyVWRYQ0Z1NVBjYWk3a21kbW9QQUdscnY3dzRsRFktZHNoOGVxR0U3aVBCZw?oc=5",
+   "published": "2026-12-14T22:45:16+00:00"
+  }
+ ],
+ "disclaimer": "این تحلیل صرفاً جهت اطلاع است و توصیهٔ مالی برای خرید یا فروش نیست.",
+ "ai_analysis": null,
+ "telegram": {
+  "summary": "📊 <b><u>گزارش بازار — 2026-12-15 — نوبت ۹ صبح</u></b>\n━━━━━━━━━━━━━━\n🟡 طلا: <b>۳٬۷۲۳٫۶</b> دلار  🟢▲ ۰٫۹۲٪\n💵 دلار آزاد: <b>۲۸۵٬۲۰۰</b> تومان\n🪙 سکه امامی: <b>۲۴۸٬۶۸۵٬۰۰۰</b> تومان\n📈 جهت کوتاه‌مدت طلا: <b>نزولی</b>\n\n📌 <b>مهم‌ترین خبرها:</b>\n• اختلافات بر سر جنگ در اوکراین در حالی که پوتین در اجلاس G20 سخنرانی می کند\n• 12 ساعت وحشت در تانکری که دو بار توسط ایران مورد حمله قرار گرفت\n• زنده جنگ ایران: کشتی قطری در هرمز مورد اصابت قرار گرفت. موشک حوثی ها در نزدیکی ریاض سرنگون شد\n• قیمت طلا با کاهش نگرانی های تورم و افزایش سقف دلار کاهش می یابد\n\n📑 <b><u>فهرست بخش‌ها</u></b>\n🟨 ۱. طلا (اونس جهانی)\n🟩 ۲. دلار و تومان\n🟧 ۳. سکه و طلای داخلی\n🟦 ۴. بازارهای جهانی\n🟥 ۵. اخبار سیاسی و جنگ\n⬜ ۶. اخبار اقتصادی و بازار\n🟪 ۷. اخبار CNN\n🟫 ۸. دیدگاه تحلیلگران\n\n🌐 <a href=\"https://jahanbanioffice-ship-it.github.io/bazaar/\">نسخهٔ کامل با نمودار در سایت</a>",
+  "gold": "🟨🟨🟨🟨🟨🟨🟨🟨🟨\n🟡 <b><u>بخش ۱ از ۸: طلا (اونس جهانی)</u></b>\n🟨🟨🟨🟨🟨🟨🟨🟨🟨\n\n▫️ قیمت: <b>۳٬۷۲۳٫۶</b> دلار\n▫️ روزانه: 🟢▲ ۰٫۹۲٪\n▫️ هفتگی: 🔴▼ ۱٫۹۴٪\n▫️ ماهانه: 🔴▼ ۴٫۱۹٪\n▫️ از ابتدای سال: 🔴▼ ۱۴٫۰۰٪\n▫️ سقف / کف ۵۲ هفته: ۵٬۳۱۸ / ۳٬۵۱۵\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>جهت کوتاه‌مدت</u></b>\n<b>نزولی</b>  (امتیاز -۲٫۵ از -۵ تا +۵)\n• قیمت زیر میانگین ۵۰ روزه است (روند کوتاه‌مدت منفی).\n• میانگین ۵۰ روزه زیر ۲۰۰ روزه است (روند میان‌مدت نزولی).\n• RSI برابر ۶۶ و در محدودهٔ خنثی است.\n• دلار جهانی در هفتهٔ گذشته قوی شده که به ضرر طلاست.\n• بازده اوراق ۱۰ ساله آمریکا پایین آمده؛ هزینهٔ نگهداری طلا کمتر شده.\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سطح‌های کلیدی</u></b>\n▫️ مقاومت: ۳٬۸۶۴  ،  ۴٬۳۷۶\n▫️ حمایت: ۳٬۵۱۵  ،  ۳٬۵۱۵\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سناریوها (۲ تا ۶ هفته)</u></b>\n⚪ <b>پایه — ۵۰٪</b>\nنوسان بین ۳٬۵۱۵ و ۳٬۸۶۴ دلار در چند هفتهٔ آینده.\n\n🟢 <b>صعودی — ۱۲٪</b>\nعبور از ۳٬۸۶۴ و حرکت به سمت ۴٬۳۷۶ دلار؛ محرک: ضعیف شدن دلار، افت بازده اوراق یا لحن ملایم فدرال رزرو.\n\n🔴 <b>نزولی — ۳۸٪</b>\nشکست ۳٬۵۱۵ و افت به سمت ۳٬۵۱۵ دلار؛ محرک: تورم داغ آمریکا، افزایش بیشتر نرخ بهره یا فروش صندوق‌ها.\n\n🟨 <i>پایان بخش طلا (اونس جهانی)</i>",
+  "toman": "🟩🟩🟩🟩🟩🟩🟩🟩🟩\n💵 <b><u>بخش ۲ از ۸: دلار و تومان</u></b>\n🟩🟩🟩🟩🟩🟩🟩🟩🟩\n<i>بازار آزاد</i>\n\n▫️ دلار آزاد: <b>۲۸۵٬۲۰۰</b> تومان\n▫️ نسبت به نوبت قبل: ⚪ ۰٫۰۰٪\n▫️ یک هفته: —\n▫️ یورو: ۳۰۸٬۲۱۰ تومان\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<i>منبع: tgju.org</i>\n\n🟩 <i>پایان بخش دلار و تومان</i>",
+  "coin": "🟧🟧🟧🟧🟧🟧🟧🟧🟧\n🪙 <b><u>بخش ۳ از ۸: سکه و طلای داخلی</u></b>\n🟧🟧🟧🟧🟧🟧🟧🟧🟧\n\n▫️ سکه امامی: <b>۲۴۸٬۶۸۵٬۰۰۰</b> تومان\n▫️ ارزش ذاتی سکه: ۲۴۹٬۹۱۷٬۴۳۹ تومان\n▫️ حباب سکه: <b>-۰٫۵٪</b>\n▫️ طلای ۱۸ عیار (گرم): <b>۲۴٬۶۲۴٬۶۰۰</b> تومان\n▫️ حباب طلای ۱۸: -۳٫۸٪\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n💡 قیمت طلا و سکه در ایران ≈ اونس جهانی × دلار آزاد + حباب. افت اونس می‌تواند با گران شدن دلار خنثی شود.\n\n🟧 <i>پایان بخش سکه و طلای داخلی</i>",
+  "iran": "🟩🟩🟩🟩🟩🟩🟩🟩🟩\n💵 <b><u>بخش ۲ از ۸: دلار و تومان</u></b>\n🟩🟩🟩🟩🟩🟩🟩🟩🟩\n<i>بازار آزاد</i>\n\n▫️ دلار آزاد: <b>۲۸۵٬۲۰۰</b> تومان\n▫️ نسبت به نوبت قبل: ⚪ ۰٫۰۰٪\n▫️ یک هفته: —\n▫️ یورو: ۳۰۸٬۲۱۰ تومان\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<i>منبع: tgju.org</i>\n\n🟩 <i>پایان بخش دلار و تومان</i>\n\n🟧🟧🟧🟧🟧🟧🟧🟧🟧\n🪙 <b><u>بخش ۳ از ۸: سکه و طلای داخلی</u></b>\n🟧🟧🟧🟧🟧🟧🟧🟧🟧\n\n▫️ سکه امامی: <b>۲۴۸٬۶۸۵٬۰۰۰</b> تومان\n▫️ ارزش ذاتی سکه: ۲۴۹٬۹۱۷٬۴۳۹ تومان\n▫️ حباب سکه: <b>-۰٫۵٪</b>\n▫️ طلای ۱۸ عیار (گرم): <b>۲۴٬۶۲۴٬۶۰۰</b> تومان\n▫️ حباب طلای ۱۸: -۳٫۸٪\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n💡 قیمت طلا و سکه در ایران ≈ اونس جهانی × دلار آزاد + حباب. افت اونس می‌تواند با گران شدن دلار خنثی شود.\n\n🟧 <i>پایان بخش سکه و طلای داخلی</i>",
+  "world": "🟦🟦🟦🟦🟦🟦🟦🟦🟦\n🌍 <b><u>بخش ۴ از ۸: بازارهای جهانی</u></b>\n🟦🟦🟦🟦🟦🟦🟦🟦🟦\n\n▫️ <b>شاخص دلار (DXY)</b>: ۱۰۶٫۰\n      روز 🟢▲ ۰٫۱۱٪ · هفته 🟢▲ ۱٫۲۴٪\n▫️ <b>بازده اوراق ۱۰ ساله آمریکا</b>: ۴٫۸۶٪\n      روز 🔴▼ ۰٫۴۹٪ · هفته 🔴▼ ۲٫۹۰٪\n▫️ <b>نفت برنت</b>: ۸۴٫۸\n      روز 🟢▲ ۰٫۰۲٪ · هفته 🔴▼ ۶٫۵۶٪\n▫️ <b>نقره (اونس)</b>: ۴۲٫۸\n      روز 🟢▲ ۲٫۶۵٪ · هفته 🔴▼ ۴٫۶۵٪\n▫️ <b>شاخص S&amp;P 500</b>: ۶٬۹۸۴٫۶\n      روز 🔴▼ ۱٫۱۵٪ · هفته 🔴▼ ۳٫۲۹٪\n\n🟦 <i>پایان بخش بازارهای جهانی</i>",
+  "politics": [
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n<i>BBC، رویترز، AP، الجزیره، نیویورک‌تایمز، گاردین، وال‌استریت ژورنال، فرانس۲۴، NPR، بلومبرگ، ایران اینترنشنال</i>\n\n▶️ <b><u>⚔️ جنگ و درگیری</u></b>\n\n<b>۱. اختلافات بر سر جنگ در اوکراین در حالی که پوتین در اجلاس G20 سخنرانی می کند</b>\nپرزیدنت ترامپ این نشست دو روزه را در استراحتگاه گلف خود در خارج از میامی برگزار می کند. او قرار است با شی جین پینگ، رهبر چین دیدار و با ویتنام توافقنامه تجاری امضا کند.\n<blockquote><b>Divisions Over War in Ukraine Show as Putin Addresses G20 Summit</b>\n“President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 New York Times · <a href=\"https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۲. 12 ساعت وحشت در تانکری که دو بار توسط ایران مورد حمله قرار گرفت</b>\nحملات موشکی به گاز تارا هزینه های انسانی را برای حفظ جریان نفت و گاز از آب های خلیج فارس به همراه داشت.\n<blockquote><b>The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran</b>\n“Missile strikes on the Tara Gas lay bare the human cost of keeping oil and gas flowing from Gulf waters.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 WSJ World · <a href=\"https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. رودرروی رهبران اروپایی با پوتین بر سر جنگ اوکراین در اجلاس G20</b>\nرهبران اروپایی روز دوشنبه در نشست سران گروه 20 در میامی با ولادیمیر پوتین، رئیس‌جمهور روسیه روبرو شدند و از او خواستند که پس از دفاع از تهاجم مسکو طی یک سخنرانی ویدئویی نادر، به جنگ در اوکراین پایان دهد. رئیس جمهور آمریکا…\n<blockquote><b>European leaders confront Putin over Ukraine war at G20 summit</b>\n“European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President…”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 France 24 · <a href=\"https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۴. اسرائیل در اولین حمله تحت دولت جدید آیزنکوت به لبنان حمله کرد</b>\nارتش اسرائیل مدعی است که هدف از این حملات توقف تولید تسلیحات در شرق لبنان بوده است.\n<blockquote><b>Israel strikes Lebanon in first attack under new Eisenkot government</b>\n“The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. پوتین در سخنرانی خود در G20 تهاجم روسیه به اوکراین را رد کرد</b>\nولادیمیر پوتین، رئیس جمهور روسیه روز دوشنبه در نشست گروه 20 که به میزبانی همتای آمریکایی خود دونالد ترامپ برگزار شد، تاکید کرد که روسیه به اوکراین حمله نکرده است. پوتین در سخنانی از طریق لینک ویدئویی از راه دور به نشست سران در دورال، فلوریدا، گفت که…\n<blockquote><b>Putin denies Russian 'invasion' of Ukraine in speech to G20</b>\n“President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote video link to the summit in Doral, Florida, Putin said that…”</blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 France 24 · <a href=\"https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20\">خبر اصلی، عکس و متن کامل</a>",
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>  <i>(ادامه)</i>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n\n<b>۶. دریانوردان سوری در حملات پهپادی دریای سیاه در سواحل همسایگان اوکراین کشته شدند</b>\n<blockquote><b>Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 AP News · <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnRPZmI0bF9sOUR4cm1XRnc5VjlLZ3ZLZGNZTTl1VVFkemhteUJBSWJRVUZPRjBmX2VuTWtwY1dXRWdiMDBRWlR5OVZhbnpsVXlwWlhXMHB0WjVFSFlCeDdRNXZlR3NLdHRhaFJVVlJId0ZiQ3c2T1NOV0tSSjhsZmd6QkxaOU43TXpBQzY4Yi1kbU5PQVlXRkx4alloUUZObXhIZ3UzS2RJU1BzdXc?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۷. ترامپ پس از سخنرانی پوتین در گروه 20 می گوید برای پایان دادن به جنگ در اوکراین برای تانگو دو نفر لازم است</b>\nسه‌شنبه آخرین روز مذاکرات در میامی قبل از واگذاری ریاست گروه ۲۰ به بریتانیا برای رویداد سال آینده است.\n<blockquote><b>Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20</b>\n“Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 BBC World · <a href=\"https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. روسیه سه آتش بس تعطیلات در اوکراین را تایید کرد</b>\nنیروهای مسلح روسیه روز دوشنبه متعهد شدند که در تعطیلات کریسمس و سال نو در اوکراین آتش بس را رعایت کنند، زیرا سازمان ملل آماری را نشان می دهد که تعداد غیرنظامیان کشته و زخمی شده در اوکراین را نشان می دهد.\n<blockquote><b>Russia confirms three holiday ceasefires in Ukraine</b>\n“Russia's armed forces on Monday pledged to observe ceasefires in Ukraine over Christmas and New Year holidays as the United Nations released figures showing the numbers of civilians killed and injured on Ukraine…”</blockquote>\n🔎 طلا: احتمالاً منفی ▼\n🗞 France 24 · <a href=\"https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>🏛 سیاست و دیپلماسی</u></b>\n\n<b>۹. پوتین به گروه 20 می گوید که روسیه برای صلح با اوکراین باز است، اما رهبران اروپایی به شدت پاسخ دادند</b>\n<blockquote><b>Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 AP News · <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGxBdkxDbTFSaGg5OE5aQndlY3NBbjRlTkhnT1A3U0N0R184MXlmUWVqaXZnQWwzcEhZa0haVDkwcFF4ZFNiZHZVVmo3Qm8xdExKNS1Udl9Zd3I4d0VabTYyVldmZmZ6aHFlbk0yYU9MYVpuSDVwODY1TEJ5R1N2X0ZrTDhWc0xwZ3Bfa18zdm42QTI3cWxTRlVGVHpuV25oUTBB?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۰. چگونه آیزنکوت می تواند از نتانیاهو در مورد رویکرد اسرائیل به ایران جدا شود؟</b>\nنخست‌وزیر جدید اسرائیل همچنان قول می‌دهد که از ایران مجهز به سلاح هسته‌ای جلوگیری کند. اما تحلیلگران می گویند که او به دیپلماسی، نه فقط زور، باز است.\n<blockquote><b>How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran</b>\n“The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.”</blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 New York Times · <a href=\"https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html\">خبر اصلی، عکس و متن کامل</a>",
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>  <i>(ادامه)</i>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n\n<b>۱۱. آیا ایران می تواند حکومت روحانیت در دوره مجتبی خامنه ای را اصلاح کند؟</b>\n<blockquote><b>Can Iran reform clerical rule under Mojtaba Khamenei?</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Iran International · <a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JM0hLQjhwZExadkh6ME9yTkljZUJKelp0OURvQnJRSDV6NUVreDRYRVZMbW16OGxfTUYtQkxtQm1Cc0VtZDdqbXVxUi1SUmp4UFE?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۲. پوتین می گوید روسیه آماده همکاری با اوکراین، آمریکا و اروپا برای حل و فصل صلح است</b>\n<blockquote><b>Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 Reuters · <a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPc080ZlZYX0doMkVCTGtBZU5pV1h2bWpEZHpOOWR2dzhseEY2OTZTSTNRRmpNWGpSQjRzazVsQ1dPZXRzY2hveURhNDlCXzBVTm03TUVzY0lteW04bTRvdGNIdm5JZGx3S0NKMFlWVHpIaHVKWjBwVGhIT0Vma0hMVHd3TlY1WkNQMU5ORGFRMzVYM2dlOFdselNOcHJDUjAwUHhyYmVVclBsWG93MnJETFI4RlVjNFBDYlNVQg?oc=5\">خبر اصلی، عکس و متن کامل</a>\n\n🟥 <i>پایان بخش اخبار سیاسی و جنگ</i>"
+  ],
+  "news": [
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n▶️ <b><u>🇮🇷 ایران و منطقه</u></b>\n\n<b>۱. زنده جنگ ایران: کشتی قطری در هرمز مورد اصابت قرار گرفت. موشک حوثی ها در نزدیکی ریاض سرنگون شد</b>\nنیروهای مسلح ایران می گویند طی روز گذشته هشت نفتکش با مین های دریایی در تنگه هرمز برخورد کردند.\n<blockquote><b>Iran war live: Qatari ship hit in Hormuz; Houthi missile downed near Riyadh</b>\n“Iran's armed forces say eight tankers hit naval mines in the Strait of Hormuz over past day.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>🛢 نفت و انرژی</u></b>\n\n<b>۲. قیمت طلا با کاهش نگرانی های تورم و افزایش سقف دلار کاهش می یابد</b>\n<blockquote><b>Gold rises as lower oil prices ease inflation concerns, dollar caps gains</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 Investing.com · <a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOck1iUGJMd2lMdkFhTEgxYUx6aUFQcWhpTFkyZnBkQms4SWNSWkpvSHdfV2hodkd6MnZNLXFvVVUwd01rX3owcktMdVdqb1VWOWFkczBWc3NUaXZiRlpoS0Ytb1ViOVJIR0pBYTVKWV9KcFhMNVJ1NVFNbW1KS2hqcWItOW42Z0pNaGN6U2tmRTVmbzBSTWFNWElLVWNuNzk0Z01ET1NtamF1YzhNU2s5R0RwUXhGSlFoSjZ4UzNVakx5RV9xeVc0?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. قیمت طلا با تقویت دلار کاهش می‌یابد، قیمت‌های بالاتر انرژی باعث تحریک فدرال‌رزرو می‌شود</b>\n<blockquote><b>Gold price falls on dollar strength, higher energy prices stir hawkish Fed bets</b></blockquote>\n🔎 طلا: احتمالاً منفی ▼\n🗞 Mining.com · <a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk9OeFFObDZxMEt0a2hMSjMzbE1xOHlyRGo5WElZM3dZbng1SzhhOGhlRXpjSGVpMUpqMWdyYzNmeElVUXNsajNBaC1vbEtfTnFYVVdBSTQtOThTeDRRRFR5M0NENUFXTzQwa1lvVTlTRHFfUXFmVTFhWC1EZ3hpeWMwN3ZFZXc5QkdDNlNBUUsyYlBLMzJPWFo0VVFIbHI2NzVmM3hmaXNnUQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>💹 اقتصاد جهانی</u></b>\n\n<b>۴. آتی طلا باعث افزایش زیان در چشم انداز فدرال رزرو، دلار قوی آمریکا شد</b>\nاز زمانی که فدرال رزرو نرخ بهره پایه خود را افزایش داد و احتمال افزایش بیشتر در آینده را نشان داد، معاملات آتی طلا برای سومین جلسه متوالی کاهش یافت.\n<blockquote><b>Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar</b>\n“Gold futures fell for a third straight session since the Federal Reserve raised its benchmark interest rate and signaled the likelihood of more increases to come.”</blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 WSJ Markets · <a href=\"https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. کاهش قیمت طلا در برابر دلار قوی، چشم انداز افزایش بیشتر نرخ بهره فدرال رزرو (GLD:NYSEARCA)</b>\n<blockquote><b>Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (GLD:NYSEARCA)</b></blockquote>\n🔎 طلا: احتمالاً منفی ▼\n🗞 Seeking Alpha · <a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPbEMtbk1mSi1CYVhrRWJWMWlkbzlzZE1OX0ZlSGEyR1Vnb1JGOVE4cWlyTnV1Z2lBZlNPb3ZlSlM4QzhhcjV6d3prdU1XNE5JQU9LWW44QWFTWF9QTHhTQUYzX0owOUY3Y2Z1M056TU1CeGE5TF9zV2hVdlM2bWc0ZFZCZFJMLTcta2dSMGlTbWxIQnpzR2NKZExMblFwVGxLVkxKUWtjallwaEZuVnM3MGZSTQ?oc=5\">خبر اصلی، عکس و متن کامل</a>",
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>  <i>(ادامه)</i>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n<b>۶. قیمت طلا امروز: XAU به 3700 دلار سقوط کرد زیرا افزایش نرخ بهره فدرال رزرو بر فلزات گرانبها فشار می آورد</b>\n<blockquote><b>Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 Coinpaper · <a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPeldTZFd6b2VySUJ1V21HX0c5Y0xTRjgxaWhZaHcwMEk3WFp4dHR1VjdMZVFjWnlWY2xMT0hoMXlZcklaVkRvTUR2MGR2TlFTc2c0cEgzZWc4MWNZaG5XWWdjQW0tbk9ic0JhMnJYalAtOGtMYm1La2hMMFRjd2FYclh4TEs3TDN0WDRBckF4NWJsWVRpWVp0SHhQVkpiRXZVdjlNSWJVdXI3SDdlc0JZ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۷. طلا کاهش قیمت دلار شناور را حفظ می کند و برای افزایش نرخ بیشتر شرط بندی می کند</b>\n<blockquote><b>Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes</b></blockquote>\n🔎 طلا: احتمالاً منفی ▼\n🗞 Bloomberg · <a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. طلا به 3700 دلار صعود کرد زیرا بازدهی اوراق قرضه پایین، شرط‌های افزایش نرخ فدرال رزرو و تقویت دلار را جبران کرد.</b>\n<blockquote><b>Gold climbs to $3,700 as lower bond yields offset Fed rate rise bets and USD strength</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 www.tmgm.com · <a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMVNsYkMzVWJmUmRWSkpleUtwLVJFQ0dlS01OdGpaN2F3d0J3ZDlFaGtkbXZjQ0RaMUJZbV9ZZWdRVWtsZFBTWVozNXZrZ2JsUVZmYlhsSnJOdDdpVENTQ1IzYWFRRGllX3RlUERlRmRYUFJZdm1NR1hETVA0N20tLTh0VVg5cmZBOTA4MXhxR2p6cnp4cXNuUWk4TFhEV2RsaXRzT2VTb3VfNkt5WjZCMmx5WFR3WWNTTWRrOXNKS3BNQU5tT3lKbjlEVzJzV1hjZTlDMnRsN19vczVXbk1VODBzQmpuQ1k?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۹. 3700 دلار: طلا با کاهش بازده اوراق قرضه افزایش نرخ‌های فدرال رزرو و تقویت دلار را جبران کرد.</b>\n<blockquote><b>$3,700: Gold climbs as falling bond yields offset Fed rate-hike bets and USD strength</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 www.tmgm.com · <a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMHN4ZEw1cVZNZm1VbmVaemhObEE3SVNQSVVhYVp5N3I5M1pvMTdmZk4xU1pvcnhGWFp2dFk3blJUMFFkWVRSTEZoN21VRWE4bHlReXRxT1BqUlRKRkUyS3YtYk1MZFd4TUVVTTVKZU9EYkRZd0hBb0JvT0VWanFKenVaYTFMTEpCbm16NjZZaUVTdE5QY1hVVy1uSkhLamU3MEFpSmVVWjR3YXJCODFIQW5IY21UY2hIX3pKNUZNdEVnWVpnWHdJSlNWaGFILThpTkg5X0J1STU1TVZ4WnVGQkZnYlU?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۰. طلا به 3700 دلار رسید زیرا بازده اوراق قرضه کاهشی در مقابل شرط‌های افزایش فدرال رزرو و افزایش دلار آمریکا قرار گرفت.</b>\n<blockquote><b>Gold advances to $3,700 as sliding bond yields counter Fed hike bets and bullish USD</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 www.tmgm.com · <a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbllOZm9EWk5FSUZZVkdVZWV1a1pIQzVGV3hlTVExY3U3LVgxdjdqcUhNV1FKbWFuR0pmVG9tSXhidEpoMWRjcWFVTlc5cDhyYUpIc29hMUxHTmJXal9xd3V4bE5TcjluVndaVGVicDI1ZEFnN3lLcEluOThWZ1ZsczFURG5qbFZzZGJ5NVI5R0thMHNnRElLaDQ4MERsSjFBempzY3BXRE9KMmplYWNSTl80c1FmSnFIM0ZpcmNmVWFIZUdJYU8zdnhWU3NhNlcyUkRvSUZSWGJyS21pOHF0bzlPYw?oc=5\">خبر اصلی، عکس و متن کامل</a>",
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>  <i>(ادامه)</i>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n<b>۱۱. طلا تحت تاثیر انتظارات دلار قوی و افزایش نرخ بهره آمریکا افت می کند</b>\n<blockquote><b>Gold holds drop on strong dollar, US rate hike expectations</b></blockquote>\n🔎 طلا: احتمالاً منفی ▼\n🗞 Crypto Briefing · <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPZktWdnZSVE9MY2xRTjZXcHUtVHRndmRyR0ZzcmczWFBhRGdjcTJaUWo3NW96Z0wyQnRQdXM2UG1OMGctMmM0SENobC16eW4zaHhEV2hVMlFyUWZacjJ1ajA1QkgyRjFhTmxXdEx0RUlZQ1pOazk4QmZQeFBZTnJjQ2tUX3ZHdHJGdkd2UzYxSQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۲. گلشن فتحی از کوچک‌زاده برای «توهین» به زنان شکایت کرد</b>\nگلشن فتحی، فعال مدنی، از مهدی کوچک‌زاده، نماینده مجلس، به دلیل اظهارات «توهین‌ و هتک حیثیت» زنان شکایت کیفری کرده است. در همین حال، کارزاری اینترنتی برای جمع‌آوری امضا در اعتراض به سخنان این نماینده و درخواست عذرخواهی…\n🔎 اثر مستقیم مشخصی ندارد\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/cv2d9w2re3wzo?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>🌐 سیاست جهانی</u></b>\n\n<b>۱۳. «چرا مرا تهدیدی برای اقتصاد جهانی می‌نامند؟»؛ ماجرای جنجال‌ها بر سر فرانچسکا آلبانزه</b>\nفرانچسکا آلبانزه، نخستین زنی که به سمت گزارشگر ویژه سازمان ملل در امور سرزمین‌های اشغالی فلسطینی منصوب شده، می‌گوید علاقه‌ای ندارد سوژه خبرها باشد. با این حال، پس از آنکه دولت کاستاریکا با استناد به «دلایل امنیتی» از…\n🔎 اثر مستقیم مشخصی ندارد\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/c9kgm26z31e4o?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۴. از کشف کرم نواری یک‌متری تا ۳۸ انگل در مغز؛ داستان بیماری نادر یک زن بریتانیایی</b>\nلوری دنمن، زن ۴۲ ساله اهل ولز، نخستین بار زمانی متوجه مشکلی در سلامتی خود شد که یک کرم نواری یک‌متری در مدفوعش دید. چند سال بعد، پزشکان دریافتند که ۳۸ انگل در مغز او وجود دارد؛ عفونتی نادر که باعث سردردهای شدید، تشنج و…\n🔎 اثر مستقیم مشخصی ندارد\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/czrxe5n31z6o?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n\n⬜ <i>پایان بخش اخبار اقتصادی و بازار</i>"
+  ],
+  "cnn": [
+   "🟪🟪🟪🟪🟪🟪🟪🟪🟪\n📺 <b><u>بخش ۷ از ۸: اخبار CNN</u></b>\n🟪🟪🟪🟪🟪🟪🟪🟪🟪\n\n<b>۱. تماشا کنید: چگونه ایران به حمله به کشتی‌ها در تنگه هرمز، حتی در کریدور حفاظت‌شده آمریکا ادامه می‌دهد.</b>\n<blockquote><b>Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjFmQVdHR0FMMFB3cXIwcmZWQm1KN3NIYXFNSXRqdk4wUXpPSUxWQlhNMkQ3MGNWWTZKQlNlU216SXpUbXhIUEFkdGd1NHoxSUppclV1bmEwbEtWTng4NzNkQUxzV2tkWk9vVGc3aU5RYTFCalZ4ZzNVYWhkTlJTTnlFVXM4VjRLX1R4Rl94ek9yN3M5V0o4SUZwb3VqT3kwVGZ3Sw?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۲. رهبران گروه 20 در اقامتگاه مجلل ترامپ با اجناس و مجسمه طلا استقبال کردند</b>\n<blockquote><b>G20 leaders greeted at Trump’s luxury resort with merch and gold statue</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE13U1dOLUhfaXo4S3hqRF9PNndLVlpvS1EyekctbXd2OFFfOXBaSTVSd2RQWlo1bE9sTHFzMVplcEl2TzdLaHdDQ1kwWjhxZkZNcGh5aXZ6eGNyV0FJZU82azVld0Vtd2lYcEJKMW1rdVc4aFdKRFJhUFpMQ0FqQQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. در صحرای نیمه راه جهان، رویای ترامپ برای فرار از چنگ چین بر روی مواد معدنی حیاتی ضربه خورد.</b>\n<blockquote><b>In a desert halfway across the world, Trump’s dream of escaping China’s stranglehold on critical minerals just took a hit</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxGVXRYcGNtNThHTlpTODRvMk5MQVpNVWZvR1dEa0VBaHdwSG9BdlpQSjZjQVlqdUR2aktOdmpzTkFiRnlUQU8ybDhwM3ZYYUlEeUtkVXpUd3p6Y2Y5ZjdjbGZ1U1hscTFFa2Vkd2ZSeUZBOUV0MENWcTdXZlk3RVhodkJuNkxY?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۴. سی ان ان در حال بررسی حملات ایران به نفتکش تارا است</b>\n<blockquote><b>CNN investigates Iranian strikes on Tara gas tanker</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxORFVKYm05RU1VaWlGb2lkTk56cTdEdmtLSHlsQ0lXSi1icXJhZzk5Mjl3Uzlsd19aWGgzeUVpOFh0cWxvSElpRHlnNlJOR3NULUNRUHVSSmNkRnBpRWh3VEFqYlNBLWxJdXM2YmdqbFI2WGY4MlItNWZhemFPUFFzUXM3a28weEpkU1FSUS1haDRFM3NYNUNQbldRQ3R6WXd5Wk9KQlJTYTBkQVgzTlZUd2FVOTFBcmZQbHc?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. میلیاردر وارن بافت برای خانواده و همه کارمندان قدیمی دفتر مرکزی خود پول می گذارد</b>\n<blockquote><b>Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXBoaXQ2TzVkR2FxdHdEM2dIa3I0R1dnYWRleHZPdkoxRTBfUTh0SC05ajRza3BvaVd5bFFDNnppUllESm41Ymt1UUxoV3paN3NDZFJKbjcza3RCaXMwRlU3MHdKYWFySGQ2N3NqZGtyaVZvQjFZd0hmSjI3UTBpV2JiNA?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۶. در حالی که معترضان بزرگراه تل آویو را مسدود کرده اند، نتانیاهو قول داد دولت جدید اسرائیل را سرنگون کند</b>\n<blockquote><b>Netanyahu vows to topple new Israeli government as protesters block Tel Aviv highway</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFB3eFlGVDZDNklNeTVZZURubmI2X0szRlBNc1RhNjJJUEtmWVVDQkdUb0VLbk9DY2hsRTB2QVpDTmZBQXlwRTdqbGJOdnA5ZDloWGtYN19wUWJicmp5NG9CM2MwNkpETUgxWlpsWjVR?oc=5\">خبر اصلی، عکس و متن کامل</a>",
+   "🟪🟪🟪🟪🟪🟪🟪🟪🟪\n📺 <b><u>بخش ۷ از ۸: اخبار CNN</u></b>  <i>(ادامه)</i>\n🟪🟪🟪🟪🟪🟪🟪🟪🟪\n\n<b>۷. پوتین از طریق ویدئو کنفرانس به گروه 20 می پیوندد و از تحریم های اقتصادی انتقاد می کند</b>\n<blockquote><b>Putin joins G20 via video conference, criticizes economic sanctions</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1FqREpxREduWHprZFZvRVJnU2xjUFB1RkJsemdDOWFOZVNvNUQ0X0R4eURraWJtdXRQdEN6bk85aVoxdk5GeWJpSlpkb1dfWmlNelg4MGFQaFV1eE8zSU04bThrZkdubW9HalFzMXlQb1BlWXpNM0I5YkRfODJFcElRUTlMOGQyQ3VlanlNUTFSQ2FuN1E?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. پوتین خطاب به گروه 20: جنگ با اوکراین موجه است</b>\n<blockquote><b>Putin to G20: The War on Ukraine is Justified</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNOEVCMUtaa0RCREZRcjhtU05XNGxoOUZpZGk1bkNrWmdOVW9HNkNDLTdLbmpzcnhNZEZXUkZNODl1bGpQVE9YeFJEWTRZZUtnR2NxdnZDYmJWcWJ3RHdJczYxMlFFNzNmeEsyOC1BZUQzY0h3MGo2cF9URzZhYlQzLWpIaVFQSmo5WTU5dTk0NXdBSXM?oc=5\">خبر اصلی، عکس و متن کامل</a>\n\n🟪 <i>پایان بخش اخبار CNN</i>"
+  ],
+  "analysts": [
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n<i>۷ روز اخیر — پیش‌بینی بانک‌ها در ۲۰۲۶ بارها اصلاح شد؛ جهت کلی را ببین، نه عدد دقیق را.</i>\n\n👤 <b><u>Goldman Sachs</u></b>\n• گلدمن ساکس پیش بینی می کند که قیمت طلا تا پایان سال 2028 به 5600 دلار در هر اونس برسد.\n<blockquote>Goldman Sachs forecasts that the price of gold could reach $5,600 per ounce by the end of 2028.</blockquote><a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWk3dUV2YUM4WHUwMUJOT2MtZEMzLUtqTXVnLWlFYXNBUVY1VFJrV2daRTZjYUxJOXp6b0ZGc1JGb0RicXFPYmV4Y1lRU2lua3FHNnBZVWlycE5CYmZLd3pPMXFqeWpsRFBaMkVCMmxXWmhVUDhRQ1JuRHpiaHVyMTNmLXZCdlc2ck9GWDBBMEpULU9uX3VNVGhBMVBfTnRUR1YyR2taUnU?oc=5\">Vietnam.vn</a> · 2026-12-15\n• آیا فروش طلای RBA اشتباه بود؟ چگونه با سال 1997 و \"پایین قهوه ای\" بریتانیا مقایسه می شود؟\n<blockquote>Was the RBA's gold sale a mistake? How it compares with 1997 and Britain's 'Brown's Bottom'</blockquote><a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkxJWDVHVjl4dXhEcFV4a0t2M09BdFc4UnhfOTMyODdEZ184RkZuVnBlTlpCWC1iNXJLeS1hdTlhT0FIT2pMNEFJUHh1S25teFJJZzVrcWFKTDZtRWVwRjJkUXJYNVJ2TU4tbkRhX1RxZmRIcVVPUDM4NkRBRTloNDJtLVhHaXVzTi00eXBLcU55SlhYRnpsYUI5VVh6cUU?oc=5\">Nacionale</a> · 2026-12-15\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>J.P. Morgan</u></b>\n• JPMorgan RWE و Centrica را به عنوان برترین ابزارهای اروپایی برای سال 2027 انتخاب می کند\n<blockquote>JPMorgan Picks RWE and Centrica as Top European Utilities for 2027</blockquote><a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTZtcFliU0Y2aFFrWmRPd0FMUnhuNm8wbWtvcUdmUVEzSUtRT1VfWjVfVUMxTW80dEZ6eURpOS0xMmxWLTNiRUt6QVQ3THItMnBpbTFXRzg5dWVjVVAyX0hxX19MQXl4b3VFaks4cC1DY290aVhuUjM2Nk5NNHBpX1NXek5kTXhqZGdTRDc2Sk9KcnNFM2ZVZg?oc=5\">JournalArta</a> · 2026-12-15\n• مدیر عامل سابق MIIF هشدار داد که قیمت طلا می تواند به دلیل افزایش نرخ بهره فدرال رزرو آمریکا بیشتر کاهش یابد\n<blockquote>Gold price can fall further on back of US Fed rate hikes – Former MIIF CEO warns</blockquote><a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlNIVGxiQjlSaWFnb1Byd3RPWFFkUktvT1JCZ0JlYWRqN3NHelRCQklXZkRiOU55Sm5UZWF5cjZpX0ZoMTlWMWxfcUdqNkZlOGZJeVg5M0diZmtGWkwwdm1lUV81WGZtQnNQOWJNejNyRlpHRFBLNHNoTTU1enF0dTROQjI3NWJYY3dGNUR3enpIbjd1dmhXQXVqQWd0Z2lxZXRIaEdoSjZZODQ?oc=5\">MyJoyOnline</a> · 2026-12-14",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>UBS</u></b>\n• پیش بینی قیمت طلا در سال 2027: کاهش 14 درصدی در سال 2026 YTD، آیا طلا می تواند از بدترین سال خود از سال 2013 به بعد بازگردد؟ آیا هنوز باید خرید کنید؟\n<blockquote>Gold price prediction 2027: Down 14% in 2026 YTD, can gold recover from its worst year since 2013? Should you still buy?</blockquote><a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZHR2YXFVbmpMZDRjZTNmWER1V0lqVExMZjFvcEt2VE1uVXQ0dExhbjlXbjRheWZ1NDh4cmEyaWhXNnN5Y0NZbnlGREg2VnFwb0hJVGJDZ2hicGgwOE9TV0k4dmFRUmQ1cjFJeUg1dVpWeWxaRjgxZW1TcV9hV2JtZDZXUllPS1ZDM2pPYTNvWTVtd0ZycWcwVzlVSW1kbU9qNWpiZEdNNjJkbDRaZEVNeG5vOHFyYlhPR3ZzT0xwM0dkMm1RdFh1T2pQdm9HUkRtdGFTX25lUlRGa3BwVEN3NmNlYnVLNkxldlVTdGVPY1FEV0Jvb0V0bl9VOFYzT2MzTEwxZ21qeFd6alHSAZACQVVfeXFMUE9WTkRkZ0E0Q2VjOHRIek9DVHhWT2RQQUZqeHRpUlRudFZmSXFCZUhWemFtazZBZjRXUDNPUHFtckVhLVRScTB5ZkR0Z29sUDBmWGRJR0dWRTM1dXZLYlpLSTVlcE45YU1rc2RKWUM4dTVwY2w3RzJ4MEFtYWNyaVpLb3dnR1BjWEFZdm1LeG42aV9ibkp1ZHlUZnBFRHdlQ1VCeDJJUmZoa2Q3ZVJmQUhFeVA4eXQ5WUNZYW1GWHhSWUZzTUtud3JYU2t4dDdoTWhJYnNDbG9uYWtxRTUtYm1XR1I3RWphaGpURG5FTGREUTBsVmZnS2g2NThGWFlOVG1Dbm9fRG8wd3BVV1c5bEE?oc=5\">Livemint</a> · 2026-12-15\n• Anthropic برنده شروع صعودی از UBS و BofA است\n<blockquote>Anthropic wins bullish initiations from UBS and BofA</blockquote><a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUnIzaGp3VWpfWUJyQnpENzRmcDNzaG1NYV9UdnVnR1l6TkFaNWtmWjVWMmlGSTA0a0lwSktHZ2JDQnZsWnE2Sk96OVU1LUdZbnJ4TU1TRmxZX3cxbjFEamNLZUxxQ2xxeXBYTmR2allMeTZjS2szaWdtZ2RmZ2p2ckZBSnFaTTMwZXV0dFY2WjQyVi05Nm9EMDRvSEw2TDlKQWphWlp6ZDY4dWtha1hnYnV0UXJrN0ZucXlpeWZ6RGQ?oc=5\">Proactive financial news</a> · 2026-12-14",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Morgan Stanley</u></b>\n• پیش بینی قیمت طلا در سال 2027: کاهش 14 درصدی در سال 2026 YTD، آیا طلا می تواند از بدترین سال خود از سال 2013 به بعد بازگردد؟ آیا هنوز باید خرید کنید؟\n<blockquote>Gold price prediction 2027: Down 14% in 2026 YTD, can gold recover from its worst year since 2013? Should you still buy?</blockquote><a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZHR2YXFVbmpMZDRjZTNmWER1V0lqVExMZjFvcEt2VE1uVXQ0dExhbjlXbjRheWZ1NDh4cmEyaWhXNnN5Y0NZbnlGREg2VnFwb0hJVGJDZ2hicGgwOE9TV0k4dmFRUmQ1cjFJeUg1dVpWeWxaRjgxZW1TcV9hV2JtZDZXUllPS1ZDM2pPYTNvWTVtd0ZycWcwVzlVSW1kbU9qNWpiZEdNNjJkbDRaZEVNeG5vOHFyYlhPR3ZzT0xwM0dkMm1RdFh1T2pQdm9HUkRtdGFTX25lUlRGa3BwVEN3NmNlYnVLNkxldlVTdGVPY1FEV0Jvb0V0bl9VOFYzT2MzTEwxZ21qeFd6alHSAZACQVVfeXFMUE9WTkRkZ0E0Q2VjOHRIek9DVHhWT2RQQUZqeHRpUlRudFZmSXFCZUhWemFtazZBZjRXUDNPUHFtckVhLVRScTB5ZkR0Z29sUDBmWGRJR0dWRTM1dXZLYlpLSTVlcE45YU1rc2RKWUM4dTVwY2w3RzJ4MEFtYWNyaVpLb3dnR1BjWEFZdm1LeG42aV9ibkp1ZHlUZnBFRHdlQ1VCeDJJUmZoa2Q3ZVJmQUhFeVA4eXQ5WUNZYW1GWHhSWUZzTUtud3JYU2t4dDdoTWhJYnNDbG9uYWtxRTUtYm1XR1I3RWphaGpURG5FTGREUTBsVmZnS2g2NThGWFlOVG1Dbm9fRG8wd3BVV1c5bEE?oc=5\">Livemint</a> · 2026-12-15\n• هند کم وزن مورد علاقه جهان بود. مورگان استنلی شش محرک برای بازگشت در سال 2027 می بیند\n<blockquote>India Was The World's Favourite Underweight. Morgan Stanley Sees Six Triggers For A 2027 Comeback</blockquote><a href=\"https://news.google.com/rss/articles/CBMinwJBVV95cUxPRTVYeTVJVUIwS2VUejNmRHlkTFEwQ1pKOGd1UEI4enA4ZGhjNGNfejJjUFdraThZaTVOVW44eXFGbk1nTjFUV01BTVk3cEM1WFkzSE5nV1h0OXlwLTlvaDNzbVFzbFF1YVltZnZXS3B5azY2WTR0U2JfS3lONFY2QzBwSWV3dHpHd01MTGsxUmZzUjRmQnRlTVk1SkhCRDE0OUFUdEk2anQ5bEpMNXBObW9XcDlhSUlKY1c2R0Z5RGdsQ29RdkF6QUFnaXVXNnUyd2xjQ1RRLXN1T1RiRFkwM1R0UWZ6ckpNa3lUU2JSUnY0VkNseFVKN0VlYlVYbmlCMmtyTjR1M1BLak1LUWVOeTJrazBXcDVRRzR3MGIySdIBpwJBVV95cUxPa3F4Ykl0Zmg0b0phSGZScFdOVWFlTWV3VVh0X0RlVlljeU1JOGJjQlpyRzR5ckkzWGRCQVBab0UzTXdDcDdYU1hiRUZ1dHhhLU14RzdPRmtpSjh6cjR0eGJCOHNTWWhITm1GVXBuRkdHcmxDNVVhM1B4RUFHdmhlRGVsUVE3aTBDYkVWU0RiSGxnMUNqZUtHNFJSTG9ZdDJNem81R0Q2dktZTzNmajBvMFA0Q0p0cUdmbk54dU80elV5aEFqMFVMSWEyMnhMREpCOXJORnZRejBmRmhrU0hzUUxpbk1nMEh2Q1VBeUFXcno4WGUzc1RvclE0a1huU0tBYUNZMFUtZldOekY1am9DeGgxUktnRjRHNTVrRGpoQlh6amZLSldF?oc=5\">NDTV Profit</a> · 2026-12-15\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Citi</u></b>\n• سیتی پیش بینی برنت برای سال 2026 را افزایش داد. در صورت تداوم اختلال در هرمز، شاهد نفت 150 دلاری خواهیم بود\n<blockquote>Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists</blockquote><a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5UVWpBQWFNVy1reG1ZeFlEdlQxcWlxWkMzTFNfUmFKdVFZaWRqNm4zTFo5V05Pd2o5b3hpOXNLeWJ3Tm9XdzR1aEk1VWd1S29vaW1GUVZ1OTU5c0hsUE5fWnhUV1RoakRubVlGcW14cHBhaER0VzZmeDVFNGZkeEVUb2l6WGhtTVlBUXBMTFFYNkMwalRYZmYzQUItWEhDLUhiVkdaOFBoU0Q4Vnc?oc=5\">EnergyNow.com</a> · 2026-12-14\n• پیش‌بینی قیمت اپل: سیتی هدف خود را به 400 دلار در صورت افزایش درآمد چند برابر افزایش می‌دهد\n<blockquote>Apple price forecast: Citi lifts target to $400 on higher earnings multiple</blockquote><a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWF5a0dTdlRGR0FQU25TdW1OTk5YWHg4LV81eWhjeFliYWx6NTB5VEdQczFXeXJaNUNkY1RFZ21UelUwZThTN3dDS1FYbU5qLThYT2E3RVp3V1VHSktEWEJpNTFnenpwUnkzLWF4Q2lBTHk4UXlmRXBldmFCc2lBQ3JmWFE3YTRvaXpTQXZ5RnpMYlE?oc=5\">Traders Union</a> · 2026-12-14",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Bank of America</u></b>\n• طلا: آیا RBA به تازگی گوردون براون دیگری را کشیده است؟\n<blockquote>Gold: Has the RBA Just Pulled Another Gordon Brown?</blockquote><a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNV1c1RXFKMVJBYk5QcXlrYU9MdGFCeGVnM2VwdnRVWGhSSHlPSFI4RjcxSExnRjM1ZjFSWHhDb3VDS2w1ODY2Y3VkOEVDQjZPd2tlcEluVnV0bkwxa1RJQXoxNVdkQm5HZi1hbmxuN09CN2hxdERwckhQVjd1cjBuTVdEV3ZUdWc?oc=5\">The Dark Side Of The Boom</a> · 2026-12-15\n• سهام ایالات متحده در سراسر جهان سقوط کرد: داو تقریباً 500 امتیاز سقوط کرد، شاخص نیمه هادی فیلادلفیا بیش از 3 درصد سقوط کرد، طلا و نقره پشت سر هم کاهش یافت.\n<blockquote>US Stocks Plunge Across the Board: Dow Falls Nearly 500 Points, Philadelphia Semiconductor Index Tumbles Over 3%, Gold and Silver Sink in Tandem</blockquote><a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE44bzZTZjRWQUdIc1FidVZfOG9zaFU0Z3pWR2tjUmw1ekdoMDRtaENVUmR2N1FZdlJLTGtFSnJpZWNhUzh6bGdibE1CQVF0bDZHa01GT1N3c3IzWkI2ZmJSZE1iYU1hODVrWVJLR256eE9lLXl3Y3c?oc=5\">BigGo Finance</a> · 2026-12-14\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>World Gold Council</u></b>\n• پایین نوامبر ممکن است برای قیمت طلا به بازی بازگردد زیرا DXY به بالاترین سطح 21 ماهه می رسد\n<blockquote>November Low May Be Back in Play for Gold Price As DXY Hits 21-Month High</blockquote><a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZ3FoMnJPNUhIblhUaVowSWRhaWY0bW9PcFR0QVZaOGFiUWJHRGpCZUNXUlJIOUEwMW40VGtnRHFUamdGdVRMU0swUTdKalFhN1QwT0R6aUZtLVI0YVpsT3FSMjFMSWZYTEh3?oc=5\">BeInCrypto</a> · 2026-12-15\n• پایین ترین قیمت نوامبر طلا ممکن است به عنوان DXY به بالاترین سطح 21 ماهه بازگردد\n<blockquote>Gold’s November Low May Be Back in Play as DXY Hits 21-Month High</blockquote><a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOTGZNM05HdjVQQnpFbTBmOThqMmRxSXBMS3dmUU42RE1iaERGcHRsRE5YVzZIeHJIM0ZIa2FBTVNCMjQ0NGVkbWhWVlQ2NHlERGxpTV9fVnpnUUxyelFEYmlEaFB3RkdKNTA1eE1DZUNPSmd6WE9RR2h3MW10Rklwa3F4TmhTWDJaUzZOVkdfQTJOamhQY2hqV2h3RmI5UVdsWmxSUmp1VF83aTZ2TU55VDFXdm5MRXRib20wd0k2YmhhalE4LXBv?oc=5\">TradingView</a> · 2026-12-14\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Saxo – Ole Hansen</u></b>\n• قیمت طلا امروز با نزدیک شدن به تصمیمات کلیدی بانک مرکزی 0.8 درصد کاهش یافت\n<blockquote>Gold price today slips 0.8% as key central banks decisions loom</blockquote><a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYTJBTDRPNmZXWkxjYWdRNmg5dy1oV2IzQmExMFpiNlFFT1Y4U0NlMGl1cF8xVmFuV3l5VS15WVo4Y3NKWWFSS0JCdElCeXZJRFZoQ29UNjhUc0dNcnNfNHJQZEtOeVJxZUtuSTRWV2JXNGRFVnpNVmpuYjJmc3hwd1dCN1ExOUpHSTFLcGlHek9NNnZRdERnR0tZRXM0T2tBSGxqMm04OUlfcDBZb1ZDbWFHM1VsWWJHLXZj?oc=5\">TradingView</a> · 2026-12-14\n• فدرال رزرو پس از اعلام افزایش بیشتر نرخ بهره، امید به افزایش قیمت طلا را کاهش داد\n<blockquote>Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes</blockquote><a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOallCRkFjbW9OcFowQzdKaEdUcF9IMnp5aTBVMjh5LS1UaVlraDlCOTBkNUVoZ2hrdFVVQmJINHhyMFNmUVBrZlFEUHcxMnI0YlJYSU4xVnVoZkR0LWFUOHZQNk1EM2dxVUdVaWlvbFpOSVEtaU5CXzJWQW9BUHJKd3pRR185dGZJNXU5dHVKNXllck4xLTVFRlVxekhlOHlOeFRWRDRkdHVJU0RwTW1tOGtuRHFCUzczNmc?oc=5\">Forbes Middle East</a> · 2026-12-09",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Ray Dalio</u></b>\n• ری دالیو می‌گوید زمانی که بدهی‌ها ناپایدار می‌شود، دولت‌های به شدت بدهکار «تقریباً همیشه به جای اینکه بدهی‌ها را پیش‌فرض کنند، ارزششان را کاهش می‌دهند»\n<blockquote>Ray Dalio Says Heavily Indebted Governments Will ‘Almost Always Devalue’ Rather Than Default When Debt Becomes Unsustainable</blockquote><a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNeElCcWlUdlRKMEVEbDZNNUVMTllqbFlxV1h6djJTLVE4Q3oyNWo2aVVzUXF4YlhkMjJCM1UwSXJONVB1SmU1WllhNzVrTGpCcFdUZlM1Rl9EclJ6YW9feVRxM2V3R29qbTJmaEI1NUUwNUFaMktTckRKXzQ1YlRGT0EyeWNKeXdpRWFLZlJ4RGY4RFE1UV9fdS1CeFM?oc=5\">Yahoo Finance</a> · 2026-12-14\n• مدیر عامل پشت صحنه آنتروپیک به عنوان کلود معرفی شد؟ ری دالیو اعتراف می کند که وقتی در تصمیم گیری های حیاتی گیر می کند ابتدا برای راهنمایی با آن مشورت می کند.\n<blockquote>Anthropic’s Behind-the-Scenes CEO Revealed as Claude? Ray Dalio Admits He \"Consults\" It First for Guidance When Stuck on Critical Decisions</blockquote><a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FMHdfREV2OGlPemdkVkg1a1pNSVFEZ3RESmJSNmU3QVgzQk9CLWlzTUoyWWFWd0d5ZHg0M1pORC1jbnpMYnpzRVlJU2lRV2pSM0NZ?oc=5\">36Kr</a> · 2026-12-14\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Mohamed El-Erian</u></b>\n• تماشا کنید، اقتصاددان می گوید - FNC هر چه بیشتر مالیات بدهید، افراد بیشتری جابجا می شوند\n<blockquote>Watch The more you tax, the more people will move, economist says - FNC</blockquote><a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPRjgyR0wxX0RkRTlLcGhXOEd2QW04bjMzbF9tMjBjdmdSRXhob2RXRVBWR2c2WnpYbFBtdUxYVGVXaF85aWswLWduVmVUOVBCWEdnd1V6MXZqbW91RXNmdXdNcFlEdDlZVk5ON2FIWXh1eXlNNWdCblZkUHRxNzBUcnQ4SWdlUkllOGEyZ3lYRzNMWElEUGZVdUJZbExxQ0dfcGV1Mg?oc=5\">FOX One</a> · 2026-12-15\n• محمد الاریان: دلار آمریکا همچنان در حال تقویت است\n<blockquote>Mohamed A. El-Erian: U.S. dollar continues to strengthen</blockquote><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPMFh0dlhUNFBQbm5FakF2elprTWU4VDJHdW5MblF2Q19qY1ZidlNJQ3ltY05wLVNJSFI5Y0t5X2xZSG1UNWRGU0RIYjhpWkcwb0xXSW9hbWdZUEY3aURoSFFHZDdoQ0ZScm5ISDRSaDJ1ZkJMeURJTUhRbkk3OWR2TmlEa1lNdw?oc=5\">Traders Union</a> · 2026-12-14\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Nouriel Roubini</u></b>\n• وقتی راهول گاندی با مشاوره دهکده روبرو می شود، بن بست اشتراک صندلی های کنگره عمیق تر می شود | نیوشور\n<blockquote>SP-Congress Seat-Sharing Deadlock Deepens As Rahul Gandhi Faces Village Advice | Newshour</blockquote><a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdjVrSlBpNDY4akdLcWNlTzhZemdXVnB0X3FSZXJrVjEwd0xoQnpyZmZiNEE5azBySGt2WlFsSVg3RjVfNTd5azhWaU9GdVZTSW1qUEQ5eEs3UEhoQS1oM0FaeXJpNWl5S2RpamJKandJdTIxMHg4cjBCUFA5b3dwSVJDSEVJR19tSFA2SUs0c3dUSXI4MncwcVMtRktReGhZLU9LRW04bUZiS042Rmx2d3ZKSExEVWhxWWNhYURvcnoxOEJCeXZqMnhMdVBVREF5cVlqZlhvQQ?oc=5\">Times Now</a> · 2026-12-13\n• هشدار 2027 نوریل روبینی: جنگ ایران، آشفتگی ترامپ و ظهور جهانی هند | صادقانه صحبت کردن\n<blockquote>Nouriel Roubini's 2027 Warning: Iran War, Trump's Turmoil &amp; India's Global Rise | Frankly Speaking</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdEFVMnlFLURzcF85dTB1RExELVJjaU9pYXZ2UVFBdjlvUVBwSEVQMG1zYUFYa3Y3VkxHYThUVFFONjZTYVVZQVdIcEhZRXhxcWVmREtXUlVfMGV0eUhlU2RLZF9Rdy1iQVRzMm53R2ZiNE5UY0tYaUVoUk1vTklyX0pqV0taQy1VTnM1XzRqS3F5NEp0bkxxSEtsbzlmUk16YmxEcmVGYjd2TEFSVVBhT2pzbUtxc1JOQzctR3pZUTlJc3RBNkpzNkR4ZjFTTTg0Vmxid0h6eEVLbFZ3bWc?oc=5\">Times Now</a> · 2026-12-12",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Kenneth Rogoff</u></b>\n• سخنرانی بردلی: آیا هوش مصنوعی می‌تواند مشکل رو به رشد بدهی جهان را حل کند؟ – کالج بازرگانی لوبار\n<blockquote>Bradley Lecture: Can AI Solve the World’s Growing Debt Problem? – Lubar College of Business</blockquote><a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQd3h3SklIaXBidDlGcFphbFNBVjBMMW05WEVaaHNXZzlHV3FMcVluX3BRdXVNSlBxTnloM1Q3d3h1ZXlfUms1NTk0UEdvdTN2MVJWelhGNWV6cGk5Zks1UzB3X09ueU1MTlUxY1BXRUhHUDM4d1BRTmMwVTJBeU1Ub2J1MXZPam0yUWl0RW5BMA?oc=5\">UW-Milwaukee</a> · 2026-12-14\n• مرحله دوم Work of Devotion بازیگران خارج از برادوی را اعلام می کند\n<blockquote>Second Stage’s Work of Devotion Announces Off-Broadway Cast</blockquote><a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0h2Y0NQVFF3SjZJd24zbFN1c2VwNnRaVUlJWHUwb2FfMl9SUjlrdUhaNWJOSUdTdzYwVFU0clVXS1Z1RXQ4cjZiaEhFNndLZW41eHZhWjd1UFNnQkZ3QklGLUp0ZzhxU0sxRHRsZ1RxdWpqbTZneTJNUGtrTE1qNXZTSUZaX0tOTXhna21OOG8zU0hRNTRIZm1hS2w?oc=5\">Broadway Shows</a> · 2026-12-14\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Larry Summers</u></b>\n• کالن روش: کاهش قیمت کالا و نفت برای پوشش تورمی لری سامرز بسیار بد به نظر می رسد\n<blockquote>Cullen Roche: Commodity and oil declines look real bad for Larry Summers inflation overlay</blockquote><a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPR3ktTDJFRUxqMDc5X2p6WGpZem1fSElfdDk5aGVnQzdCRjBTX1M4SkV3am1sQmRqYVFyUXVCZC1pLUx6WW5Cd0tqaGhSQWVmd3BHTDJyd1VFVjVlemZKRjUyQ0djWTI3UVdhOGxTSS1FX1NaSWNWYVcycHNaV243QUFDLVUzQV90dUVWcjBEbGtUbW8?oc=5\">Traders Union</a> · 2026-12-14\n• چشم انداز G20 پل مارتین، کانادایی بزرگتر از مرزهایش را منعکس می کند\n<blockquote>Paul Martin’s G20 Vision Reflected a Canada Bigger than its Borders</blockquote><a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOWWhHTEViYmdyTVRfT2MyRWtFNVotQzVqb3NVbVU4UnJQdFo2c1FJUGdRRHYzbDRRR0ZNb3hGeFhjREpWUXRBNERVWVZ6djFqRzJ1S1hqRWV3UFE4S3JwMHJkbFpzS2dnbXNnUUlTbnVUTHVyVWRYQ0Z1NVBjYWk3a21kbW9QQUdscnY3dzRsRFktZHNoOGVxR0U3aVBCZw?oc=5\">Policy Magazine</a> · 2026-12-14\n\n🟫 <i>پایان بخش دیدگاه تحلیلگران</i>"
+  ],
+  "analysis": [
+   "🟨🟨🟨🟨🟨🟨🟨🟨🟨\n🟡 <b><u>بخش ۱ از ۸: طلا (اونس جهانی)</u></b>\n🟨🟨🟨🟨🟨🟨🟨🟨🟨\n\n▫️ قیمت: <b>۳٬۷۲۳٫۶</b> دلار\n▫️ روزانه: 🟢▲ ۰٫۹۲٪\n▫️ هفتگی: 🔴▼ ۱٫۹۴٪\n▫️ ماهانه: 🔴▼ ۴٫۱۹٪\n▫️ از ابتدای سال: 🔴▼ ۱۴٫۰۰٪\n▫️ سقف / کف ۵۲ هفته: ۵٬۳۱۸ / ۳٬۵۱۵\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>جهت کوتاه‌مدت</u></b>\n<b>نزولی</b>  (امتیاز -۲٫۵ از -۵ تا +۵)\n• قیمت زیر میانگین ۵۰ روزه است (روند کوتاه‌مدت منفی).\n• میانگین ۵۰ روزه زیر ۲۰۰ روزه است (روند میان‌مدت نزولی).\n• RSI برابر ۶۶ و در محدودهٔ خنثی است.\n• دلار جهانی در هفتهٔ گذشته قوی شده که به ضرر طلاست.\n• بازده اوراق ۱۰ ساله آمریکا پایین آمده؛ هزینهٔ نگهداری طلا کمتر شده.\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سطح‌های کلیدی</u></b>\n▫️ مقاومت: ۳٬۸۶۴  ،  ۴٬۳۷۶\n▫️ حمایت: ۳٬۵۱۵  ،  ۳٬۵۱۵\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سناریوها (۲ تا ۶ هفته)</u></b>\n⚪ <b>پایه — ۵۰٪</b>\nنوسان بین ۳٬۵۱۵ و ۳٬۸۶۴ دلار در چند هفتهٔ آینده.\n\n🟢 <b>صعودی — ۱۲٪</b>\nعبور از ۳٬۸۶۴ و حرکت به سمت ۴٬۳۷۶ دلار؛ محرک: ضعیف شدن دلار، افت بازده اوراق یا لحن ملایم فدرال رزرو.\n\n🔴 <b>نزولی — ۳۸٪</b>\nشکست ۳٬۵۱۵ و افت به سمت ۳٬۵۱۵ دلار؛ محرک: تورم داغ آمریکا، افزایش بیشتر نرخ بهره یا فروش صندوق‌ها.\n\n🟨 <i>پایان بخش طلا (اونس جهانی)</i>",
+   "━━━━━━━━━━━━━━\n✅ <b>پایان گزارش نوبت ۹ صبح</b>\n<i>این تحلیل صرفاً جهت اطلاع است و توصیهٔ مالی برای خرید یا فروش نیست.</i>"
+  ],
+  "sequence": [
+   "📊 <b><u>گزارش بازار — 2026-12-15 — نوبت ۹ صبح</u></b>\n━━━━━━━━━━━━━━\n🟡 طلا: <b>۳٬۷۲۳٫۶</b> دلار  🟢▲ ۰٫۹۲٪\n💵 دلار آزاد: <b>۲۸۵٬۲۰۰</b> تومان\n🪙 سکه امامی: <b>۲۴۸٬۶۸۵٬۰۰۰</b> تومان\n📈 جهت کوتاه‌مدت طلا: <b>نزولی</b>\n\n📌 <b>مهم‌ترین خبرها:</b>\n• اختلافات بر سر جنگ در اوکراین در حالی که پوتین در اجلاس G20 سخنرانی می کند\n• 12 ساعت وحشت در تانکری که دو بار توسط ایران مورد حمله قرار گرفت\n• زنده جنگ ایران: کشتی قطری در هرمز مورد اصابت قرار گرفت. موشک حوثی ها در نزدیکی ریاض سرنگون شد\n• قیمت طلا با کاهش نگرانی های تورم و افزایش سقف دلار کاهش می یابد\n\n📑 <b><u>فهرست بخش‌ها</u></b>\n🟨 ۱. طلا (اونس جهانی)\n🟩 ۲. دلار و تومان\n🟧 ۳. سکه و طلای داخلی\n🟦 ۴. بازارهای جهانی\n🟥 ۵. اخبار سیاسی و جنگ\n⬜ ۶. اخبار اقتصادی و بازار\n🟪 ۷. اخبار CNN\n🟫 ۸. دیدگاه تحلیلگران\n\n🌐 <a href=\"https://jahanbanioffice-ship-it.github.io/bazaar/\">نسخهٔ کامل با نمودار در سایت</a>",
+   "🟨🟨🟨🟨🟨🟨🟨🟨🟨\n🟡 <b><u>بخش ۱ از ۸: طلا (اونس جهانی)</u></b>\n🟨🟨🟨🟨🟨🟨🟨🟨🟨\n\n▫️ قیمت: <b>۳٬۷۲۳٫۶</b> دلار\n▫️ روزانه: 🟢▲ ۰٫۹۲٪\n▫️ هفتگی: 🔴▼ ۱٫۹۴٪\n▫️ ماهانه: 🔴▼ ۴٫۱۹٪\n▫️ از ابتدای سال: 🔴▼ ۱۴٫۰۰٪\n▫️ سقف / کف ۵۲ هفته: ۵٬۳۱۸ / ۳٬۵۱۵\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>جهت کوتاه‌مدت</u></b>\n<b>نزولی</b>  (امتیاز -۲٫۵ از -۵ تا +۵)\n• قیمت زیر میانگین ۵۰ روزه است (روند کوتاه‌مدت منفی).\n• میانگین ۵۰ روزه زیر ۲۰۰ روزه است (روند میان‌مدت نزولی).\n• RSI برابر ۶۶ و در محدودهٔ خنثی است.\n• دلار جهانی در هفتهٔ گذشته قوی شده که به ضرر طلاست.\n• بازده اوراق ۱۰ ساله آمریکا پایین آمده؛ هزینهٔ نگهداری طلا کمتر شده.\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سطح‌های کلیدی</u></b>\n▫️ مقاومت: ۳٬۸۶۴  ،  ۴٬۳۷۶\n▫️ حمایت: ۳٬۵۱۵  ،  ۳٬۵۱۵\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سناریوها (۲ تا ۶ هفته)</u></b>\n⚪ <b>پایه — ۵۰٪</b>\nنوسان بین ۳٬۵۱۵ و ۳٬۸۶۴ دلار در چند هفتهٔ آینده.\n\n🟢 <b>صعودی — ۱۲٪</b>\nعبور از ۳٬۸۶۴ و حرکت به سمت ۴٬۳۷۶ دلار؛ محرک: ضعیف شدن دلار، افت بازده اوراق یا لحن ملایم فدرال رزرو.\n\n🔴 <b>نزولی — ۳۸٪</b>\nشکست ۳٬۵۱۵ و افت به سمت ۳٬۵۱۵ دلار؛ محرک: تورم داغ آمریکا، افزایش بیشتر نرخ بهره یا فروش صندوق‌ها.\n\n🟨 <i>پایان بخش طلا (اونس جهانی)</i>",
+   "🟩🟩🟩🟩🟩🟩🟩🟩🟩\n💵 <b><u>بخش ۲ از ۸: دلار و تومان</u></b>\n🟩🟩🟩🟩🟩🟩🟩🟩🟩\n<i>بازار آزاد</i>\n\n▫️ دلار آزاد: <b>۲۸۵٬۲۰۰</b> تومان\n▫️ نسبت به نوبت قبل: ⚪ ۰٫۰۰٪\n▫️ یک هفته: —\n▫️ یورو: ۳۰۸٬۲۱۰ تومان\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<i>منبع: tgju.org</i>\n\n🟩 <i>پایان بخش دلار و تومان</i>",
+   "🟧🟧🟧🟧🟧🟧🟧🟧🟧\n🪙 <b><u>بخش ۳ از ۸: سکه و طلای داخلی</u></b>\n🟧🟧🟧🟧🟧🟧🟧🟧🟧\n\n▫️ سکه امامی: <b>۲۴۸٬۶۸۵٬۰۰۰</b> تومان\n▫️ ارزش ذاتی سکه: ۲۴۹٬۹۱۷٬۴۳۹ تومان\n▫️ حباب سکه: <b>-۰٫۵٪</b>\n▫️ طلای ۱۸ عیار (گرم): <b>۲۴٬۶۲۴٬۶۰۰</b> تومان\n▫️ حباب طلای ۱۸: -۳٫۸٪\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n💡 قیمت طلا و سکه در ایران ≈ اونس جهانی × دلار آزاد + حباب. افت اونس می‌تواند با گران شدن دلار خنثی شود.\n\n🟧 <i>پایان بخش سکه و طلای داخلی</i>",
+   "🟦🟦🟦🟦🟦🟦🟦🟦🟦\n🌍 <b><u>بخش ۴ از ۸: بازارهای جهانی</u></b>\n🟦🟦🟦🟦🟦🟦🟦🟦🟦\n\n▫️ <b>شاخص دلار (DXY)</b>: ۱۰۶٫۰\n      روز 🟢▲ ۰٫۱۱٪ · هفته 🟢▲ ۱٫۲۴٪\n▫️ <b>بازده اوراق ۱۰ ساله آمریکا</b>: ۴٫۸۶٪\n      روز 🔴▼ ۰٫۴۹٪ · هفته 🔴▼ ۲٫۹۰٪\n▫️ <b>نفت برنت</b>: ۸۴٫۸\n      روز 🟢▲ ۰٫۰۲٪ · هفته 🔴▼ ۶٫۵۶٪\n▫️ <b>نقره (اونس)</b>: ۴۲٫۸\n      روز 🟢▲ ۲٫۶۵٪ · هفته 🔴▼ ۴٫۶۵٪\n▫️ <b>شاخص S&amp;P 500</b>: ۶٬۹۸۴٫۶\n      روز 🔴▼ ۱٫۱۵٪ · هفته 🔴▼ ۳٫۲۹٪\n\n🟦 <i>پایان بخش بازارهای جهانی</i>",
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n<i>BBC، رویترز، AP، الجزیره، نیویورک‌تایمز، گاردین، وال‌استریت ژورنال، فرانس۲۴، NPR، بلومبرگ، ایران اینترنشنال</i>\n\n▶️ <b><u>⚔️ جنگ و درگیری</u></b>\n\n<b>۱. اختلافات بر سر جنگ در اوکراین در حالی که پوتین در اجلاس G20 سخنرانی می کند</b>\nپرزیدنت ترامپ این نشست دو روزه را در استراحتگاه گلف خود در خارج از میامی برگزار می کند. او قرار است با شی جین پینگ، رهبر چین دیدار و با ویتنام توافقنامه تجاری امضا کند.\n<blockquote><b>Divisions Over War in Ukraine Show as Putin Addresses G20 Summit</b>\n“President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 New York Times · <a href=\"https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۲. 12 ساعت وحشت در تانکری که دو بار توسط ایران مورد حمله قرار گرفت</b>\nحملات موشکی به گاز تارا هزینه های انسانی را برای حفظ جریان نفت و گاز از آب های خلیج فارس به همراه داشت.\n<blockquote><b>The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran</b>\n“Missile strikes on the Tara Gas lay bare the human cost of keeping oil and gas flowing from Gulf waters.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 WSJ World · <a href=\"https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. رودرروی رهبران اروپایی با پوتین بر سر جنگ اوکراین در اجلاس G20</b>\nرهبران اروپایی روز دوشنبه در نشست سران گروه 20 در میامی با ولادیمیر پوتین، رئیس‌جمهور روسیه روبرو شدند و از او خواستند که پس از دفاع از تهاجم مسکو طی یک سخنرانی ویدئویی نادر، به جنگ در اوکراین پایان دهد. رئیس جمهور آمریکا…\n<blockquote><b>European leaders confront Putin over Ukraine war at G20 summit</b>\n“European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President…”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 France 24 · <a href=\"https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۴. اسرائیل در اولین حمله تحت دولت جدید آیزنکوت به لبنان حمله کرد</b>\nارتش اسرائیل مدعی است که هدف از این حملات توقف تولید تسلیحات در شرق لبنان بوده است.\n<blockquote><b>Israel strikes Lebanon in first attack under new Eisenkot government</b>\n“The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. پوتین در سخنرانی خود در G20 تهاجم روسیه به اوکراین را رد کرد</b>\nولادیمیر پوتین، رئیس جمهور روسیه روز دوشنبه در نشست گروه 20 که به میزبانی همتای آمریکایی خود دونالد ترامپ برگزار شد، تاکید کرد که روسیه به اوکراین حمله نکرده است. پوتین در سخنانی از طریق لینک ویدئویی از راه دور به نشست سران در دورال، فلوریدا، گفت که…\n<blockquote><b>Putin denies Russian 'invasion' of Ukraine in speech to G20</b>\n“President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote video link to the summit in Doral, Florida, Putin said that…”</blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 France 24 · <a href=\"https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20\">خبر اصلی، عکس و متن کامل</a>",
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>  <i>(ادامه)</i>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n\n<b>۶. دریانوردان سوری در حملات پهپادی دریای سیاه در سواحل همسایگان اوکراین کشته شدند</b>\n<blockquote><b>Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 AP News · <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnRPZmI0bF9sOUR4cm1XRnc5VjlLZ3ZLZGNZTTl1VVFkemhteUJBSWJRVUZPRjBmX2VuTWtwY1dXRWdiMDBRWlR5OVZhbnpsVXlwWlhXMHB0WjVFSFlCeDdRNXZlR3NLdHRhaFJVVlJId0ZiQ3c2T1NOV0tSSjhsZmd6QkxaOU43TXpBQzY4Yi1kbU5PQVlXRkx4alloUUZObXhIZ3UzS2RJU1BzdXc?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۷. ترامپ پس از سخنرانی پوتین در گروه 20 می گوید برای پایان دادن به جنگ در اوکراین برای تانگو دو نفر لازم است</b>\nسه‌شنبه آخرین روز مذاکرات در میامی قبل از واگذاری ریاست گروه ۲۰ به بریتانیا برای رویداد سال آینده است.\n<blockquote><b>Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20</b>\n“Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 BBC World · <a href=\"https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. روسیه سه آتش بس تعطیلات در اوکراین را تایید کرد</b>\nنیروهای مسلح روسیه روز دوشنبه متعهد شدند که در تعطیلات کریسمس و سال نو در اوکراین آتش بس را رعایت کنند، زیرا سازمان ملل آماری را نشان می دهد که تعداد غیرنظامیان کشته و زخمی شده در اوکراین را نشان می دهد.\n<blockquote><b>Russia confirms three holiday ceasefires in Ukraine</b>\n“Russia's armed forces on Monday pledged to observe ceasefires in Ukraine over Christmas and New Year holidays as the United Nations released figures showing the numbers of civilians killed and injured on Ukraine…”</blockquote>\n🔎 طلا: احتمالاً منفی ▼\n🗞 France 24 · <a href=\"https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>🏛 سیاست و دیپلماسی</u></b>\n\n<b>۹. پوتین به گروه 20 می گوید که روسیه برای صلح با اوکراین باز است، اما رهبران اروپایی به شدت پاسخ دادند</b>\n<blockquote><b>Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 AP News · <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGxBdkxDbTFSaGg5OE5aQndlY3NBbjRlTkhnT1A3U0N0R184MXlmUWVqaXZnQWwzcEhZa0haVDkwcFF4ZFNiZHZVVmo3Qm8xdExKNS1Udl9Zd3I4d0VabTYyVldmZmZ6aHFlbk0yYU9MYVpuSDVwODY1TEJ5R1N2X0ZrTDhWc0xwZ3Bfa18zdm42QTI3cWxTRlVGVHpuV25oUTBB?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۰. چگونه آیزنکوت می تواند از نتانیاهو در مورد رویکرد اسرائیل به ایران جدا شود؟</b>\nنخست‌وزیر جدید اسرائیل همچنان قول می‌دهد که از ایران مجهز به سلاح هسته‌ای جلوگیری کند. اما تحلیلگران می گویند که او به دیپلماسی، نه فقط زور، باز است.\n<blockquote><b>How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran</b>\n“The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.”</blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 New York Times · <a href=\"https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html\">خبر اصلی، عکس و متن کامل</a>",
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>  <i>(ادامه)</i>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n\n<b>۱۱. آیا ایران می تواند حکومت روحانیت در دوره مجتبی خامنه ای را اصلاح کند؟</b>\n<blockquote><b>Can Iran reform clerical rule under Mojtaba Khamenei?</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Iran International · <a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JM0hLQjhwZExadkh6ME9yTkljZUJKelp0OURvQnJRSDV6NUVreDRYRVZMbW16OGxfTUYtQkxtQm1Cc0VtZDdqbXVxUi1SUmp4UFE?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۲. پوتین می گوید روسیه آماده همکاری با اوکراین، آمریکا و اروپا برای حل و فصل صلح است</b>\n<blockquote><b>Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 Reuters · <a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPc080ZlZYX0doMkVCTGtBZU5pV1h2bWpEZHpOOWR2dzhseEY2OTZTSTNRRmpNWGpSQjRzazVsQ1dPZXRzY2hveURhNDlCXzBVTm03TUVzY0lteW04bTRvdGNIdm5JZGx3S0NKMFlWVHpIaHVKWjBwVGhIT0Vma0hMVHd3TlY1WkNQMU5ORGFRMzVYM2dlOFdselNOcHJDUjAwUHhyYmVVclBsWG93MnJETFI4RlVjNFBDYlNVQg?oc=5\">خبر اصلی، عکس و متن کامل</a>\n\n🟥 <i>پایان بخش اخبار سیاسی و جنگ</i>",
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n▶️ <b><u>🇮🇷 ایران و منطقه</u></b>\n\n<b>۱. زنده جنگ ایران: کشتی قطری در هرمز مورد اصابت قرار گرفت. موشک حوثی ها در نزدیکی ریاض سرنگون شد</b>\nنیروهای مسلح ایران می گویند طی روز گذشته هشت نفتکش با مین های دریایی در تنگه هرمز برخورد کردند.\n<blockquote><b>Iran war live: Qatari ship hit in Hormuz; Houthi missile downed near Riyadh</b>\n“Iran's armed forces say eight tankers hit naval mines in the Strait of Hormuz over past day.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>🛢 نفت و انرژی</u></b>\n\n<b>۲. قیمت طلا با کاهش نگرانی های تورم و افزایش سقف دلار کاهش می یابد</b>\n<blockquote><b>Gold rises as lower oil prices ease inflation concerns, dollar caps gains</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 Investing.com · <a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOck1iUGJMd2lMdkFhTEgxYUx6aUFQcWhpTFkyZnBkQms4SWNSWkpvSHdfV2hodkd6MnZNLXFvVVUwd01rX3owcktMdVdqb1VWOWFkczBWc3NUaXZiRlpoS0Ytb1ViOVJIR0pBYTVKWV9KcFhMNVJ1NVFNbW1KS2hqcWItOW42Z0pNaGN6U2tmRTVmbzBSTWFNWElLVWNuNzk0Z01ET1NtamF1YzhNU2s5R0RwUXhGSlFoSjZ4UzNVakx5RV9xeVc0?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. قیمت طلا با تقویت دلار کاهش می‌یابد، قیمت‌های بالاتر انرژی باعث تحریک فدرال‌رزرو می‌شود</b>\n<blockquote><b>Gold price falls on dollar strength, higher energy prices stir hawkish Fed bets</b></blockquote>\n🔎 طلا: احتمالاً منفی ▼\n🗞 Mining.com · <a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk9OeFFObDZxMEt0a2hMSjMzbE1xOHlyRGo5WElZM3dZbng1SzhhOGhlRXpjSGVpMUpqMWdyYzNmeElVUXNsajNBaC1vbEtfTnFYVVdBSTQtOThTeDRRRFR5M0NENUFXTzQwa1lvVTlTRHFfUXFmVTFhWC1EZ3hpeWMwN3ZFZXc5QkdDNlNBUUsyYlBLMzJPWFo0VVFIbHI2NzVmM3hmaXNnUQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>💹 اقتصاد جهانی</u></b>\n\n<b>۴. آتی طلا باعث افزایش زیان در چشم انداز فدرال رزرو، دلار قوی آمریکا شد</b>\nاز زمانی که فدرال رزرو نرخ بهره پایه خود را افزایش داد و احتمال افزایش بیشتر در آینده را نشان داد، معاملات آتی طلا برای سومین جلسه متوالی کاهش یافت.\n<blockquote><b>Gold Futures Extend Losses on Fed Outlook, Strong U.S. Dollar</b>\n“Gold futures fell for a third straight session since the Federal Reserve raised its benchmark interest rate and signaled the likelihood of more increases to come.”</blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 WSJ Markets · <a href=\"https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. کاهش قیمت طلا در برابر دلار قوی، چشم انداز افزایش بیشتر نرخ بهره فدرال رزرو (GLD:NYSEARCA)</b>\n<blockquote><b>Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (GLD:NYSEARCA)</b></blockquote>\n🔎 طلا: احتمالاً منفی ▼\n🗞 Seeking Alpha · <a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPbEMtbk1mSi1CYVhrRWJWMWlkbzlzZE1OX0ZlSGEyR1Vnb1JGOVE4cWlyTnV1Z2lBZlNPb3ZlSlM4QzhhcjV6d3prdU1XNE5JQU9LWW44QWFTWF9QTHhTQUYzX0owOUY3Y2Z1M056TU1CeGE5TF9zV2hVdlM2bWc0ZFZCZFJMLTcta2dSMGlTbWxIQnpzR2NKZExMblFwVGxLVkxKUWtjallwaEZuVnM3MGZSTQ?oc=5\">خبر اصلی، عکس و متن کامل</a>",
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>  <i>(ادامه)</i>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n<b>۶. قیمت طلا امروز: XAU به 3700 دلار سقوط کرد زیرا افزایش نرخ بهره فدرال رزرو بر فلزات گرانبها فشار می آورد</b>\n<blockquote><b>Gold Price Today: XAU Falls Toward $3,700 as Fed Rate Hike Pressures Precious Metals</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 Coinpaper · <a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPeldTZFd6b2VySUJ1V21HX0c5Y0xTRjgxaWhZaHcwMEk3WFp4dHR1VjdMZVFjWnlWY2xMT0hoMXlZcklaVkRvTUR2MGR2TlFTc2c0cEgzZWc4MWNZaG5XWWdjQW0tbk9ic0JhMnJYalAtOGtMYm1La2hMMFRjd2FYclh4TEs3TDN0WDRBckF4NWJsWVRpWVp0SHhQVkpiRXZVdjlNSWJVdXI3SDdlc0JZ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۷. طلا کاهش قیمت دلار شناور را حفظ می کند و برای افزایش نرخ بیشتر شرط بندی می کند</b>\n<blockquote><b>Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes</b></blockquote>\n🔎 طلا: احتمالاً منفی ▼\n🗞 Bloomberg · <a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. طلا به 3700 دلار صعود کرد زیرا بازدهی اوراق قرضه پایین، شرط‌های افزایش نرخ فدرال رزرو و تقویت دلار را جبران کرد.</b>\n<blockquote><b>Gold climbs to $3,700 as lower bond yields offset Fed rate rise bets and USD strength</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 www.tmgm.com · <a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMVNsYkMzVWJmUmRWSkpleUtwLVJFQ0dlS01OdGpaN2F3d0J3ZDlFaGtkbXZjQ0RaMUJZbV9ZZWdRVWtsZFBTWVozNXZrZ2JsUVZmYlhsSnJOdDdpVENTQ1IzYWFRRGllX3RlUERlRmRYUFJZdm1NR1hETVA0N20tLTh0VVg5cmZBOTA4MXhxR2p6cnp4cXNuUWk4TFhEV2RsaXRzT2VTb3VfNkt5WjZCMmx5WFR3WWNTTWRrOXNKS3BNQU5tT3lKbjlEVzJzV1hjZTlDMnRsN19vczVXbk1VODBzQmpuQ1k?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۹. 3700 دلار: طلا با کاهش بازده اوراق قرضه افزایش نرخ‌های فدرال رزرو و تقویت دلار را جبران کرد.</b>\n<blockquote><b>$3,700: Gold climbs as falling bond yields offset Fed rate-hike bets and USD strength</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 www.tmgm.com · <a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMHN4ZEw1cVZNZm1VbmVaemhObEE3SVNQSVVhYVp5N3I5M1pvMTdmZk4xU1pvcnhGWFp2dFk3blJUMFFkWVRSTEZoN21VRWE4bHlReXRxT1BqUlRKRkUyS3YtYk1MZFd4TUVVTTVKZU9EYkRZd0hBb0JvT0VWanFKenVaYTFMTEpCbm16NjZZaUVTdE5QY1hVVy1uSkhLamU3MEFpSmVVWjR3YXJCODFIQW5IY21UY2hIX3pKNUZNdEVnWVpnWHdJSlNWaGFILThpTkg5X0J1STU1TVZ4WnVGQkZnYlU?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۰. طلا به 3700 دلار رسید زیرا بازده اوراق قرضه کاهشی در مقابل شرط‌های افزایش فدرال رزرو و افزایش دلار آمریکا قرار گرفت.</b>\n<blockquote><b>Gold advances to $3,700 as sliding bond yields counter Fed hike bets and bullish USD</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 www.tmgm.com · <a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbllOZm9EWk5FSUZZVkdVZWV1a1pIQzVGV3hlTVExY3U3LVgxdjdqcUhNV1FKbWFuR0pmVG9tSXhidEpoMWRjcWFVTlc5cDhyYUpIc29hMUxHTmJXal9xd3V4bE5TcjluVndaVGVicDI1ZEFnN3lLcEluOThWZ1ZsczFURG5qbFZzZGJ5NVI5R0thMHNnRElLaDQ4MERsSjFBempzY3BXRE9KMmplYWNSTl80c1FmSnFIM0ZpcmNmVWFIZUdJYU8zdnhWU3NhNlcyUkRvSUZSWGJyS21pOHF0bzlPYw?oc=5\">خبر اصلی، عکس و متن کامل</a>",
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>  <i>(ادامه)</i>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n<b>۱۱. طلا تحت تاثیر انتظارات دلار قوی و افزایش نرخ بهره آمریکا افت می کند</b>\n<blockquote><b>Gold holds drop on strong dollar, US rate hike expectations</b></blockquote>\n🔎 طلا: احتمالاً منفی ▼\n🗞 Crypto Briefing · <a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPZktWdnZSVE9MY2xRTjZXcHUtVHRndmRyR0ZzcmczWFBhRGdjcTJaUWo3NW96Z0wyQnRQdXM2UG1OMGctMmM0SENobC16eW4zaHhEV2hVMlFyUWZacjJ1ajA1QkgyRjFhTmxXdEx0RUlZQ1pOazk4QmZQeFBZTnJjQ2tUX3ZHdHJGdkd2UzYxSQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۲. گلشن فتحی از کوچک‌زاده برای «توهین» به زنان شکایت کرد</b>\nگلشن فتحی، فعال مدنی، از مهدی کوچک‌زاده، نماینده مجلس، به دلیل اظهارات «توهین‌ و هتک حیثیت» زنان شکایت کیفری کرده است. در همین حال، کارزاری اینترنتی برای جمع‌آوری امضا در اعتراض به سخنان این نماینده و درخواست عذرخواهی…\n🔎 اثر مستقیم مشخصی ندارد\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/cv2d9w2re3wzo?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>🌐 سیاست جهانی</u></b>\n\n<b>۱۳. «چرا مرا تهدیدی برای اقتصاد جهانی می‌نامند؟»؛ ماجرای جنجال‌ها بر سر فرانچسکا آلبانزه</b>\nفرانچسکا آلبانزه، نخستین زنی که به سمت گزارشگر ویژه سازمان ملل در امور سرزمین‌های اشغالی فلسطینی منصوب شده، می‌گوید علاقه‌ای ندارد سوژه خبرها باشد. با این حال، پس از آنکه دولت کاستاریکا با استناد به «دلایل امنیتی» از…\n🔎 اثر مستقیم مشخصی ندارد\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/c9kgm26z31e4o?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۴. از کشف کرم نواری یک‌متری تا ۳۸ انگل در مغز؛ داستان بیماری نادر یک زن بریتانیایی</b>\nلوری دنمن، زن ۴۲ ساله اهل ولز، نخستین بار زمانی متوجه مشکلی در سلامتی خود شد که یک کرم نواری یک‌متری در مدفوعش دید. چند سال بعد، پزشکان دریافتند که ۳۸ انگل در مغز او وجود دارد؛ عفونتی نادر که باعث سردردهای شدید، تشنج و…\n🔎 اثر مستقیم مشخصی ندارد\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/czrxe5n31z6o?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n\n⬜ <i>پایان بخش اخبار اقتصادی و بازار</i>",
+   "🟪🟪🟪🟪🟪🟪🟪🟪🟪\n📺 <b><u>بخش ۷ از ۸: اخبار CNN</u></b>\n🟪🟪🟪🟪🟪🟪🟪🟪🟪\n\n<b>۱. تماشا کنید: چگونه ایران به حمله به کشتی‌ها در تنگه هرمز، حتی در کریدور حفاظت‌شده آمریکا ادامه می‌دهد.</b>\n<blockquote><b>Watch: How Iran continues to attack ships in the Strait of Hormuz, even in the US protected corridor</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjFmQVdHR0FMMFB3cXIwcmZWQm1KN3NIYXFNSXRqdk4wUXpPSUxWQlhNMkQ3MGNWWTZKQlNlU216SXpUbXhIUEFkdGd1NHoxSUppclV1bmEwbEtWTng4NzNkQUxzV2tkWk9vVGc3aU5RYTFCalZ4ZzNVYWhkTlJTTnlFVXM4VjRLX1R4Rl94ek9yN3M5V0o4SUZwb3VqT3kwVGZ3Sw?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۲. رهبران گروه 20 در اقامتگاه مجلل ترامپ با اجناس و مجسمه طلا استقبال کردند</b>\n<blockquote><b>G20 leaders greeted at Trump’s luxury resort with merch and gold statue</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE13U1dOLUhfaXo4S3hqRF9PNndLVlpvS1EyekctbXd2OFFfOXBaSTVSd2RQWlo1bE9sTHFzMVplcEl2TzdLaHdDQ1kwWjhxZkZNcGh5aXZ6eGNyV0FJZU82azVld0Vtd2lYcEJKMW1rdVc4aFdKRFJhUFpMQ0FqQQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. در صحرای نیمه راه جهان، رویای ترامپ برای فرار از چنگ چین بر روی مواد معدنی حیاتی ضربه خورد.</b>\n<blockquote><b>In a desert halfway across the world, Trump’s dream of escaping China’s stranglehold on critical minerals just took a hit</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGxGVXRYcGNtNThHTlpTODRvMk5MQVpNVWZvR1dEa0VBaHdwSG9BdlpQSjZjQVlqdUR2aktOdmpzTkFiRnlUQU8ybDhwM3ZYYUlEeUtkVXpUd3p6Y2Y5ZjdjbGZ1U1hscTFFa2Vkd2ZSeUZBOUV0MENWcTdXZlk3RVhodkJuNkxY?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۴. سی ان ان در حال بررسی حملات ایران به نفتکش تارا است</b>\n<blockquote><b>CNN investigates Iranian strikes on Tara gas tanker</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxORFVKYm05RU1VaWlGb2lkTk56cTdEdmtLSHlsQ0lXSi1icXJhZzk5Mjl3Uzlsd19aWGgzeUVpOFh0cWxvSElpRHlnNlJOR3NULUNRUHVSSmNkRnBpRWh3VEFqYlNBLWxJdXM2YmdqbFI2WGY4MlItNWZhemFPUFFzUXM3a28weEpkU1FSUS1haDRFM3NYNUNQbldRQ3R6WXd5Wk9KQlJTYTBkQVgzTlZUd2FVOTFBcmZQbHc?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. میلیاردر وارن بافت برای خانواده و همه کارمندان قدیمی دفتر مرکزی خود پول می گذارد</b>\n<blockquote><b>Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXBoaXQ2TzVkR2FxdHdEM2dIa3I0R1dnYWRleHZPdkoxRTBfUTh0SC05ajRza3BvaVd5bFFDNnppUllESm41Ymt1UUxoV3paN3NDZFJKbjcza3RCaXMwRlU3MHdKYWFySGQ2N3NqZGtyaVZvQjFZd0hmSjI3UTBpV2JiNA?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۶. در حالی که معترضان بزرگراه تل آویو را مسدود کرده اند، نتانیاهو قول داد دولت جدید اسرائیل را سرنگون کند</b>\n<blockquote><b>Netanyahu vows to topple new Israeli government as protesters block Tel Aviv highway</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFB3eFlGVDZDNklNeTVZZURubmI2X0szRlBNc1RhNjJJUEtmWVVDQkdUb0VLbk9DY2hsRTB2QVpDTmZBQXlwRTdqbGJOdnA5ZDloWGtYN19wUWJicmp5NG9CM2MwNkpETUgxWlpsWjVR?oc=5\">خبر اصلی، عکس و متن کامل</a>",
+   "🟪🟪🟪🟪🟪🟪🟪🟪🟪\n📺 <b><u>بخش ۷ از ۸: اخبار CNN</u></b>  <i>(ادامه)</i>\n🟪🟪🟪🟪🟪🟪🟪🟪🟪\n\n<b>۷. پوتین از طریق ویدئو کنفرانس به گروه 20 می پیوندد و از تحریم های اقتصادی انتقاد می کند</b>\n<blockquote><b>Putin joins G20 via video conference, criticizes economic sanctions</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1FqREpxREduWHprZFZvRVJnU2xjUFB1RkJsemdDOWFOZVNvNUQ0X0R4eURraWJtdXRQdEN6bk85aVoxdk5GeWJpSlpkb1dfWmlNelg4MGFQaFV1eE8zSU04bThrZkdubW9HalFzMXlQb1BlWXpNM0I5YkRfODJFcElRUTlMOGQyQ3VlanlNUTFSQ2FuN1E?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. پوتین خطاب به گروه 20: جنگ با اوکراین موجه است</b>\n<blockquote><b>Putin to G20: The War on Ukraine is Justified</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNOEVCMUtaa0RCREZRcjhtU05XNGxoOUZpZGk1bkNrWmdOVW9HNkNDLTdLbmpzcnhNZEZXUkZNODl1bGpQVE9YeFJEWTRZZUtnR2NxdnZDYmJWcWJ3RHdJczYxMlFFNzNmeEsyOC1BZUQzY0h3MGo2cF9URzZhYlQzLWpIaVFQSmo5WTU5dTk0NXdBSXM?oc=5\">خبر اصلی، عکس و متن کامل</a>\n\n🟪 <i>پایان بخش اخبار CNN</i>",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n<i>۷ روز اخیر — پیش‌بینی بانک‌ها در ۲۰۲۶ بارها اصلاح شد؛ جهت کلی را ببین، نه عدد دقیق را.</i>\n\n👤 <b><u>Goldman Sachs</u></b>\n• گلدمن ساکس پیش بینی می کند که قیمت طلا تا پایان سال 2028 به 5600 دلار در هر اونس برسد.\n<blockquote>Goldman Sachs forecasts that the price of gold could reach $5,600 per ounce by the end of 2028.</blockquote><a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWk3dUV2YUM4WHUwMUJOT2MtZEMzLUtqTXVnLWlFYXNBUVY1VFJrV2daRTZjYUxJOXp6b0ZGc1JGb0RicXFPYmV4Y1lRU2lua3FHNnBZVWlycE5CYmZLd3pPMXFqeWpsRFBaMkVCMmxXWmhVUDhRQ1JuRHpiaHVyMTNmLXZCdlc2ck9GWDBBMEpULU9uX3VNVGhBMVBfTnRUR1YyR2taUnU?oc=5\">Vietnam.vn</a> · 2026-12-15\n• آیا فروش طلای RBA اشتباه بود؟ چگونه با سال 1997 و \"پایین قهوه ای\" بریتانیا مقایسه می شود؟\n<blockquote>Was the RBA's gold sale a mistake? How it compares with 1997 and Britain's 'Brown's Bottom'</blockquote><a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkxJWDVHVjl4dXhEcFV4a0t2M09BdFc4UnhfOTMyODdEZ184RkZuVnBlTlpCWC1iNXJLeS1hdTlhT0FIT2pMNEFJUHh1S25teFJJZzVrcWFKTDZtRWVwRjJkUXJYNVJ2TU4tbkRhX1RxZmRIcVVPUDM4NkRBRTloNDJtLVhHaXVzTi00eXBLcU55SlhYRnpsYUI5VVh6cUU?oc=5\">Nacionale</a> · 2026-12-15\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>J.P. Morgan</u></b>\n• JPMorgan RWE و Centrica را به عنوان برترین ابزارهای اروپایی برای سال 2027 انتخاب می کند\n<blockquote>JPMorgan Picks RWE and Centrica as Top European Utilities for 2027</blockquote><a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQSTZtcFliU0Y2aFFrWmRPd0FMUnhuNm8wbWtvcUdmUVEzSUtRT1VfWjVfVUMxTW80dEZ6eURpOS0xMmxWLTNiRUt6QVQ3THItMnBpbTFXRzg5dWVjVVAyX0hxX19MQXl4b3VFaks4cC1DY290aVhuUjM2Nk5NNHBpX1NXek5kTXhqZGdTRDc2Sk9KcnNFM2ZVZg?oc=5\">JournalArta</a> · 2026-12-15\n• مدیر عامل سابق MIIF هشدار داد که قیمت طلا می تواند به دلیل افزایش نرخ بهره فدرال رزرو آمریکا بیشتر کاهش یابد\n<blockquote>Gold price can fall further on back of US Fed rate hikes – Former MIIF CEO warns</blockquote><a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlNIVGxiQjlSaWFnb1Byd3RPWFFkUktvT1JCZ0JlYWRqN3NHelRCQklXZkRiOU55Sm5UZWF5cjZpX0ZoMTlWMWxfcUdqNkZlOGZJeVg5M0diZmtGWkwwdm1lUV81WGZtQnNQOWJNejNyRlpHRFBLNHNoTTU1enF0dTROQjI3NWJYY3dGNUR3enpIbjd1dmhXQXVqQWd0Z2lxZXRIaEdoSjZZODQ?oc=5\">MyJoyOnline</a> · 2026-12-14",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>UBS</u></b>\n• پیش بینی قیمت طلا در سال 2027: کاهش 14 درصدی در سال 2026 YTD، آیا طلا می تواند از بدترین سال خود از سال 2013 به بعد بازگردد؟ آیا هنوز باید خرید کنید؟\n<blockquote>Gold price prediction 2027: Down 14% in 2026 YTD, can gold recover from its worst year since 2013? Should you still buy?</blockquote><a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZHR2YXFVbmpMZDRjZTNmWER1V0lqVExMZjFvcEt2VE1uVXQ0dExhbjlXbjRheWZ1NDh4cmEyaWhXNnN5Y0NZbnlGREg2VnFwb0hJVGJDZ2hicGgwOE9TV0k4dmFRUmQ1cjFJeUg1dVpWeWxaRjgxZW1TcV9hV2JtZDZXUllPS1ZDM2pPYTNvWTVtd0ZycWcwVzlVSW1kbU9qNWpiZEdNNjJkbDRaZEVNeG5vOHFyYlhPR3ZzT0xwM0dkMm1RdFh1T2pQdm9HUkRtdGFTX25lUlRGa3BwVEN3NmNlYnVLNkxldlVTdGVPY1FEV0Jvb0V0bl9VOFYzT2MzTEwxZ21qeFd6alHSAZACQVVfeXFMUE9WTkRkZ0E0Q2VjOHRIek9DVHhWT2RQQUZqeHRpUlRudFZmSXFCZUhWemFtazZBZjRXUDNPUHFtckVhLVRScTB5ZkR0Z29sUDBmWGRJR0dWRTM1dXZLYlpLSTVlcE45YU1rc2RKWUM4dTVwY2w3RzJ4MEFtYWNyaVpLb3dnR1BjWEFZdm1LeG42aV9ibkp1ZHlUZnBFRHdlQ1VCeDJJUmZoa2Q3ZVJmQUhFeVA4eXQ5WUNZYW1GWHhSWUZzTUtud3JYU2t4dDdoTWhJYnNDbG9uYWtxRTUtYm1XR1I3RWphaGpURG5FTGREUTBsVmZnS2g2NThGWFlOVG1Dbm9fRG8wd3BVV1c5bEE?oc=5\">Livemint</a> · 2026-12-15\n• Anthropic برنده شروع صعودی از UBS و BofA است\n<blockquote>Anthropic wins bullish initiations from UBS and BofA</blockquote><a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUnIzaGp3VWpfWUJyQnpENzRmcDNzaG1NYV9UdnVnR1l6TkFaNWtmWjVWMmlGSTA0a0lwSktHZ2JDQnZsWnE2Sk96OVU1LUdZbnJ4TU1TRmxZX3cxbjFEamNLZUxxQ2xxeXBYTmR2allMeTZjS2szaWdtZ2RmZ2p2ckZBSnFaTTMwZXV0dFY2WjQyVi05Nm9EMDRvSEw2TDlKQWphWlp6ZDY4dWtha1hnYnV0UXJrN0ZucXlpeWZ6RGQ?oc=5\">Proactive financial news</a> · 2026-12-14",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Morgan Stanley</u></b>\n• پیش بینی قیمت طلا در سال 2027: کاهش 14 درصدی در سال 2026 YTD، آیا طلا می تواند از بدترین سال خود از سال 2013 به بعد بازگردد؟ آیا هنوز باید خرید کنید؟\n<blockquote>Gold price prediction 2027: Down 14% in 2026 YTD, can gold recover from its worst year since 2013? Should you still buy?</blockquote><a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZHR2YXFVbmpMZDRjZTNmWER1V0lqVExMZjFvcEt2VE1uVXQ0dExhbjlXbjRheWZ1NDh4cmEyaWhXNnN5Y0NZbnlGREg2VnFwb0hJVGJDZ2hicGgwOE9TV0k4dmFRUmQ1cjFJeUg1dVpWeWxaRjgxZW1TcV9hV2JtZDZXUllPS1ZDM2pPYTNvWTVtd0ZycWcwVzlVSW1kbU9qNWpiZEdNNjJkbDRaZEVNeG5vOHFyYlhPR3ZzT0xwM0dkMm1RdFh1T2pQdm9HUkRtdGFTX25lUlRGa3BwVEN3NmNlYnVLNkxldlVTdGVPY1FEV0Jvb0V0bl9VOFYzT2MzTEwxZ21qeFd6alHSAZACQVVfeXFMUE9WTkRkZ0E0Q2VjOHRIek9DVHhWT2RQQUZqeHRpUlRudFZmSXFCZUhWemFtazZBZjRXUDNPUHFtckVhLVRScTB5ZkR0Z29sUDBmWGRJR0dWRTM1dXZLYlpLSTVlcE45YU1rc2RKWUM4dTVwY2w3RzJ4MEFtYWNyaVpLb3dnR1BjWEFZdm1LeG42aV9ibkp1ZHlUZnBFRHdlQ1VCeDJJUmZoa2Q3ZVJmQUhFeVA4eXQ5WUNZYW1GWHhSWUZzTUtud3JYU2t4dDdoTWhJYnNDbG9uYWtxRTUtYm1XR1I3RWphaGpURG5FTGREUTBsVmZnS2g2NThGWFlOVG1Dbm9fRG8wd3BVV1c5bEE?oc=5\">Livemint</a> · 2026-12-15\n• هند کم وزن مورد علاقه جهان بود. مورگان استنلی شش محرک برای بازگشت در سال 2027 می بیند\n<blockquote>India Was The World's Favourite Underweight. Morgan Stanley Sees Six Triggers For A 2027 Comeback</blockquote><a href=\"https://news.google.com/rss/articles/CBMinwJBVV95cUxPRTVYeTVJVUIwS2VUejNmRHlkTFEwQ1pKOGd1UEI4enA4ZGhjNGNfejJjUFdraThZaTVOVW44eXFGbk1nTjFUV01BTVk3cEM1WFkzSE5nV1h0OXlwLTlvaDNzbVFzbFF1YVltZnZXS3B5azY2WTR0U2JfS3lONFY2QzBwSWV3dHpHd01MTGsxUmZzUjRmQnRlTVk1SkhCRDE0OUFUdEk2anQ5bEpMNXBObW9XcDlhSUlKY1c2R0Z5RGdsQ29RdkF6QUFnaXVXNnUyd2xjQ1RRLXN1T1RiRFkwM1R0UWZ6ckpNa3lUU2JSUnY0VkNseFVKN0VlYlVYbmlCMmtyTjR1M1BLak1LUWVOeTJrazBXcDVRRzR3MGIySdIBpwJBVV95cUxPa3F4Ykl0Zmg0b0phSGZScFdOVWFlTWV3VVh0X0RlVlljeU1JOGJjQlpyRzR5ckkzWGRCQVBab0UzTXdDcDdYU1hiRUZ1dHhhLU14RzdPRmtpSjh6cjR0eGJCOHNTWWhITm1GVXBuRkdHcmxDNVVhM1B4RUFHdmhlRGVsUVE3aTBDYkVWU0RiSGxnMUNqZUtHNFJSTG9ZdDJNem81R0Q2dktZTzNmajBvMFA0Q0p0cUdmbk54dU80elV5aEFqMFVMSWEyMnhMREpCOXJORnZRejBmRmhrU0hzUUxpbk1nMEh2Q1VBeUFXcno4WGUzc1RvclE0a1huU0tBYUNZMFUtZldOekY1am9DeGgxUktnRjRHNTVrRGpoQlh6amZLSldF?oc=5\">NDTV Profit</a> · 2026-12-15\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Citi</u></b>\n• سیتی پیش بینی برنت برای سال 2026 را افزایش داد. در صورت تداوم اختلال در هرمز، شاهد نفت 150 دلاری خواهیم بود\n<blockquote>Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists</blockquote><a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5UVWpBQWFNVy1reG1ZeFlEdlQxcWlxWkMzTFNfUmFKdVFZaWRqNm4zTFo5V05Pd2o5b3hpOXNLeWJ3Tm9XdzR1aEk1VWd1S29vaW1GUVZ1OTU5c0hsUE5fWnhUV1RoakRubVlGcW14cHBhaER0VzZmeDVFNGZkeEVUb2l6WGhtTVlBUXBMTFFYNkMwalRYZmYzQUItWEhDLUhiVkdaOFBoU0Q4Vnc?oc=5\">EnergyNow.com</a> · 2026-12-14\n• پیش‌بینی قیمت اپل: سیتی هدف خود را به 400 دلار در صورت افزایش درآمد چند برابر افزایش می‌دهد\n<blockquote>Apple price forecast: Citi lifts target to $400 on higher earnings multiple</blockquote><a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWF5a0dTdlRGR0FQU25TdW1OTk5YWHg4LV81eWhjeFliYWx6NTB5VEdQczFXeXJaNUNkY1RFZ21UelUwZThTN3dDS1FYbU5qLThYT2E3RVp3V1VHSktEWEJpNTFnenpwUnkzLWF4Q2lBTHk4UXlmRXBldmFCc2lBQ3JmWFE3YTRvaXpTQXZ5RnpMYlE?oc=5\">Traders Union</a> · 2026-12-14",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Bank of America</u></b>\n• طلا: آیا RBA به تازگی گوردون براون دیگری را کشیده است؟\n<blockquote>Gold: Has the RBA Just Pulled Another Gordon Brown?</blockquote><a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNV1c1RXFKMVJBYk5QcXlrYU9MdGFCeGVnM2VwdnRVWGhSSHlPSFI4RjcxSExnRjM1ZjFSWHhDb3VDS2w1ODY2Y3VkOEVDQjZPd2tlcEluVnV0bkwxa1RJQXoxNVdkQm5HZi1hbmxuN09CN2hxdERwckhQVjd1cjBuTVdEV3ZUdWc?oc=5\">The Dark Side Of The Boom</a> · 2026-12-15\n• سهام ایالات متحده در سراسر جهان سقوط کرد: داو تقریباً 500 امتیاز سقوط کرد، شاخص نیمه هادی فیلادلفیا بیش از 3 درصد سقوط کرد، طلا و نقره پشت سر هم کاهش یافت.\n<blockquote>US Stocks Plunge Across the Board: Dow Falls Nearly 500 Points, Philadelphia Semiconductor Index Tumbles Over 3%, Gold and Silver Sink in Tandem</blockquote><a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE44bzZTZjRWQUdIc1FidVZfOG9zaFU0Z3pWR2tjUmw1ekdoMDRtaENVUmR2N1FZdlJLTGtFSnJpZWNhUzh6bGdibE1CQVF0bDZHa01GT1N3c3IzWkI2ZmJSZE1iYU1hODVrWVJLR256eE9lLXl3Y3c?oc=5\">BigGo Finance</a> · 2026-12-14\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>World Gold Council</u></b>\n• پایین نوامبر ممکن است برای قیمت طلا به بازی بازگردد زیرا DXY به بالاترین سطح 21 ماهه می رسد\n<blockquote>November Low May Be Back in Play for Gold Price As DXY Hits 21-Month High</blockquote><a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZ3FoMnJPNUhIblhUaVowSWRhaWY0bW9PcFR0QVZaOGFiUWJHRGpCZUNXUlJIOUEwMW40VGtnRHFUamdGdVRMU0swUTdKalFhN1QwT0R6aUZtLVI0YVpsT3FSMjFMSWZYTEh3?oc=5\">BeInCrypto</a> · 2026-12-15\n• پایین ترین قیمت نوامبر طلا ممکن است به عنوان DXY به بالاترین سطح 21 ماهه بازگردد\n<blockquote>Gold’s November Low May Be Back in Play as DXY Hits 21-Month High</blockquote><a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOTGZNM05HdjVQQnpFbTBmOThqMmRxSXBMS3dmUU42RE1iaERGcHRsRE5YVzZIeHJIM0ZIa2FBTVNCMjQ0NGVkbWhWVlQ2NHlERGxpTV9fVnpnUUxyelFEYmlEaFB3RkdKNTA1eE1DZUNPSmd6WE9RR2h3MW10Rklwa3F4TmhTWDJaUzZOVkdfQTJOamhQY2hqV2h3RmI5UVdsWmxSUmp1VF83aTZ2TU55VDFXdm5MRXRib20wd0k2YmhhalE4LXBv?oc=5\">TradingView</a> · 2026-12-14\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Saxo – Ole Hansen</u></b>\n• قیمت طلا امروز با نزدیک شدن به تصمیمات کلیدی بانک مرکزی 0.8 درصد کاهش یافت\n<blockquote>Gold price today slips 0.8% as key central banks decisions loom</blockquote><a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYTJBTDRPNmZXWkxjYWdRNmg5dy1oV2IzQmExMFpiNlFFT1Y4U0NlMGl1cF8xVmFuV3l5VS15WVo4Y3NKWWFSS0JCdElCeXZJRFZoQ29UNjhUc0dNcnNfNHJQZEtOeVJxZUtuSTRWV2JXNGRFVnpNVmpuYjJmc3hwd1dCN1ExOUpHSTFLcGlHek9NNnZRdERnR0tZRXM0T2tBSGxqMm04OUlfcDBZb1ZDbWFHM1VsWWJHLXZj?oc=5\">TradingView</a> · 2026-12-14\n• فدرال رزرو پس از اعلام افزایش بیشتر نرخ بهره، امید به افزایش قیمت طلا را کاهش داد\n<blockquote>Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes</blockquote><a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOallCRkFjbW9OcFowQzdKaEdUcF9IMnp5aTBVMjh5LS1UaVlraDlCOTBkNUVoZ2hrdFVVQmJINHhyMFNmUVBrZlFEUHcxMnI0YlJYSU4xVnVoZkR0LWFUOHZQNk1EM2dxVUdVaWlvbFpOSVEtaU5CXzJWQW9BUHJKd3pRR185dGZJNXU5dHVKNXllck4xLTVFRlVxekhlOHlOeFRWRDRkdHVJU0RwTW1tOGtuRHFCUzczNmc?oc=5\">Forbes Middle East</a> · 2026-12-09",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Ray Dalio</u></b>\n• ری دالیو می‌گوید زمانی که بدهی‌ها ناپایدار می‌شود، دولت‌های به شدت بدهکار «تقریباً همیشه به جای اینکه بدهی‌ها را پیش‌فرض کنند، ارزششان را کاهش می‌دهند»\n<blockquote>Ray Dalio Says Heavily Indebted Governments Will ‘Almost Always Devalue’ Rather Than Default When Debt Becomes Unsustainable</blockquote><a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNeElCcWlUdlRKMEVEbDZNNUVMTllqbFlxV1h6djJTLVE4Q3oyNWo2aVVzUXF4YlhkMjJCM1UwSXJONVB1SmU1WllhNzVrTGpCcFdUZlM1Rl9EclJ6YW9feVRxM2V3R29qbTJmaEI1NUUwNUFaMktTckRKXzQ1YlRGT0EyeWNKeXdpRWFLZlJ4RGY4RFE1UV9fdS1CeFM?oc=5\">Yahoo Finance</a> · 2026-12-14\n• مدیر عامل پشت صحنه آنتروپیک به عنوان کلود معرفی شد؟ ری دالیو اعتراف می کند که وقتی در تصمیم گیری های حیاتی گیر می کند ابتدا برای راهنمایی با آن مشورت می کند.\n<blockquote>Anthropic’s Behind-the-Scenes CEO Revealed as Claude? Ray Dalio Admits He \"Consults\" It First for Guidance When Stuck on Critical Decisions</blockquote><a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FMHdfREV2OGlPemdkVkg1a1pNSVFEZ3RESmJSNmU3QVgzQk9CLWlzTUoyWWFWd0d5ZHg0M1pORC1jbnpMYnpzRVlJU2lRV2pSM0NZ?oc=5\">36Kr</a> · 2026-12-14\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Mohamed El-Erian</u></b>\n• تماشا کنید، اقتصاددان می گوید - FNC هر چه بیشتر مالیات بدهید، افراد بیشتری جابجا می شوند\n<blockquote>Watch The more you tax, the more people will move, economist says - FNC</blockquote><a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPRjgyR0wxX0RkRTlLcGhXOEd2QW04bjMzbF9tMjBjdmdSRXhob2RXRVBWR2c2WnpYbFBtdUxYVGVXaF85aWswLWduVmVUOVBCWEdnd1V6MXZqbW91RXNmdXdNcFlEdDlZVk5ON2FIWXh1eXlNNWdCblZkUHRxNzBUcnQ4SWdlUkllOGEyZ3lYRzNMWElEUGZVdUJZbExxQ0dfcGV1Mg?oc=5\">FOX One</a> · 2026-12-15\n• محمد الاریان: دلار آمریکا همچنان در حال تقویت است\n<blockquote>Mohamed A. El-Erian: U.S. dollar continues to strengthen</blockquote><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPMFh0dlhUNFBQbm5FakF2elprTWU4VDJHdW5MblF2Q19qY1ZidlNJQ3ltY05wLVNJSFI5Y0t5X2xZSG1UNWRGU0RIYjhpWkcwb0xXSW9hbWdZUEY3aURoSFFHZDdoQ0ZScm5ISDRSaDJ1ZkJMeURJTUhRbkk3OWR2TmlEa1lNdw?oc=5\">Traders Union</a> · 2026-12-14\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Nouriel Roubini</u></b>\n• وقتی راهول گاندی با مشاوره دهکده روبرو می شود، بن بست اشتراک صندلی های کنگره عمیق تر می شود | نیوشور\n<blockquote>SP-Congress Seat-Sharing Deadlock Deepens As Rahul Gandhi Faces Village Advice | Newshour</blockquote><a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdjVrSlBpNDY4akdLcWNlTzhZemdXVnB0X3FSZXJrVjEwd0xoQnpyZmZiNEE5azBySGt2WlFsSVg3RjVfNTd5azhWaU9GdVZTSW1qUEQ5eEs3UEhoQS1oM0FaeXJpNWl5S2RpamJKandJdTIxMHg4cjBCUFA5b3dwSVJDSEVJR19tSFA2SUs0c3dUSXI4MncwcVMtRktReGhZLU9LRW04bUZiS042Rmx2d3ZKSExEVWhxWWNhYURvcnoxOEJCeXZqMnhMdVBVREF5cVlqZlhvQQ?oc=5\">Times Now</a> · 2026-12-13\n• هشدار 2027 نوریل روبینی: جنگ ایران، آشفتگی ترامپ و ظهور جهانی هند | صادقانه صحبت کردن\n<blockquote>Nouriel Roubini's 2027 Warning: Iran War, Trump's Turmoil &amp; India's Global Rise | Frankly Speaking</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdEFVMnlFLURzcF85dTB1RExELVJjaU9pYXZ2UVFBdjlvUVBwSEVQMG1zYUFYa3Y3VkxHYThUVFFONjZTYVVZQVdIcEhZRXhxcWVmREtXUlVfMGV0eUhlU2RLZF9Rdy1iQVRzMm53R2ZiNE5UY0tYaUVoUk1vTklyX0pqV0taQy1VTnM1XzRqS3F5NEp0bkxxSEtsbzlmUk16YmxEcmVGYjd2TEFSVVBhT2pzbUtxc1JOQzctR3pZUTlJc3RBNkpzNkR4ZjFTTTg0Vmxid0h6eEVLbFZ3bWc?oc=5\">Times Now</a> · 2026-12-12",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Kenneth Rogoff</u></b>\n• سخنرانی بردلی: آیا هوش مصنوعی می‌تواند مشکل رو به رشد بدهی جهان را حل کند؟ – کالج بازرگانی لوبار\n<blockquote>Bradley Lecture: Can AI Solve the World’s Growing Debt Problem? – Lubar College of Business</blockquote><a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQd3h3SklIaXBidDlGcFphbFNBVjBMMW05WEVaaHNXZzlHV3FMcVluX3BRdXVNSlBxTnloM1Q3d3h1ZXlfUms1NTk0UEdvdTN2MVJWelhGNWV6cGk5Zks1UzB3X09ueU1MTlUxY1BXRUhHUDM4d1BRTmMwVTJBeU1Ub2J1MXZPam0yUWl0RW5BMA?oc=5\">UW-Milwaukee</a> · 2026-12-14\n• مرحله دوم Work of Devotion بازیگران خارج از برادوی را اعلام می کند\n<blockquote>Second Stage’s Work of Devotion Announces Off-Broadway Cast</blockquote><a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0h2Y0NQVFF3SjZJd24zbFN1c2VwNnRaVUlJWHUwb2FfMl9SUjlrdUhaNWJOSUdTdzYwVFU0clVXS1Z1RXQ4cjZiaEhFNndLZW41eHZhWjd1UFNnQkZ3QklGLUp0ZzhxU0sxRHRsZ1RxdWpqbTZneTJNUGtrTE1qNXZTSUZaX0tOTXhna21OOG8zU0hRNTRIZm1hS2w?oc=5\">Broadway Shows</a> · 2026-12-14\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Larry Summers</u></b>\n• کالن روش: کاهش قیمت کالا و نفت برای پوشش تورمی لری سامرز بسیار بد به نظر می رسد\n<blockquote>Cullen Roche: Commodity and oil declines look real bad for Larry Summers inflation overlay</blockquote><a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPR3ktTDJFRUxqMDc5X2p6WGpZem1fSElfdDk5aGVnQzdCRjBTX1M4SkV3am1sQmRqYVFyUXVCZC1pLUx6WW5Cd0tqaGhSQWVmd3BHTDJyd1VFVjVlemZKRjUyQ0djWTI3UVdhOGxTSS1FX1NaSWNWYVcycHNaV243QUFDLVUzQV90dUVWcjBEbGtUbW8?oc=5\">Traders Union</a> · 2026-12-14\n• چشم انداز G20 پل مارتین، کانادایی بزرگتر از مرزهایش را منعکس می کند\n<blockquote>Paul Martin’s G20 Vision Reflected a Canada Bigger than its Borders</blockquote><a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOWWhHTEViYmdyTVRfT2MyRWtFNVotQzVqb3NVbVU4UnJQdFo2c1FJUGdRRHYzbDRRR0ZNb3hGeFhjREpWUXRBNERVWVZ6djFqRzJ1S1hqRWV3UFE4S3JwMHJkbFpzS2dnbXNnUUlTbnVUTHVyVWRYQ0Z1NVBjYWk3a21kbW9QQUdscnY3dzRsRFktZHNoOGVxR0U3aVBCZw?oc=5\">Policy Magazine</a> · 2026-12-14\n\n🟫 <i>پایان بخش دیدگاه تحلیلگران</i>",
+   "━━━━━━━━━━━━━━\n✅ <b>پایان گزارش نوبت ۹ صبح</b>\n<i>این تحلیل صرفاً جهت اطلاع است و توصیهٔ مالی برای خرید یا فروش نیست.</i>"
+  ]
+ }
+}
