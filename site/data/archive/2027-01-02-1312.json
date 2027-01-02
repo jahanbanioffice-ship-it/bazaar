@@ -1,0 +1,912 @@
+{
+ "title": "گزارش بازار — 2027-01-02 — نوبت ۱ ظهر",
+ "generated_utc": "2027-01-02T10:12:55.468855+00:00",
+ "generated_local": "2027-01-02 13:12",
+ "tz": "Etc/GMT-3",
+ "market": {
+  "gold": {
+   "symbol": "GC=F",
+   "name": "طلا (اونس)",
+   "unit": "$",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 3588.9,
+    "date": "2026-12-31",
+    "chg_1d": 1.5649733539457422,
+    "chg_1w": -0.8207621505344043,
+    "d_1w": -29.70010000000002,
+    "chg_1m": -1.0695481985831146,
+    "chg_ytd": -17.10781787906924,
+    "sma20": 3685.23502,
+    "sma50": 3802.5559940000003,
+    "sma200": 4251.1249904999995,
+    "rsi14": 37.64372342101116,
+    "hi20": 3801.8,
+    "lo20": 3533.6001,
+    "hi60": 4216.2998,
+    "lo60": 3515.3999,
+    "hi52": 5318.3999,
+    "lo52": 3515.3999,
+    "vol20": 21.539669707930027
+   }
+  },
+  "silver": {
+   "symbol": "SI=F",
+   "name": "نقره (اونس)",
+   "unit": "$",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 42.54,
+    "date": "2026-12-31",
+    "chg_1d": 5.626458757511044,
+    "chg_1w": 2.6024456718361844,
+    "d_1w": 1.0790000000000006,
+    "chg_1m": -0.6028319080330968,
+    "chg_ytd": -39.707466409660405,
+    "sma20": 42.911649999999995,
+    "sma50": 46.39584,
+    "sma200": 62.114039999999996,
+    "rsi14": 45.48286604361371,
+    "hi20": 45.926,
+    "lo20": 40.274,
+    "hi60": 60.67,
+    "lo60": 40.052,
+    "hi52": 115.08,
+    "lo52": 40.052,
+    "vol20": 43.53867372482975
+   }
+  },
+  "dxy": {
+   "symbol": "DX-Y.NYB",
+   "name": "شاخص دلار (DXY)",
+   "unit": "",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 107.447,
+    "date": "2026-12-31",
+    "chg_1d": 0.4177570093457872,
+    "chg_1w": 1.0125035254300974,
+    "d_1w": 1.0769999999999982,
+    "chg_1m": 2.604087089381202,
+    "chg_ytd": 9.171916277179438,
+    "sma20": 105.90535,
+    "sma50": 104.08834,
+    "sma200": 100.986435,
+    "rsi14": 69.24409789906854,
+    "hi20": 107.447,
+    "lo20": 104.64,
+    "hi60": 107.447,
+    "lo60": 101.51,
+    "hi52": 107.447,
+    "lo52": 96.22,
+    "vol20": 5.797663097967293
+   }
+  },
+  "us10y": {
+   "symbol": "^TNX",
+   "name": "بازده اوراق ۱۰ ساله آمریکا",
+   "unit": "%",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 5.2,
+    "date": "2026-12-31",
+    "chg_1d": 2.848101265822778,
+    "chg_1w": 3.4208432776452025,
+    "d_1w": 0.1720000000000006,
+    "chg_1m": 2.888800949742776,
+    "chg_ytd": 24.193933604012408,
+    "sma20": 4.99155,
+    "sma50": 4.98622,
+    "sma200": 4.71945,
+    "rsi14": 79.0149892933619,
+    "hi20": 5.2,
+    "lo20": 4.839,
+    "hi60": 5.277,
+    "lo60": 4.837,
+    "hi52": 5.311,
+    "lo52": 3.962,
+    "vol20": 14.548811402870108
+   }
+  },
+  "brent": {
+   "symbol": "BZ=F",
+   "name": "نفت برنت",
+   "unit": "$",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 90.26,
+    "date": "2026-12-31",
+    "chg_1d": 3.7113638975066143,
+    "chg_1w": -0.43022614451185826,
+    "d_1w": -0.39000000000000057,
+    "chg_1m": -4.778985125013191,
+    "chg_ytd": 48.57613168724279,
+    "sma20": 89.322,
+    "sma50": 95.7888,
+    "sma200": 96.05014999999999,
+    "rsi14": 50.142045454545446,
+    "hi20": 93.9,
+    "lo20": 83.17,
+    "hi60": 117.64,
+    "lo60": 83.17,
+    "hi52": 118.35,
+    "lo52": 59.96,
+    "vol20": 40.46219169636026
+   }
+  },
+  "sp500": {
+   "symbol": "^GSPC",
+   "name": "شاخص S&P 500",
+   "unit": "",
+   "source": "Yahoo Finance",
+   "stats": {
+    "last": 7265.61,
+    "date": "2026-12-31",
+    "chg_1d": -0.8979122914176907,
+    "chg_1w": -1.5291836964071548,
+    "d_1w": -112.82990000000063,
+    "chg_1m": -1.871778129392021,
+    "chg_ytd": 5.936306320905205,
+    "sma20": 7239.477495000001,
+    "sma50": 7377.743584,
+    "sma200": 7404.776766999999,
+    "rsi14": 61.44074489293217,
+    "hi20": 7430.9302,
+    "lo20": 6893.46,
+    "hi60": 7811.54,
+    "lo60": 6893.46,
+    "hi52": 7818.9302,
+    "lo52": 6343.7202,
+    "vol20": 20.0842200767546
+   }
+  }
+ },
+ "iran": {
+  "usd": 292690,
+  "eur": 311970,
+  "coin": 251105000,
+  "gold18": 24815500,
+  "source": "tgju.org",
+  "chg_prev": -0.7628670238014501,
+  "chg_1w": 1.6390596242664257,
+  "coin_intrinsic": 247202729.64707187,
+  "gold18_intrinsic": 25329186.610831577,
+  "coin_bubble": 1.578570899479681,
+  "gold18_bubble": -2.028042268881658,
+  "implied_usd_from_gold18": 286754.12308321026
+ },
+ "iran_text": [
+  "دلار بازار آزاد: ۲۹۲٬۶۹۰ تومان (منبع: tgju.org).",
+  "تغییر نسبت به نوبت قبل: -۰٫۷۶٪.",
+  "تغییر یک هفته: ۱٫۶۴٪.",
+  "ارزش ذاتی سکه امامی با اونس و دلار فعلی حدود ۲۴۷٬۲۰۲٬۷۳۰ تومان است؛ حباب سکه ۱٫۶٪ (کم).",
+  "حباب طلای ۱۸ عیار نسبت به ارزش جهانی: -۲٫۰٪.",
+  "قیمت طلا و سکه در ایران ≈ قیمت اونس × نرخ دلار آزاد + حباب. پس افت اونس می‌تواند با گران شدن دلار خنثی شود؛ هر دو را با هم ببین."
+ ],
+ "gold_outlook": {
+  "score": -4.5,
+  "bias": "نزولی",
+  "reasons": [
+   "قیمت زیر میانگین ۵۰ روزه است (روند کوتاه‌مدت منفی).",
+   "میانگین ۵۰ روزه زیر ۲۰۰ روزه است (روند میان‌مدت نزولی).",
+   "RSI برابر ۳۸ و در محدودهٔ خنثی است.",
+   "دلار جهانی در هفتهٔ گذشته قوی شده که به ضرر طلاست.",
+   "بازده اوراق ۱۰ ساله آمریکا بالا رفته؛ فشار بر طلا بیشتر شده."
+  ],
+  "levels": {
+   "res1": 3801.8,
+   "res2": 4216.2998,
+   "sup1": 3533.6001,
+   "sup2": 3409.455
+  },
+  "scenarios": [
+   {
+    "name": "پایه",
+    "prob": 42,
+    "text": "نوسان بین ۳٬۵۳۴ و ۳٬۸۰۲ دلار در چند هفتهٔ آینده."
+   },
+   {
+    "name": "صعودی",
+    "prob": 10,
+    "text": "عبور از ۳٬۸۰۲ و حرکت به سمت ۴٬۲۱۶ دلار؛ محرک: ضعیف شدن دلار، افت بازده اوراق یا لحن ملایم فدرال رزرو."
+   },
+   {
+    "name": "نزولی",
+    "prob": 48,
+    "text": "شکست ۳٬۵۳۴ و افت به سمت ۳٬۴۰۹ دلار؛ محرک: تورم داغ آمریکا، افزایش بیشتر نرخ بهره یا فروش صندوق‌ها."
+   }
+  ]
+ },
+ "news": [
+  {
+   "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+   "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "published": "2027-01-02T09:43:48+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "هشدار رئیس جمهور لبنان",
+   "summary_fa": "رئیس جمهور جوزف عون از مردم می خواهد که با حمله مجدد آمریکا و اسرائیل به ایران، لبنان را درگیر جنگ های دیگر مردم نکنند."
+  },
+  {
+   "title": "US-Iran War: Why Gold in India Could Become More Expensive as Global Prices Rise and the Rupee Weakens",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcmhPYkprUmZWUkVGX2VRYUdBTUpsdTlOS3lYczRJMkRFNk9pV05IeU5GY2lzZUJBaUJGRkoyRGZ3YXdiTkFNTEJJaWJTZkxyQk45ZXpTY3JRdkxGTmVuQl9JdkdudzNQZDBablc2LUdIUkRwMF83WFkwS0FVdzNMYzhhcUZJWUhMVzNsZ0JHdUhIVUk3bWMxbjFXZDBKOFJ3N2JEUnk0N2xESVVneWhvUEhHUV9KZE1UZGVsd1EySUdsZ3pzNnBja3ZaX3NvWk1Xb1N6WVdLT1NSXzdX?oc=5",
+   "source": "Kotak Neo",
+   "lang": "en",
+   "published": "2027-01-02T07:16:44+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "جنگ ایران و آمریکا: چرا طلا در هند با افزایش قیمت‌های جهانی و تضعیف روپیه می‌تواند گران‌تر شود",
+   "summary_fa": ""
+  },
+  {
+   "title": "US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5",
+   "source": "NDTV Profit",
+   "lang": "en",
+   "published": "2027-01-02T05:01:34+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟",
+   "summary_fa": ""
+  },
+  {
+   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "source": "Reuters",
+   "lang": "en",
+   "published": "2027-01-02T10:09:07+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "آمریکا و اسرائیل در تشدید جنگ 10 ماهه به ایران حمله کردند",
+   "summary_fa": ""
+  },
+  {
+   "title": "US and Israel launch strikes against Iran as Middle East war reignites",
+   "summary": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
+   "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "lang": "en",
+   "published": "2027-01-02T09:38:19+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "همزمان با شعله ور شدن جنگ خاورمیانه، آمریکا و اسرائیل حملاتی را علیه ایران انجام می دهند",
+   "summary_fa": "تهران با حمله به اسرائیل و کشورهای خلیج فارس پس از هدف قرار گرفتن رهبر معظم انقلاب، مجتبی خامنه ای، تلافی کرد."
+  },
+  {
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "source": "Reuters",
+   "lang": "en",
+   "published": "2027-01-02T08:31:56+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "حملات مجدد به ایران فشار صعودی جدیدی بر قیمت نفت وارد کرد",
+   "summary_fa": ""
+  },
+  {
+   "title": "US/Israel Strikes in Iran Continue, Iran Threatens Gulf Oil Terminals, More",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3dqT090Q3hMWldaWlRCSDBWNG1CanQ2dVBXSG9XSGxmOGZPNnRmaFpRS0FsYlhlVGt4dWNjWW44T3dRelV5RVhGNzhJMVhXOFZJQTJmQUQtU0dCaXBfSFNuOGRlWm0wanpLdld5QUF6YTFac3BHa2VQX1lISmxvXzRSbnhUVHo5V2xoZHNSMkI3U2Q5Si1seS1yLVNDOG1ZQVZXMmdKaWozRG1QWjlNZw?oc=5",
+   "source": "Bloomberg",
+   "lang": "en",
+   "published": "2027-01-02T08:09:07+00:00",
+   "category": "ایران و منطقه",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "حملات آمریکا/اسرائیل در ایران ادامه دارد، ایران پایانه های نفتی خلیج فارس را تهدید می کند، بیشتر",
+   "summary_fa": ""
+  },
+  {
+   "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+   "summary": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
+   "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "published": "2027-01-02T07:00:26+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "مجتبی خامنه ای، رهبر ایران در بحبوحه جنگ آمریکا و اسرائیل کیست؟",
+   "summary_fa": "مجتبی خامنه ای جانشین پدرش آیت الله علی خامنه ای شد که در حملات مشترک آمریکا و اسرائیل ترور شد."
+  },
+  {
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "published": "2027-01-02T06:01:19+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "دموکرات ها متعهد شدند که کنگره علیه حملات جدید آمریکا و اسرائیل به ایران فشار وارد کند",
+   "summary_fa": "نمایندگان خانا و گونزالس-تورس مقالات استیضاح را معرفی می کنند زیرا کنگره به ممانعت از بودجه جنگ چشم دوخته است."
+  },
+  {
+   "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+   "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "published": "2027-01-02T08:48:47+00:00",
+   "category": "ایران و منطقه",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "سه دلیل که آمریکا از «مادر همه بمب‌ها» علیه ایران استفاده کرد",
+   "summary_fa": "آمریکا از بزرگترین بمب غیرهسته ای خود علیه جزیره ای ایرانی در تنگه هرمز استفاده کرد."
+  },
+  {
+   "title": "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
+   "summary": "شبکه ۱۲ تلویزیون اسرائیل در گفتگو با داوید برنع، رئیس پیشین موساد، به طرح این دستگاه اطلاعاتی-امنیتی برای سرگونی حکومت ایران در سال گذشته میلادی پرداخته است. در این مصاحبه، رئیس پیشین موساد گفت که طرح او پیش‌تر پذیرفته…",
+   "link": "https://www.bbc.com/persian/articles/c6y44klxp29zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC فارسی",
+   "lang": "fa",
+   "published": "2027-01-01T18:10:01+00:00",
+   "category": "ایران و منطقه",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
+   "summary_fa": "شبکه ۱۲ تلویزیون اسرائیل در گفتگو با داوید برنع، رئیس پیشین موساد، به طرح این دستگاه اطلاعاتی-امنیتی برای سرگونی حکومت ایران در سال گذشته میلادی پرداخته است. در این مصاحبه، رئیس پیشین موساد گفت که طرح او پیش‌تر پذیرفته…"
+  },
+  {
+   "title": "نت‌بلاکس از «قطع تقریبا کامل اینترنت» در ایران خبر داد",
+   "summary": "نت بلاکس، نهاد ناظر بر وضعیت اینترنت اعلام کرد که داده‌های این نهاد نشان‌دهنده «قطعی تقریباً کامل اینترنت» در ایران است. شرایطی که بخش عمده جمعیت کشور را از ارتباط با جهان خارج محروم می‌کند.",
+   "link": "https://www.bbc.com/persian/articles/c9rkk2r74jgno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC فارسی",
+   "lang": "fa",
+   "published": "2027-01-02T06:28:38+00:00",
+   "category": "ایران و منطقه",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "نت‌بلاکس از «قطع تقریبا کامل اینترنت» در ایران خبر داد",
+   "summary_fa": "نت بلاکس، نهاد ناظر بر وضعیت اینترنت اعلام کرد که داده‌های این نهاد نشان‌دهنده «قطعی تقریباً کامل اینترنت» در ایران است. شرایطی که بخش عمده جمعیت کشور را از ارتباط با جهان خارج محروم می‌کند."
+  },
+  {
+   "title": "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
+   "summary": "فرماندهی مرکزی ارتش آمریکا (سنتکام) تایید کرده است که در حملات تازه به ایران از بمب موسوم به «مادر همه بمب‌ها» استفاده کرده است؛ سلاحی غیرهسته‌ای که پیش از این تنها یک مورد استفاده از آن در جنگ ثبت شده بود.",
+   "link": "https://www.bbc.com/persian/articles/cwm223lrngk5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC فارسی",
+   "lang": "fa",
+   "published": "2027-01-02T03:37:42+00:00",
+   "category": "ایران و منطقه",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
+   "summary_fa": "فرماندهی مرکزی ارتش آمریکا (سنتکام) تایید کرده است که در حملات تازه به ایران از بمب موسوم به «مادر همه بمب‌ها» استفاده کرده است؛ سلاحی غیرهسته‌ای که پیش از این تنها یک مورد استفاده از آن در جنگ ثبت شده بود."
+  },
+  {
+   "title": "8th Pay Commission, gold, oil, rupee, AI spending, interest rates and more: Key factors to watch for your money in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOYXVhSThfTnNHR2xsRjE2Y3NQUUdhbjU0dXR1QkRJZkRaRHloUTFhUkd1QURqQXJiUjREWmZvajhPSVVEVVlpZ2dCSUU1azZlaG9hR3lLd1NBdzRQTjAydzI3TTdiQm9DTWgzYkpNZjQ0dXhIb2ZHb292MVAwRU9nMGxkdzhzZWlac293T1NLb3lzdUFiZ2pBc1dvYTRPVDU3TzhIZlg0QWpWUTJWcENXNEZpX3NKRlVCbkJ0X1lXdWd2eTF4ZzkwVnprd205ckVGM1BPYmFXVi1YU29aME5jNWVXOTRMNGdIbjdGalJDQk5sM3FLanpnRWZMdXQ2X3FFeGwzRDg4TnFTcEN3Z2fSAZMCQVVfeXFMTjNtMHZXb1g3U3EybGQ0X2dIRjJkQzJBR21fNm9TdEh0SERiWWZOaXRNdV9CMXBLLTZ1YnhSQUJzdHc3SnNEOEZUNW5aaUdOWmZ1TXlGUy1xNWtfbWNRYXYzRkRXWDgydVdRX29ZRDFPSmIyUUZSd0tFQ25Qai1CYy1tc3R2NERfQi1rNEQxZHRRMDc1SWItSnNLYUowb1hmaUc3OFl3QkVaaGs4ZnR6ZGVkQXNYT1oyY2pFNHZ1SEZKQmtacXlZWl9YWlM5Y2o2VjlWZFpkeFF1LU04LXhJSGpydHBpNmVaNWRXaGNyTjZGRHBPNDJLWUE4OVlQcWlOWU5uUEdmWGJ5OEp3VUhkRVVkZ1k?oc=5",
+   "source": "Livemint",
+   "lang": "en",
+   "published": "2027-01-02T07:46:27+00:00",
+   "category": "نفت و انرژی",
+   "impact": "اثر مستقیم مشخصی ندارد",
+   "title_fa": "کمیسیون پرداخت هشتم، طلا، نفت، روپیه، هزینه‌های هوش مصنوعی، نرخ‌های بهره و موارد دیگر: عوامل کلیدی که باید مراقب پول خود در سال 2027 باشید",
+   "summary_fa": ""
+  }
+ ],
+ "politics": [
+  {
+   "title": "What sites have been targeted by the U.S., Israel and Iran?",
+   "summary": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.",
+   "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+   "source": "New York Times",
+   "lang": "en",
+   "published": "2027-01-02T09:55:06+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "چه سایت هایی توسط آمریکا، اسرائیل و ایران هدف قرار گرفته اند؟",
+   "summary_fa": "پس از حمله شدید آمریکا و اسرائیل به ایران، تهران اعلام کرد که حملات تلافی جویانه ای را به اهداف نظامی آمریکا در منطقه انجام داده است. حداقل شش کشور از شلیک موشک های دریافتی خبر دادند."
+  },
+  {
+   "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+   "summary": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
+   "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+   "source": "New York Times",
+   "lang": "en",
+   "published": "2027-01-02T10:03:37+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "به روز رسانی زنده: ایران به تلافی حملات آمریکا و اسرائیل، در سراسر خاورمیانه موشک شلیک می کند.",
+   "summary_fa": "حمله گسترده ایالات متحده و اسرائیل، بدون پایان بازی مشخص، منطقه را در بلاتکلیفی فرو برد. پرزیدنت ترامپ هنوز به روشنی اهداف جنگی خود را تعریف نکرده است، به جز اینکه به نیویورک تایمز گفته است که او \"پیروزی\" می خواهد."
+  },
+  {
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "lang": "en",
+   "published": "2027-01-02T09:33:32+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "آنچه در مورد حملات اخیر آمریکا و اسرائیل به ایران می دانیم",
+   "summary_fa": "آمریکا می‌گوید «مادر همه بمب‌ها» را که قوی‌ترین مهمات غیرهسته‌ای آن‌ها گزارش شده، روی ایران انداخته است."
+  },
+  {
+   "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+   "summary": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "published": "2027-01-02T08:42:48+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "هشدارهایی در هنگام حمله ایران به کشورهای خلیج فارس در پاسخ به حملات آمریکا و اسرائیل صادر شد",
+   "summary_fa": "سپاه ایران می گوید که پایگاه های آمریکا و یک سایت راداری را در چهار کشور خلیج فارس هدف قرار داده است."
+  },
+  {
+   "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "lang": "en",
+   "published": "2027-01-02T06:53:12+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "تماشا کنید: حملات لحظه ای ایران را اصابت کرد و ابرهای دود را به آسمان فرستاد",
+   "summary_fa": "آمریکا و اسرائیل جمعه شب حملات موشکی و پهپادی را علیه ایران انجام دادند."
+  },
+  {
+   "title": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran",
+   "summary": "US Democrats vowed on Saturday to stop President Donald Trump's \"war of choice\" as the US and Israel resumed strikes on Iran. \"In a couple of days Democrats will take control of the House of Representatives and the…",
+   "link": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran",
+   "source": "France 24",
+   "lang": "en",
+   "published": "2027-01-02T07:48:09+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "دموکرات‌های آمریکا متعهد شدند که «جنگ انتخابی» دونالد ترامپ در ایران را متوقف کنند",
+   "summary_fa": "دموکرات‌های آمریکا روز شنبه متعهد شدند که با از سرگیری حملات آمریکا و اسرائیل به ایران، «جنگ انتخابی» رئیس‌جمهور دونالد ترامپ را متوقف کنند. دموکرات‌ها ظرف چند روز دیگر کنترل مجلس نمایندگان و ..."
+  },
+  {
+   "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
+   "summary": "President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.",
+   "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+   "source": "New York Times",
+   "lang": "en",
+   "published": "2027-01-02T05:03:33+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "حملات گسترده در ایران و پایان نامشخص بازی ترامپ",
+   "summary_fa": "پرزیدنت ترامپ ملت را به جنگ علیه ایران بازگرداند بدون اینکه توضیح دهد که این دور چگونه به آنچه بمباران قبلی انجام نداده است، دست خواهد یافت."
+  },
+  {
+   "title": "What we know: Khamenei's fate unknown as US and Israel resume war on Iran",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rNVFTLVJZdndHMEFTY1poQ2NQR3l3NDZpblVlZDZmSUk5QVh3WlZJNy10N1g3bTduUzVkTHlKNXhkbjhzZVNCMkM5c1FDTFZubHc?oc=5",
+   "source": "Iran International",
+   "lang": "en",
+   "published": "2027-01-02T09:59:31+00:00",
+   "kind": "war",
+   "category": "جنگ و درگیری",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "آنچه می دانیم: با از سرگیری جنگ آمریکا و اسرائیل علیه ایران، سرنوشت خامنه ای نامعلوم است",
+   "summary_fa": ""
+  },
+  {
+   "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+   "source": "Reuters",
+   "lang": "en",
+   "published": "2027-01-02T04:55:10+00:00",
+   "kind": "politics",
+   "category": "سیاست و دیپلماسی",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "آکسیوس گزارش داد که اسرائیل سعی کرد مجتبی خامنه ای رهبر ایران را ترور کند",
+   "summary_fa": ""
+  },
+  {
+   "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
+   "source": "Bloomberg.com",
+   "lang": "en",
+   "published": "2027-01-02T08:42:33+00:00",
+   "kind": "politics",
+   "category": "سیاست و دیپلماسی",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "ایالات متحده پشتیبانی ترانزیت هرمز را با شعله‌ور شدن درگیری‌ها با ایران به حالت تعلیق درآورد",
+   "summary_fa": ""
+  },
+  {
+   "title": "U.S. and Israel Launch Airstrikes Against Iran",
+   "summary": "Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site.",
+   "link": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
+   "source": "WSJ World",
+   "lang": "en",
+   "published": "2027-01-01T23:17:00+00:00",
+   "kind": "politics",
+   "category": "سیاست و دیپلماسی",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "حملات هوایی آمریکا و اسرائیل علیه ایران",
+   "summary_fa": "رسانه‌های دولتی ایران از انفجارهایی در تهران، مشهد مقدس و استان اصفهان، محل استقرار سایت هسته‌ای نطنز خبر دادند."
+  },
+  {
+   "title": "President Trump says US and Israel have launched joint campaign against Iran",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdlFEWlBBSEZadkJobjZfcXhQRXYwN1RrREQwTU01LVBSWjFsMjVXQWhfUzlIUE5QVE9uaWFRMldlNEw4dV9ISS1rMEI5V1lnNWlvaDF6V0dNNkFiTW82Mkl6cy1hNU9DNTlPdTM4TjROSXZUSS1ZSWhyRC1JVk5Iak5BZjJsaE8wV0hVUjdfanktYTcxTWVDVDBLc3RXakxJd3hLSkRpOUdDaWVfNmZndG1FZlZzakhFNFJ4aFNvVVdFeHpwa2pyQThkRzVUUFU?oc=5",
+   "source": "AP News",
+   "lang": "en",
+   "published": "2027-01-02T02:24:00+00:00",
+   "kind": "politics",
+   "category": "سیاست و دیپلماسی",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "پرزیدنت ترامپ می گوید آمریکا و اسرائیل کارزار مشترکی را علیه ایران آغاز کرده اند",
+   "summary_fa": ""
+  }
+ ],
+ "cnn": [
+  {
+   "title": "Damage seen across Iran after renewed US-Israeli strikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlhzY0E2MHhSbWM5dnN0ZlJxLU53T2xSWHBtclhmckxENDJ4bUFvUm9QZlZTcmR2TWI4eVZOWDlQbkg0YnI5VFQyN25NUEdpUG5XWkxTaE5oaUpza0VVRzRZNktOc2RiUUhaMzVDMWFrcXZZWFJqQUZjcWY4RDc5bm5OdVYtdDl3c01NNzREanNRd0lEZGx2dnBfY2lVd1RhZkloTERSMFM1ZkYtbWRz?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2027-01-02T09:03:33+00:00",
+   "category": "ایران و منطقه",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "خساراتی که پس از حملات مجدد آمریکا و اسرائیل در سراسر ایران مشاهده شد",
+   "summary_fa": ""
+  },
+  {
+   "title": "Trump believes Iran attack is ‘his closing act’ of the war analyst says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUl2ajBldDRsNWRWYjF0RUdEX294Mmdhem9FWlFBTVl5elVEZFF0REdWNkFsX0trY1J2bXl6bGZxTjF4N2k2cGpUMXRuWU1qSDdPa21MNG9lcTdaaEFmbFBCN2JsWmlqRXZIV3lSd3lxV2VOS0FsQUEyWFVIdHN3LTBLOVI1UHFKY2ZvZkVfNUdKczB3VXEybFF2SQ?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2027-01-02T04:59:35+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "به گفته این تحلیلگر جنگ، ترامپ معتقد است حمله به ایران «اقدام پایانی او» است",
+   "summary_fa": ""
+  },
+  {
+   "title": "US and Israel launch new strikes against Iran",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORnZJcnM0QVhnMC1zWlZqVE1BeHlUUE8wRGgtZ2kwMG5UTl90ZkhSaXNwdFh1Z2g3bWlVT3VONmF0OENfbXkxNG1wOE5qOHlpZ2FmdnJfLWxpRi1JTzlNVjlvYlpPV2pRWmtiLVd1NUdBb0hVU2JJbktnTnIyYzlncTRmdGQ5X0dFN3BramhaaVhVTXU3cTNVc09qa0FuSVg2b19V?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2027-01-02T04:53:00+00:00",
+   "category": "ایران و منطقه",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "آمریکا و اسرائیل حملات جدیدی را علیه ایران انجام دادند",
+   "summary_fa": ""
+  },
+  {
+   "title": "Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UT0xQcWhUVTRqUF9hRkctR3U0N2J0Y0twZ2xJNUtJb1lRZzBwck4yZ1oxdXFhYnBUTG4yaFBpbndjdmU2TFljOWhuX2liZVZCc05FQ1RKcGpOSjF2dkVPeC1SUjhPcDlwcW1TZk5WeENNUnE2N3hQajltZWRwdw?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2027-01-02T01:49:00+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "شومر و جفریس قول دادند دموکرات‌ها از هر ابزاری برای مهار جنگ ترامپ با ایران در روزهای آینده استفاده خواهند کرد.",
+   "summary_fa": ""
+  },
+  {
+   "title": "Source: Iran’s Supreme Leader among targets of Israeli strikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnBUS2JBZGMzRUZXR2RjUXlpTElvTXc4ZDl5cmE2bEU4VjUtVGUtcVdGTEVBNGI4MEZsVlA2QnhSVEtRM0Q3NHpld2p6YVhqV2I2U05uNzZYVzRzNktnMWVtQjVtUUlVT1ZEOWwtWWV5R2xYX09UZHlDSWwyNDRlYkdZYndWdF9lR1lJ?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2027-01-02T01:04:38+00:00",
+   "category": "ایران و منطقه",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "منبع: مقام معظم رهبری در میان اهداف حملات اسرائیل",
+   "summary_fa": ""
+  },
+  {
+   "title": "Source: US and Israel launch major strikes against Iran",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUQ5RGNDNDN3aHAyS01VZC1hM3RvRTV4M2YxSkxqTmU5cU5sOUxBcV9iY2ZmX1VNVkdQcnhlMUF3M0hxOEFTcWpVSV9NRHY2a3p1VGNtLUF6N1pEd0s2NUkyZUZMcHFGUDdEUUpXVDdLTW5ZeE41clA3dUdmd0wwTElJOA?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2027-01-01T23:15:56+00:00",
+   "category": "ایران و منطقه",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "منبع: آمریکا و اسرائیل حملات بزرگی را علیه ایران انجام دادند",
+   "summary_fa": ""
+  },
+  {
+   "title": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2027-01-02T03:30:00+00:00",
+   "category": "ایران و منطقه",
+   "impact": "تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "منابع می گویند ایران در حال توسعه سلاح های شیمیایی است و می خواهد از آنها علیه اهداف ایالات متحده استفاده کند، اما اطلاعات هیچ تهدیدی قریب الوقوع نشان نمی دهد.",
+   "summary_fa": ""
+  },
+  {
+   "title": "Trump: U.S. Struck Iran in Missile, Aerial and Drone Attack - The Lead with Jake Tapper - Podcast on CNN Podcasts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTXV6SGl5UjVMYURDZi1mQzU0a3hTSHRXR04wOTJabk9rdHgzTllWdHlBbW1qR1o0WTY5Q3J2ZTFKWS11S3V2WmV3aTc1ZVlZVXg1S1pxdTctY3Z4b184eWdrT3dMbzE2ZjZSVGlHRFctanBxaFNUbmxxblU1XzZQa19fUGswRDNBSlZvS1dKZ3FGWlBpSWRJNHVMQ2NaTUdqWU0xV1MzVndCQQ?oc=5",
+   "source": "CNN",
+   "lang": "en",
+   "published": "2027-01-02T01:39:48+00:00",
+   "category": "ایران و منطقه",
+   "impact": "طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)",
+   "title_fa": "ترامپ: آمریکا در حمله موشکی، هوایی و پهپادی به ایران حمله کرد - پیشتاز با جیک تاپر - پادکست در پادکست CNN",
+   "summary_fa": ""
+  }
+ ],
+ "analysts": [
+  {
+   "analyst": "Goldman Sachs",
+   "title": "Gold prices in 2027: What do major banks predict after the 36% drop from its peak?",
+   "title_fa": "قیمت طلا در سال 2027: بانک های بزرگ پس از افت 36 درصدی از اوج خود چه پیش بینی می کنند؟",
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLThlbF9Ia0YwMUJzenlWRDBJeUozRkZldzVxTXVjUzhBU0V6ZmpXZjAzem1pQjNPSzV2MHlnbTNXMENvbDZsYm4zYzdFQjh3TmFOWTNPVXB1WXZrRDBZY05DSnNLaGhpdjgtUG1RZnZwUEV0S0hsUWZvSHJvWkR6eng5X1gxd0h5cWZlQ29Vem4xYWhy?oc=5",
+   "published": "2027-01-02T01:49:42+00:00"
+  },
+  {
+   "analyst": "Goldman Sachs",
+   "title": "Where to invest in 2027?: Gold at ₹2.25 lakh/10gm, Nifty to cross 30,000 & real estate to soar up to 10% — ...",
+   "title_fa": "در سال 2027 کجا سرمایه گذاری کنیم؟: طلا با 2.25 لک / 10 گرم، Nifty از 30000 عبور می کند و املاک و مستغلات تا 10٪ افزایش می یابد - ...",
+   "source": "Bhaskar English",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR0dvdURGc0RFUl85QzNyRjFwdHRlZ3BVYzJ1d1JSU3I1bWIzcTNoR1hHRVF0Vi1xOXJHVEtxdVZxSUhzTThSZnlaVzVBa25STmlqVHJmb3NDVFBXeFFXWmU4anV6Znp0YlBXZGNneG5JSG1pNnZsSjFneE9OVGFDZ2NSV05mTTFaYVR4blpwd1ZUY3VMVXpxVGRTblhaM2pVOXhjNDNXeVhEZEZveWxCamwzYk00SmdpZUgyeFZNT1hPYm9a0gHKAUFVX3lxTE9xUEp5Vl8yNnh5UFg0MXoxb1EwbGtaNEdQUEtJLWx6d2RNZlZLakhpRnpYN0dka3NnZXk2bjktRzNnZFZGQUkwQ2xQa0p5eHJUTzBiUmNnaWJVWjhlVVVoX0s3bFNpa1lDUjRXcnhoZmlzaGtJZ3FZSDZDVmhTOEh5SUJIeVVWSUdIWGhPT3QtRW5CanBVdmNTVmw5S2dKZlB0cEViMEt2R3FLQU9yUTYybDhqaG81aEcwbmJjMTZOTmh5TEZiM2pmdGc?oc=5",
+   "published": "2027-01-02T00:38:16+00:00"
+  },
+  {
+   "analyst": "J.P. Morgan",
+   "title": "The attacks have resumed; the gold investor is deeply worried.",
+   "title_fa": "حملات از سر گرفته شده است. سرمایه گذار طلا به شدت نگران است.",
+   "source": "Haberler.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3VXbFp0aXdsVXhSZ2dOQ0ZMakdhdFRhejg5VnUxZzQ5a2YyeFRERG84MTlBVHpwTjNlWTVKUkc2QTV3d0NZcWMyYW8xWU8zM2tPQjhLblhGRXpWYXQ4U3hsR3dyMlg4dHJpWXNnTWJQbVFsZVhzMWJ1aUFTS290YUZrVUM?oc=5",
+   "published": "2027-01-02T08:26:25+00:00"
+  },
+  {
+   "analyst": "J.P. Morgan",
+   "title": "Gold prices gain",
+   "title_fa": "افزایش قیمت طلا",
+   "source": "VnExpress International",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZXhBM1lVLThXY3kxeU1EMGN6cGtXaGJOblhfREJxUWg5ZXFaM2FjOVQ0eEVpc1ozV3RuZk9Qd1pjLUtFUVR4MVpQMUp3dTRnOC04RmM5cUp2U2xOVFUtX3lHcUdVZnBOQk01Q3A2TmFXYmNfeTdLRkp2ck5xRmV2ag?oc=5",
+   "published": "2027-01-02T06:34:10+00:00"
+  },
+  {
+   "analyst": "UBS",
+   "title": "US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More",
+   "title_fa": "جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5",
+   "published": "2027-01-02T05:01:34+00:00"
+  },
+  {
+   "analyst": "UBS",
+   "title": "Gold and foreign currency prices 2.1: World gold prices slightly adjust, USD continues to increase",
+   "title_fa": "قیمت طلا و ارز خارجی 2.1: قیمت جهانی طلا کمی تعدیل می‌شود، دلار همچنان به افزایش خود ادامه می‌دهد",
+   "source": "Laodong.vn",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpwLTZLYmtyTG41am8wcTQyS1NwVlJvQ2ZJZjl1dlZUcUIzR1hFNjRxUE0tZEZCblo0NnlSQUxaRk50VU9UcURtN1VnTmdGQWZYWnYwVVN3V3FXOW1scDZ1N2ZtaVBoekxjMTVLSGVoY3RSd0FhNjJreFY5UVV5ZEQzTWU3Q0VVMmU4R2x4WnpGRUdoYlRyYW5RalNUS29VdTA5ZFcwU0s1Q3JVTVRIZjVGeDVVSms?oc=5",
+   "published": "2027-01-02T02:41:45+00:00"
+  },
+  {
+   "analyst": "Morgan Stanley",
+   "title": "US-Iran War: Why Gold in India Could Become More Expensive as Global Prices Rise and the Rupee Weakens",
+   "title_fa": "جنگ ایران و آمریکا: چرا طلا در هند با افزایش قیمت‌های جهانی و تضعیف روپیه می‌تواند گران‌تر شود",
+   "source": "Kotak Neo",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcmhPYkprUmZWUkVGX2VRYUdBTUpsdTlOS3lYczRJMkRFNk9pV05IeU5GY2lzZUJBaUJGRkoyRGZ3YXdiTkFNTEJJaWJTZkxyQk45ZXpTY3JRdkxGTmVuQl9JdkdudzNQZDBablc2LUdIUkRwMF83WFkwS0FVdzNMYzhhcUZJWUhMVzNsZ0JHdUhIVUk3bWMxbjFXZDBKOFJ3N2JEUnk0N2xESVVneWhvUEhHUV9KZE1UZGVsd1EySUdsZ3pzNnBja3ZaX3NvWk1Xb1N6WVdLT1NSXzdX?oc=5",
+   "published": "2027-01-02T07:16:44+00:00"
+  },
+  {
+   "analyst": "Morgan Stanley",
+   "title": "US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More",
+   "title_fa": "جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5",
+   "published": "2027-01-02T05:01:34+00:00"
+  },
+  {
+   "analyst": "Citi",
+   "title": "US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More",
+   "title_fa": "جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5",
+   "published": "2027-01-02T05:01:34+00:00"
+  },
+  {
+   "analyst": "Citi",
+   "title": "Citigroup and Goldman Sachs Forecast 2027 Fed Rate Cuts Despite 17 Officials Backing Hikes",
+   "title_fa": "پیش بینی سیتی گروپ و گلدمن ساکس در سال 2027 توسط فدرال رزرو با وجود حمایت 17 مقام از افزایش نرخ بهره",
+   "source": "JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWJNS1M1RmZvWlVSMU5oQmI2VHNXS19vai1Dd0dNMmIwYmhia1lBWDYydHFpZ2VzajZsa0JhbVluTlhHd1o4WGFfNjMwN0NWYkQ1QjJqZmtuZ2hqbGVoWUxobE5ZOUNkOWxzaktMNWJJbDVXYzNWT1kzeU4yT25nMU9LNnZzSzZEdkJfa3ROWHdOTWhld0IwTWJITDM3VHNqRlEzWFZMbHpWeWNGdy05ZVA1Vmo1c2xvY2JTRDRMR1NKMGU4T29WMw?oc=5",
+   "published": "2027-01-01T18:45:21+00:00"
+  },
+  {
+   "analyst": "Bank of America",
+   "title": "Gold prices in 2027: What do major banks predict after the 36% drop from its peak?",
+   "title_fa": "قیمت طلا در سال 2027: بانک های بزرگ پس از افت 36 درصدی از اوج خود چه پیش بینی می کنند؟",
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLThlbF9Ia0YwMUJzenlWRDBJeUozRkZldzVxTXVjUzhBU0V6ZmpXZjAzem1pQjNPSzV2MHlnbTNXMENvbDZsYm4zYzdFQjh3TmFOWTNPVXB1WXZrRDBZY05DSnNLaGhpdjgtUG1RZnZwUEV0S0hsUWZvSHJvWkR6eng5X1gxd0h5cWZlQ29Vem4xYWhy?oc=5",
+   "published": "2027-01-02T01:49:42+00:00"
+  },
+  {
+   "analyst": "Bank of America",
+   "title": "UBS Sees Gold at $5,000 by December 2027 After 16% 2026 Drop",
+   "title_fa": "UBS پس از کاهش 16 درصدی در سال 2026، طلا را به 5000 دلار تا دسامبر 2027 می بیند",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFBQY2oxdFNBdEdTVmJmRzhNaHRKSkctUG1oNVVHZjJPRExUZzZpcGdfaEpoSlJ4MWsxXzRnS2F3cndvYU1WMTN4SlAzcFRYdmJxdjljWFl6aURmMF9VT29lVFBMU181TExmT1VlRm8tZ25MSTVFaURlc0xTRTdmYk55OTVlRWZXc2EzQ0pwSFJZMGFacXFKYUlvSkpaYzYyRlNCU2s3bXR0b19GcGR6UUJOdExIa3FwdUIyRDNR?oc=5",
+   "published": "2027-01-01T14:36:34+00:00"
+  },
+  {
+   "analyst": "World Gold Council",
+   "title": "Gold Price Prediction: Central Bank Demand and $5,000 Target",
+   "title_fa": "پیش بینی قیمت طلا: تقاضای بانک مرکزی و هدف 5000 دلاری",
+   "source": "Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXVvQ2dqN1pZVl9xYzNSVUgtMk9MalE0TjFWVmJvbFoyQzBxUGFadjE3bzY0enEzMkgzQTM2cGlWSU44MjNpb3Q5SzRBcHRZU09kN0FzVGNWbkxTVG9CZkVUbHY1dmZFMFliel9TLWlpYU9oLXVUTzQxZnU0b2dnYzFWTC1zbDgwNS00NTRlVVhoSTAzRTZkQlVn?oc=5",
+   "published": "2027-01-01T11:52:28+00:00"
+  },
+  {
+   "analyst": "World Gold Council",
+   "title": "Gold Could Fall 15% Or Gain 20% In 2027, Says WGC",
+   "title_fa": "WGC می گوید طلا در سال 2027 ممکن است 15 درصد کاهش یابد یا 20 درصد افزایش یابد",
+   "source": "BW Businessworld",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU3FCakZma2Zyd1p6cXB0d2pfdktfSURzcmNyZzRGZG1xVzItX3duMkFfVVhqSk51bWlrMTVnSkpNY3dnUF9sY0kwLVlhdFBNdTIzX2RmRlRPRTRrbXlac20xMzVDOWhGWE5peElIRDlsZFZ6N1p2QVdONDZBOHY1YWxYVzU4ZEFHZDdpOUJzNnhJU1JC?oc=5",
+   "published": "2027-01-01T07:52:19+00:00"
+  },
+  {
+   "analyst": "Saxo – Ole Hansen",
+   "title": "Gold falls 37pc from record high as stronger US dollar and rising rates weigh on precious metals",
+   "title_fa": "طلا 37 درصد از بالاترین رکورد سقوط کرد زیرا دلار آمریکا قوی تر شد و افزایش نرخ ها بر فلزات گرانبها تاثیر گذاشت.",
+   "source": "Irish Independent",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM0FUeWQyN3hDYW1nQmMtU3pFTXpfR2ZfTEFmdlVzTS1Jb0tucm5EZG9EaDdTNG9CWTdadk5YYW9wa0VMZG9BWlVBZi1XSHQ5VnVMOXhabTRrOWpuX2VzalpGMEh1ZXZPTTVkV212dUZSNXlWVklvU1laYmo1Q0NvQkpKZllsZDBYa0ZzNGI4T1c3RWpuMkIxMW5ZamNVbWJLUjZsaVJ5U0NFa0Z4OEQxb1MtQjJYNS05a1dHVUYydElnSTZTSTE0ZThjMXhISnJxeDM2TndoQTF6VmQ1bFgxRC1pUXNqbnRSc1ctOC1qdDBQeFVGb1Vn?oc=5",
+   "published": "2027-01-02T05:30:00+00:00"
+  },
+  {
+   "analyst": "Saxo – Ole Hansen",
+   "title": "Oil Emerges as Top Gainer in 2026 Amidst Strait of Hormuz Crisis; Gold Declines Nearly 37% from Peak",
+   "title_fa": "نفت در سال 2026 در میان بحران تنگه هرمز به عنوان برترین سودآور ظاهر می شود. طلا نسبت به پیک نزدیک به 37 درصد کاهش یافت",
+   "source": "صحيفة مال",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0NUQTRnYkdGYmhMMnBBR0JuZnIzWW40dkRBTmszWkZZQkFVRTYzVk1fdElMWXpxVHNMWVRNQ0QxZW9nTXZvOHE2WlJWWmxFYzdSX1pGVjFYbW1xc3lEcEdITzJ0NVdZY2pGcGRQWTdrajg5MjFBMERXdHRLNEppM3NLbERSVnZiaHBfLUM2aVk3c2lYdzk4?oc=5",
+   "published": "2027-01-01T13:26:23+00:00"
+  },
+  {
+   "analyst": "Ray Dalio",
+   "title": "Dalios donate $60 million to CT kids. Here’s how to claim your share",
+   "title_fa": "دالیوس 60 میلیون دلار به بچه های سی تی کمک می کند. در اینجا نحوه مطالبه سهم آورده شده است",
+   "source": "Hartford Courant",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHZGc3FKWU5iVkRKSHVON0JNSlpndXFNb01IWkpDdElYMERoNEYwTUJlbWdWNGxUQk5TQ0RsWmw4UnhmbkpWbDdIelJuNDBXMmlyQi1Ld1NHSlpEM1Z6WW1feXFNMnZ4VDRLWTZjOC1SbnhWWnpsZWlhTG9BWmlZZDJPMURDOVNZRzNjbHo3WUk3UENtTTd2TFh6Y2xOb3N6Nm1r?oc=5",
+   "published": "2027-01-02T10:03:49+00:00"
+  },
+  {
+   "analyst": "Ray Dalio",
+   "title": "Ray Dalio Warns AI May Become a More Powerful and Intelligent New Species",
+   "title_fa": "ری دالیو هشدار می‌دهد که هوش مصنوعی ممکن است به گونه‌ای جدید قدرتمندتر و باهوش‌تر تبدیل شود",
+   "source": "gadget.qoo10.co.id",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRnMteXY3VU1TN3R5Rl9zWWRZOGQyaGF2RndFcERhekU1Q3Z2d1VBSzlYVV9JYm42ZV9uZmQ2TnVwcFZueUpKUEJjYzlBc0lXaXVPVzBlczY1OTQ3dDljZGNFNFY4a3Q1NEJxSXQxRFc0UTdONmhKZ3NjMEdGaHZ5YmxFWkxvOXJJZ09SQXlwbjc5b0VrbEZkVkh2empJb2M?oc=5",
+   "published": "2027-01-02T02:51:10+00:00"
+  },
+  {
+   "analyst": "Mohamed El-Erian",
+   "title": "Economists Warn of Global Recession Risk Amidst Escalating Iran-US/Israel Conflict",
+   "title_fa": "هشدار اقتصاددانان درباره خطر رکود جهانی در بحبوحه تشدید درگیری ایران، آمریکا و اسرائیل",
+   "source": "Ratopati",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT0gtY1dJMzVrZ2h4RnhaUWI1VEF1Qm9GYzl6d2ZBZ090VkFsZ2hiZzZBelp5MVZLRG5QNTJSOTZMcUN1N05DNWFGWjQwWkY5bnVra2JXRkJuVER6Y3paUU9kY0dFOTBTS19CYWpfYmRBSzN2SVV5dk5MY21NaUlESmthWHVpLUd6TWpxb3BOWDNiMlROS1UycU5kZDJfR0w0QndwcVktc3J2MHJPNUZ0X0RjS3hpM3AzVW1wdFB4TFhmWTVEZ2ZwYzBHVVJZY3R1TDhmVHJR?oc=5",
+   "published": "2027-01-02T09:58:52+00:00"
+  },
+  {
+   "analyst": "Mohamed El-Erian",
+   "title": "Economist warns fresh strikes could push global economy into recession",
+   "title_fa": "اکونومیست هشدار داد که اعتصابات جدید می تواند اقتصاد جهانی را به سمت رکود سوق دهد",
+   "source": "Hiru News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakFoNHk4V3FwUFJHNU1FQzRPNVl2NnFTUExWSF9xWUpOX2hFN0hzSWFkZVg5WGt0aC00cHFXdzgyRHF4Q3o5cTJSQzhxR0xzTnltZ2RKU0JENTl4bmZFTDRYeVZTTjlmV0xSMUtWblBfSEVmWlhMSWpocXlZNjRwX1l4RzZQSGFrTUlxUjhMZW9Rc2EtUnhrTTBib3YzU2tYR2JYeW8yeFE?oc=5",
+   "published": "2027-01-02T09:37:39+00:00"
+  },
+  {
+   "analyst": "Nouriel Roubini",
+   "title": "Will AI vindicate Karl Marx?",
+   "title_fa": "آیا هوش مصنوعی کارل مارکس را تأیید می کند؟",
+   "source": "Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUkhEX1BuaUl6VHpsWnNESFhuQlkwaVFFM1BFUVRoamM2djlzTGhmTHdWa2VqMmpyV0ZPNzBBT1NKbFFVSWIxU2duME5GQ3RQWC1ySVFid2lzcVdDZWEyNXNLVGdWcXNhN0ZRZnJxVEF1em9pRG9Gdkstc0hRb1ZPOWZneDd1ZWhFZUtEVS1jZWg4cUNuM3c2UmRNY2Jwbmhzd1lJMjdRZy1mVVVzbWREeXgyaWh5c1g0OThOVHlmR3dCQ2tCanhCV3Z3dHk0ODlrVGstTHlKWTDSAd4BQVVfeXFMTnVuMFBLN25xeV9mRnJibTRCbUZKZXNtUzZIaHRnQXNlaDNlT0JvbDlDSVpZc2dtYlpwYThVbVJWVjdVSDJzSm1LZjhrVGRqQ3NySzZOR3M3cThOaXpmY0pwV0VzcEpua29xMjhqN2FWRG9JU0ptM1EyZjhla1YxbENIdVF2SHZ1UTBpYUtLR2wzbkdJemJTeUtXc3BnYWt0OTJXdG9qNF9RdkFKZzNSUER6MmltT0ktRE9wLXFRcGtyUHB4Z015UFFfMml6RHJxOUtfYnpqSVMzUW12NmNR?oc=5",
+   "published": "2026-12-31T18:30:07+00:00"
+  },
+  {
+   "analyst": "Nouriel Roubini",
+   "title": "Bitcoin publicly declared “dead” 73 times this year, more than twice as often as last year",
+   "title_fa": "بیت کوین در سال جاری ۷۳ بار به طور عمومی «مرده» اعلام شد، یعنی بیش از دو برابر سال گذشته",
+   "source": "WEEX",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY1VjbWVlZ0Qyc0RIaXN6TFgza0Y0Nmg5WG10RTdYNXkxX3F6VVpYME11a25Fb2l2OVA2SV9MQ1VucEJaekYwYmZHZlh0MWdqakp1RTBtWUdfd1gtVzFCc1hSeWR6YlNNYWp6UVZUUHphX0dhSTFiUHBKbC1JUzktaXJrcGpOOXprTHpnV1EySnRQOHVLMEFRMXJZM2RSVnU3V1hUU2d6UTZhWDhSRUVmOFdWbHFkbjlBUDlqWllSR1E5a2ktVzlncEdkUG5yd2I2SEowa3BNWDdUNTZ3dlE?oc=5",
+   "published": "2026-12-31T16:18:30+00:00"
+  },
+  {
+   "analyst": "Kenneth Rogoff",
+   "title": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
+   "title_fa": "تلفات بحران املاک و مستغلات چین، توسط صاحبان خانه در زمین بیان شده است",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkUtMnd4aFdHWlFmbFJaemxFcjBNSzJOQ29xcVB1eWxMVUdaaDh6a1pOMGlrY05QNWxvcmRKNlZ2QXJhbmJtLXRhLXlWa29SQ1RhY2Izb1FUTFA4NmQyWENFYWtFLUJpbWg4NWJZQ3hzM2k3bEFIcnlCTERCMjFTa2FLY0s4NF9mald1dkoxQWFPeGJ6aVdfaklMRUZWZlBVaFp5T2h1OUFCOHktZjNJQQ?oc=5",
+   "published": "2027-01-01T03:00:00+00:00"
+  },
+  {
+   "analyst": "Kenneth Rogoff",
+   "title": "Join our publisher in welcoming a new year with Arctic resolutions",
+   "title_fa": "با ناشر ما در استقبال از سال جدید با قطعنامه های قطب شمال همراه باشید",
+   "source": "Arctic Today",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnE5THRjVDVzQ0hSUXZxTVBlV3VPLWEwXzhQaWRRSmVrSXV5bUhpOTlkMnc1RzRMTlU1Ny01WldRZjFlbllianJJODVCOVVadVNyVkZfT3VraHJERXJyYTdzR0pFVVpPVEg2VG9vQnljTFl4NDlYcG14cUdtdVNyZnVCZ05fa2FXTHBwZTdNVnFRMEpaLUxHQ2drOA?oc=5",
+   "published": "2026-12-29T09:08:16+00:00"
+  },
+  {
+   "analyst": "Larry Summers",
+   "title": "DOJ targeted Clintons in Epstein files to 'protect' 2 Trump relatives: spox",
+   "title_fa": "وزارت دادگستری کلینتون‌ها را در پرونده‌های اپشتاین هدف قرار داد تا از 2 خویشاوند ترامپ محافظت کند",
+   "source": "Alternet",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GOV9HR3E4VjNRelg5S1Q5aGVpUldjTmdUOEhGT3ZfQXNKajdRV0QzbThVaFJOa3RrbmE5b1VrLU94VjR3Z2xwUm5PYnEzN3p0UWthZUI0bjR5eWFHNzdMdHhJQi01MGxpOFE?oc=5",
+   "published": "2027-01-01T11:46:00+00:00"
+  },
+  {
+   "analyst": "Larry Summers",
+   "title": "Chrysler countdown: Fiat deal needed by weekend",
+   "title_fa": "شمارش معکوس کرایسلر: معامله فیات تا آخر هفته مورد نیاز است",
+   "source": "Gasgoo",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblNSRWtWSmhSOXloZjgzcURqaHRRSmh0TV9fZzJEMmE0XzctQi13Vnl4dFFsSlYtWnB0Q0VzWllfcU9PclAxcUNsZ2ZvcWRBMVF5UV9USXB1cDRVVWgzZjY2Zjc1aEZOUjFZUGp3V1NYMTRiTUFSWkoweTMxNEJ6bnNCb0w5MTUweDZCaEh4WHFFeGl5NDJDekx3YWc?oc=5",
+   "published": "2027-01-01T01:02:51+00:00"
+  }
+ ],
+ "disclaimer": "این تحلیل صرفاً جهت اطلاع است و توصیهٔ مالی برای خرید یا فروش نیست.",
+ "ai_analysis": null,
+ "telegram": {
+  "summary": "📊 <b><u>گزارش بازار — 2027-01-02 — نوبت ۱ ظهر</u></b>\n━━━━━━━━━━━━━━\n🟡 طلا: <b>۳٬۵۸۸٫۹</b> دلار  🟢▲ ۱٫۵۶٪\n💵 دلار آزاد: <b>۲۹۲٬۶۹۰</b> تومان\n🪙 سکه امامی: <b>۲۵۱٬۱۰۵٬۰۰۰</b> تومان\n📈 جهت کوتاه‌مدت طلا: <b>نزولی</b>\n\n📌 <b>مهم‌ترین خبرها:</b>\n• چه سایت هایی توسط آمریکا، اسرائیل و ایران هدف قرار گرفته اند؟\n• به روز رسانی زنده: ایران به تلافی حملات آمریکا و اسرائیل، در سراسر خاورمیانه موشک شلیک می کند.\n• هشدار رئیس جمهور لبنان\n• جنگ ایران و آمریکا: چرا طلا در هند با افزایش قیمت‌های جهانی و تضعیف روپیه می‌تواند گران‌تر شود\n\n📑 <b><u>فهرست بخش‌ها</u></b>\n🟨 ۱. طلا (اونس جهانی)\n🟩 ۲. دلار و تومان\n🟧 ۳. سکه و طلای داخلی\n🟦 ۴. بازارهای جهانی\n🟥 ۵. اخبار سیاسی و جنگ\n⬜ ۶. اخبار اقتصادی و بازار\n🟪 ۷. اخبار CNN\n🟫 ۸. دیدگاه تحلیلگران\n\n🌐 <a href=\"https://jahanbanioffice-ship-it.github.io/bazaar/\">نسخهٔ کامل با نمودار در سایت</a>",
+  "gold": "🟨🟨🟨🟨🟨🟨🟨🟨🟨\n🟡 <b><u>بخش ۱ از ۸: طلا (اونس جهانی)</u></b>\n🟨🟨🟨🟨🟨🟨🟨🟨🟨\n\n▫️ قیمت: <b>۳٬۵۸۸٫۹</b> دلار\n▫️ روزانه: 🟢▲ ۱٫۵۶٪\n▫️ هفتگی: 🔴▼ ۰٫۸۲٪\n▫️ ماهانه: 🔴▼ ۱٫۰۷٪\n▫️ از ابتدای سال: 🔴▼ ۱۷٫۱۱٪\n▫️ سقف / کف ۵۲ هفته: ۵٬۳۱۸ / ۳٬۵۱۵\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>جهت کوتاه‌مدت</u></b>\n<b>نزولی</b>  (امتیاز -۴٫۵ از -۵ تا +۵)\n• قیمت زیر میانگین ۵۰ روزه است (روند کوتاه‌مدت منفی).\n• میانگین ۵۰ روزه زیر ۲۰۰ روزه است (روند میان‌مدت نزولی).\n• RSI برابر ۳۸ و در محدودهٔ خنثی است.\n• دلار جهانی در هفتهٔ گذشته قوی شده که به ضرر طلاست.\n• بازده اوراق ۱۰ ساله آمریکا بالا رفته؛ فشار بر طلا بیشتر شده.\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سطح‌های کلیدی</u></b>\n▫️ مقاومت: ۳٬۸۰۲  ،  ۴٬۲۱۶\n▫️ حمایت: ۳٬۵۳۴  ،  ۳٬۴۰۹\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سناریوها (۲ تا ۶ هفته)</u></b>\n⚪ <b>پایه — ۴۲٪</b>\nنوسان بین ۳٬۵۳۴ و ۳٬۸۰۲ دلار در چند هفتهٔ آینده.\n\n🟢 <b>صعودی — ۱۰٪</b>\nعبور از ۳٬۸۰۲ و حرکت به سمت ۴٬۲۱۶ دلار؛ محرک: ضعیف شدن دلار، افت بازده اوراق یا لحن ملایم فدرال رزرو.\n\n🔴 <b>نزولی — ۴۸٪</b>\nشکست ۳٬۵۳۴ و افت به سمت ۳٬۴۰۹ دلار؛ محرک: تورم داغ آمریکا، افزایش بیشتر نرخ بهره یا فروش صندوق‌ها.\n\n🟨 <i>پایان بخش طلا (اونس جهانی)</i>",
+  "toman": "🟩🟩🟩🟩🟩🟩🟩🟩🟩\n💵 <b><u>بخش ۲ از ۸: دلار و تومان</u></b>\n🟩🟩🟩🟩🟩🟩🟩🟩🟩\n<i>بازار آزاد</i>\n\n▫️ دلار آزاد: <b>۲۹۲٬۶۹۰</b> تومان\n▫️ نسبت به نوبت قبل: 🔴▼ ۰٫۷۶٪\n▫️ یک هفته: 🟢▲ ۱٫۶۴٪\n▫️ یورو: ۳۱۱٬۹۷۰ تومان\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<i>منبع: tgju.org</i>\n\n🟩 <i>پایان بخش دلار و تومان</i>",
+  "coin": "🟧🟧🟧🟧🟧🟧🟧🟧🟧\n🪙 <b><u>بخش ۳ از ۸: سکه و طلای داخلی</u></b>\n🟧🟧🟧🟧🟧🟧🟧🟧🟧\n\n▫️ سکه امامی: <b>۲۵۱٬۱۰۵٬۰۰۰</b> تومان\n▫️ ارزش ذاتی سکه: ۲۴۷٬۲۰۲٬۷۳۰ تومان\n▫️ حباب سکه: <b>۱٫۶٪</b>\n▫️ طلای ۱۸ عیار (گرم): <b>۲۴٬۸۱۵٬۵۰۰</b> تومان\n▫️ حباب طلای ۱۸: -۲٫۰٪\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n💡 قیمت طلا و سکه در ایران ≈ اونس جهانی × دلار آزاد + حباب. افت اونس می‌تواند با گران شدن دلار خنثی شود.\n\n🟧 <i>پایان بخش سکه و طلای داخلی</i>",
+  "iran": "🟩🟩🟩🟩🟩🟩🟩🟩🟩\n💵 <b><u>بخش ۲ از ۸: دلار و تومان</u></b>\n🟩🟩🟩🟩🟩🟩🟩🟩🟩\n<i>بازار آزاد</i>\n\n▫️ دلار آزاد: <b>۲۹۲٬۶۹۰</b> تومان\n▫️ نسبت به نوبت قبل: 🔴▼ ۰٫۷۶٪\n▫️ یک هفته: 🟢▲ ۱٫۶۴٪\n▫️ یورو: ۳۱۱٬۹۷۰ تومان\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<i>منبع: tgju.org</i>\n\n🟩 <i>پایان بخش دلار و تومان</i>\n\n🟧🟧🟧🟧🟧🟧🟧🟧🟧\n🪙 <b><u>بخش ۳ از ۸: سکه و طلای داخلی</u></b>\n🟧🟧🟧🟧🟧🟧🟧🟧🟧\n\n▫️ سکه امامی: <b>۲۵۱٬۱۰۵٬۰۰۰</b> تومان\n▫️ ارزش ذاتی سکه: ۲۴۷٬۲۰۲٬۷۳۰ تومان\n▫️ حباب سکه: <b>۱٫۶٪</b>\n▫️ طلای ۱۸ عیار (گرم): <b>۲۴٬۸۱۵٬۵۰۰</b> تومان\n▫️ حباب طلای ۱۸: -۲٫۰٪\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n💡 قیمت طلا و سکه در ایران ≈ اونس جهانی × دلار آزاد + حباب. افت اونس می‌تواند با گران شدن دلار خنثی شود.\n\n🟧 <i>پایان بخش سکه و طلای داخلی</i>",
+  "world": "🟦🟦🟦🟦🟦🟦🟦🟦🟦\n🌍 <b><u>بخش ۴ از ۸: بازارهای جهانی</u></b>\n🟦🟦🟦🟦🟦🟦🟦🟦🟦\n\n▫️ <b>شاخص دلار (DXY)</b>: ۱۰۷٫۴\n      روز 🟢▲ ۰٫۴۲٪ · هفته 🟢▲ ۱٫۰۱٪\n▫️ <b>بازده اوراق ۱۰ ساله آمریکا</b>: ۵٫۲۰٪\n      روز 🟢▲ ۲٫۸۵٪ · هفته 🟢▲ ۳٫۴۲٪\n▫️ <b>نفت برنت</b>: ۹۰٫۳\n      روز 🟢▲ ۳٫۷۱٪ · هفته 🔴▼ ۰٫۴۳٪\n▫️ <b>نقره (اونس)</b>: ۴۲٫۵\n      روز 🟢▲ ۵٫۶۳٪ · هفته 🟢▲ ۲٫۶۰٪\n▫️ <b>شاخص S&amp;P 500</b>: ۷٬۲۶۵٫۶\n      روز 🔴▼ ۰٫۹۰٪ · هفته 🔴▼ ۱٫۵۳٪\n\n🟦 <i>پایان بخش بازارهای جهانی</i>",
+  "politics": [
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n<i>BBC، رویترز، AP، الجزیره، نیویورک‌تایمز، گاردین، وال‌استریت ژورنال، فرانس۲۴، NPR، بلومبرگ، ایران اینترنشنال</i>\n\n▶️ <b><u>⚔️ جنگ و درگیری</u></b>\n\n<b>۱. چه سایت هایی توسط آمریکا، اسرائیل و ایران هدف قرار گرفته اند؟</b>\nپس از حمله شدید آمریکا و اسرائیل به ایران، تهران اعلام کرد که حملات تلافی جویانه ای را به اهداف نظامی آمریکا در منطقه انجام داده است. حداقل شش کشور از شلیک موشک های دریافتی خبر دادند.\n<blockquote><b>What sites have been targeted by the U.S., Israel and Iran?</b>\n“After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 New York Times · <a href=\"https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۲. به روز رسانی زنده: ایران به تلافی حملات آمریکا و اسرائیل، در سراسر خاورمیانه موشک شلیک می کند.</b>\nحمله گسترده ایالات متحده و اسرائیل، بدون پایان بازی مشخص، منطقه را در بلاتکلیفی فرو برد. پرزیدنت ترامپ هنوز به روشنی اهداف جنگی خود را تعریف نکرده است، به جز اینکه به نیویورک تایمز گفته است که او \"پیروزی\" می خواهد.\n<blockquote><b>Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes</b>\n“The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.””</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 New York Times · <a href=\"https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. آنچه در مورد حملات اخیر آمریکا و اسرائیل به ایران می دانیم</b>\nآمریکا می‌گوید «مادر همه بمب‌ها» را که قوی‌ترین مهمات غیرهسته‌ای آن‌ها گزارش شده، روی ایران انداخته است.\n<blockquote><b>What we know about US and Israel's latest strikes on Iran</b>\n“US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.”</blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 BBC World · <a href=\"https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۴. هشدارهایی در هنگام حمله ایران به کشورهای خلیج فارس در پاسخ به حملات آمریکا و اسرائیل صادر شد</b>\nسپاه ایران می گوید که پایگاه های آمریکا و یک سایت راداری را در چهار کشور خلیج فارس هدف قرار داده است.\n<blockquote><b>Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes</b>\n“Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. تماشا کنید: حملات لحظه ای ایران را اصابت کرد و ابرهای دود را به آسمان فرستاد</b>\nآمریکا و اسرائیل جمعه شب حملات موشکی و پهپادی را علیه ایران انجام دادند.\n<blockquote><b>Watch: Moment strikes hit Iran, sending clouds of smoke into sky</b>\n“The US and Israel launched missile and drone strikes on Friday night against Iran.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 BBC World · <a href=\"https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>",
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>  <i>(ادامه)</i>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n\n<b>۶. دموکرات‌های آمریکا متعهد شدند که «جنگ انتخابی» دونالد ترامپ در ایران را متوقف کنند</b>\nدموکرات‌های آمریکا روز شنبه متعهد شدند که با از سرگیری حملات آمریکا و اسرائیل به ایران، «جنگ انتخابی» رئیس‌جمهور دونالد ترامپ را متوقف کنند. دموکرات‌ها ظرف چند روز دیگر کنترل مجلس نمایندگان و ...\n<blockquote><b>US Democrats vow to stop Donald Trump's 'war of choice' in Iran</b>\n“US Democrats vowed on Saturday to stop President Donald Trump's \"war of choice\" as the US and Israel resumed strikes on Iran. \"In a couple of days Democrats will take control of the House of Representatives and the…”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 France 24 · <a href=\"https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۷. حملات گسترده در ایران و پایان نامشخص بازی ترامپ</b>\nپرزیدنت ترامپ ملت را به جنگ علیه ایران بازگرداند بدون اینکه توضیح دهد که این دور چگونه به آنچه بمباران قبلی انجام نداده است، دست خواهد یافت.\n<blockquote><b>Massive Strikes in Iran and Trump’s Unclear End Game</b>\n“President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 New York Times · <a href=\"https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. آنچه می دانیم: با از سرگیری جنگ آمریکا و اسرائیل علیه ایران، سرنوشت خامنه ای نامعلوم است</b>\n<blockquote><b>What we know: Khamenei's fate unknown as US and Israel resume war on Iran</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Iran International · <a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rNVFTLVJZdndHMEFTY1poQ2NQR3l3NDZpblVlZDZmSUk5QVh3WlZJNy10N1g3bTduUzVkTHlKNXhkbjhzZVNCMkM5c1FDTFZubHc?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>🏛 سیاست و دیپلماسی</u></b>\n\n<b>۹. آکسیوس گزارش داد که اسرائیل سعی کرد مجتبی خامنه ای رهبر ایران را ترور کند</b>\n<blockquote><b>Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Reuters · <a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۰. ایالات متحده پشتیبانی ترانزیت هرمز را با شعله‌ور شدن درگیری‌ها با ایران به حالت تعلیق درآورد</b>\n<blockquote><b>US Suspends Hormuz Transit Support as Iran Conflict Reignites</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Bloomberg.com · <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5\">خبر اصلی، عکس و متن کامل</a>",
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>  <i>(ادامه)</i>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n\n<b>۱۱. حملات هوایی آمریکا و اسرائیل علیه ایران</b>\nرسانه‌های دولتی ایران از انفجارهایی در تهران، مشهد مقدس و استان اصفهان، محل استقرار سایت هسته‌ای نطنز خبر دادند.\n<blockquote><b>U.S. and Israel Launch Airstrikes Against Iran</b>\n“Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site.”</blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 WSJ World · <a href=\"https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۲. پرزیدنت ترامپ می گوید آمریکا و اسرائیل کارزار مشترکی را علیه ایران آغاز کرده اند</b>\n<blockquote><b>President Trump says US and Israel have launched joint campaign against Iran</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 AP News · <a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQdlFEWlBBSEZadkJobjZfcXhQRXYwN1RrREQwTU01LVBSWjFsMjVXQWhfUzlIUE5QVE9uaWFRMldlNEw4dV9ISS1rMEI5V1lnNWlvaDF6V0dNNkFiTW82Mkl6cy1hNU9DNTlPdTM4TjROSXZUSS1ZSWhyRC1JVk5Iak5BZjJsaE8wV0hVUjdfanktYTcxTWVDVDBLc3RXakxJd3hLSkRpOUdDaWVfNmZndG1FZlZzakhFNFJ4aFNvVVdFeHpwa2pyQThkRzVUUFU?oc=5\">خبر اصلی، عکس و متن کامل</a>\n\n🟥 <i>پایان بخش اخبار سیاسی و جنگ</i>"
+  ],
+  "news": [
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n▶️ <b><u>🇮🇷 ایران و منطقه</u></b>\n\n<b>۱. هشدار رئیس جمهور لبنان</b>\nرئیس جمهور جوزف عون از مردم می خواهد که با حمله مجدد آمریکا و اسرائیل به ایران، لبنان را درگیر جنگ های دیگر مردم نکنند.\n<blockquote><b>Lebanon president warns country cannot be drawn into new ‘confrontation’</b>\n“President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۲. جنگ ایران و آمریکا: چرا طلا در هند با افزایش قیمت‌های جهانی و تضعیف روپیه می‌تواند گران‌تر شود</b>\n<blockquote><b>US-Iran War: Why Gold in India Could Become More Expensive as Global Prices Rise and the Rupee Weakens</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Kotak Neo · <a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcmhPYkprUmZWUkVGX2VRYUdBTUpsdTlOS3lYczRJMkRFNk9pV05IeU5GY2lzZUJBaUJGRkoyRGZ3YXdiTkFNTEJJaWJTZkxyQk45ZXpTY3JRdkxGTmVuQl9JdkdudzNQZDBablc2LUdIUkRwMF83WFkwS0FVdzNMYzhhcUZJWUhMVzNsZ0JHdUhIVUk3bWMxbjFXZDBKOFJ3N2JEUnk0N2xESVVneWhvUEhHUV9KZE1UZGVsd1EySUdsZ3pzNnBja3ZaX3NvWk1Xb1N6WVdLT1NSXzdX?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟</b>\n<blockquote><b>US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 NDTV Profit · <a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۴. آمریکا و اسرائیل در تشدید جنگ 10 ماهه به ایران حمله کردند</b>\n<blockquote><b>US, Israel strike Iran in major escalation of 10-month-old war</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Reuters · <a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. همزمان با شعله ور شدن جنگ خاورمیانه، آمریکا و اسرائیل حملاتی را علیه ایران انجام می دهند</b>\nتهران با حمله به اسرائیل و کشورهای خلیج فارس پس از هدف قرار گرفتن رهبر معظم انقلاب، مجتبی خامنه ای، تلافی کرد.\n<blockquote><b>US and Israel launch strikes against Iran as Middle East war reignites</b>\n“Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Financial Times · <a href=\"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1\">خبر اصلی، عکس و متن کامل</a>",
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>  <i>(ادامه)</i>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n<b>۶. حملات مجدد به ایران فشار صعودی جدیدی بر قیمت نفت وارد کرد</b>\n<blockquote><b>Renewed attacks on Iran put fresh upward pressure on oil prices</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Reuters · <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۷. حملات آمریکا/اسرائیل در ایران ادامه دارد، ایران پایانه های نفتی خلیج فارس را تهدید می کند، بیشتر</b>\n<blockquote><b>US/Israel Strikes in Iran Continue, Iran Threatens Gulf Oil Terminals, More</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Bloomberg · <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3dqT090Q3hMWldaWlRCSDBWNG1CanQ2dVBXSG9XSGxmOGZPNnRmaFpRS0FsYlhlVGt4dWNjWW44T3dRelV5RVhGNzhJMVhXOFZJQTJmQUQtU0dCaXBfSFNuOGRlWm0wanpLdld5QUF6YTFac3BHa2VQX1lISmxvXzRSbnhUVHo5V2xoZHNSMkI3U2Q5Si1seS1yLVNDOG1ZQVZXMmdKaWozRG1QWjlNZw?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. مجتبی خامنه ای، رهبر ایران در بحبوحه جنگ آمریکا و اسرائیل کیست؟</b>\nمجتبی خامنه ای جانشین پدرش آیت الله علی خامنه ای شد که در حملات مشترک آمریکا و اسرائیل ترور شد.\n<blockquote><b>Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?</b>\n“Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۹. دموکرات ها متعهد شدند که کنگره علیه حملات جدید آمریکا و اسرائیل به ایران فشار وارد کند</b>\nنمایندگان خانا و گونزالس-تورس مقالات استیضاح را معرفی می کنند زیرا کنگره به ممانعت از بودجه جنگ چشم دوخته است.\n<blockquote><b>Democrats pledge congressional push against new US-Israeli attacks on Iran</b>\n“Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۰. سه دلیل که آمریکا از «مادر همه بمب‌ها» علیه ایران استفاده کرد</b>\nآمریکا از بزرگترین بمب غیرهسته ای خود علیه جزیره ای ایرانی در تنگه هرمز استفاده کرد.\n<blockquote><b>Three reasons the US used the ‘Mother of All Bombs’ on Iran</b>\n“The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.”</blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۱. طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید</b>\nشبکه ۱۲ تلویزیون اسرائیل در گفتگو با داوید برنع، رئیس پیشین موساد، به طرح این دستگاه اطلاعاتی-امنیتی برای سرگونی حکومت ایران در سال گذشته میلادی پرداخته است. در این مصاحبه، رئیس پیشین موساد گفت که طرح او پیش‌تر پذیرفته…\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/c6y44klxp29zo?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>",
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>  <i>(ادامه)</i>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n<b>۱۲. نت‌بلاکس از «قطع تقریبا کامل اینترنت» در ایران خبر داد</b>\nنت بلاکس، نهاد ناظر بر وضعیت اینترنت اعلام کرد که داده‌های این نهاد نشان‌دهنده «قطعی تقریباً کامل اینترنت» در ایران است. شرایطی که بخش عمده جمعیت کشور را از ارتباط با جهان خارج محروم می‌کند.\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/c9rkk2r74jgno?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۳. «مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟</b>\nفرماندهی مرکزی ارتش آمریکا (سنتکام) تایید کرده است که در حملات تازه به ایران از بمب موسوم به «مادر همه بمب‌ها» استفاده کرده است؛ سلاحی غیرهسته‌ای که پیش از این تنها یک مورد استفاده از آن در جنگ ثبت شده بود.\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/cwm223lrngk5o?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>🛢 نفت و انرژی</u></b>\n\n<b>۱۴. کمیسیون پرداخت هشتم، طلا، نفت، روپیه، هزینه‌های هوش مصنوعی، نرخ‌های بهره و موارد دیگر: عوامل کلیدی که باید مراقب پول خود در سال 2027 باشید</b>\n<blockquote><b>8th Pay Commission, gold, oil, rupee, AI spending, interest rates and more: Key factors to watch for your money in 2027</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 Livemint · <a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxOYXVhSThfTnNHR2xsRjE2Y3NQUUdhbjU0dXR1QkRJZkRaRHloUTFhUkd1QURqQXJiUjREWmZvajhPSVVEVVlpZ2dCSUU1azZlaG9hR3lLd1NBdzRQTjAydzI3TTdiQm9DTWgzYkpNZjQ0dXhIb2ZHb292MVAwRU9nMGxkdzhzZWlac293T1NLb3lzdUFiZ2pBc1dvYTRPVDU3TzhIZlg0QWpWUTJWcENXNEZpX3NKRlVCbkJ0X1lXdWd2eTF4ZzkwVnprd205ckVGM1BPYmFXVi1YU29aME5jNWVXOTRMNGdIbjdGalJDQk5sM3FLanpnRWZMdXQ2X3FFeGwzRDg4TnFTcEN3Z2fSAZMCQVVfeXFMTjNtMHZXb1g3U3EybGQ0X2dIRjJkQzJBR21fNm9TdEh0SERiWWZOaXRNdV9CMXBLLTZ1YnhSQUJzdHc3SnNEOEZUNW5aaUdOWmZ1TXlGUy1xNWtfbWNRYXYzRkRXWDgydVdRX29ZRDFPSmIyUUZSd0tFQ25Qai1CYy1tc3R2NERfQi1rNEQxZHRRMDc1SWItSnNLYUowb1hmaUc3OFl3QkVaaGs4ZnR6ZGVkQXNYT1oyY2pFNHZ1SEZKQmtacXlZWl9YWlM5Y2o2VjlWZFpkeFF1LU04LXhJSGpydHBpNmVaNWRXaGNyTjZGRHBPNDJLWUE4OVlQcWlOWU5uUEdmWGJ5OEp3VUhkRVVkZ1k?oc=5\">خبر اصلی، عکس و متن کامل</a>\n\n⬜ <i>پایان بخش اخبار اقتصادی و بازار</i>"
+  ],
+  "cnn": [
+   "🟪🟪🟪🟪🟪🟪🟪🟪🟪\n📺 <b><u>بخش ۷ از ۸: اخبار CNN</u></b>\n🟪🟪🟪🟪🟪🟪🟪🟪🟪\n\n<b>۱. خساراتی که پس از حملات مجدد آمریکا و اسرائیل در سراسر ایران مشاهده شد</b>\n<blockquote><b>Damage seen across Iran after renewed US-Israeli strikes</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlhzY0E2MHhSbWM5dnN0ZlJxLU53T2xSWHBtclhmckxENDJ4bUFvUm9QZlZTcmR2TWI4eVZOWDlQbkg0YnI5VFQyN25NUEdpUG5XWkxTaE5oaUpza0VVRzRZNktOc2RiUUhaMzVDMWFrcXZZWFJqQUZjcWY4RDc5bm5OdVYtdDl3c01NNzREanNRd0lEZGx2dnBfY2lVd1RhZkloTERSMFM1ZkYtbWRz?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۲. به گفته این تحلیلگر جنگ، ترامپ معتقد است حمله به ایران «اقدام پایانی او» است</b>\n<blockquote><b>Trump believes Iran attack is ‘his closing act’ of the war analyst says</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUl2ajBldDRsNWRWYjF0RUdEX294Mmdhem9FWlFBTVl5elVEZFF0REdWNkFsX0trY1J2bXl6bGZxTjF4N2k2cGpUMXRuWU1qSDdPa21MNG9lcTdaaEFmbFBCN2JsWmlqRXZIV3lSd3lxV2VOS0FsQUEyWFVIdHN3LTBLOVI1UHFKY2ZvZkVfNUdKczB3VXEybFF2SQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. آمریکا و اسرائیل حملات جدیدی را علیه ایران انجام دادند</b>\n<blockquote><b>US and Israel launch new strikes against Iran</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxORnZJcnM0QVhnMC1zWlZqVE1BeHlUUE8wRGgtZ2kwMG5UTl90ZkhSaXNwdFh1Z2g3bWlVT3VONmF0OENfbXkxNG1wOE5qOHlpZ2FmdnJfLWxpRi1JTzlNVjlvYlpPV2pRWmtiLVd1NUdBb0hVU2JJbktnTnIyYzlncTRmdGQ5X0dFN3BramhaaVhVTXU3cTNVc09qa0FuSVg2b19V?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۴. شومر و جفریس قول دادند دموکرات‌ها از هر ابزاری برای مهار جنگ ترامپ با ایران در روزهای آینده استفاده خواهند کرد.</b>\n<blockquote><b>Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5UT0xQcWhUVTRqUF9hRkctR3U0N2J0Y0twZ2xJNUtJb1lRZzBwck4yZ1oxdXFhYnBUTG4yaFBpbndjdmU2TFljOWhuX2liZVZCc05FQ1RKcGpOSjF2dkVPeC1SUjhPcDlwcW1TZk5WeENNUnE2N3hQajltZWRwdw?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. منبع: مقام معظم رهبری در میان اهداف حملات اسرائیل</b>\n<blockquote><b>Source: Iran’s Supreme Leader among targets of Israeli strikes</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnBUS2JBZGMzRUZXR2RjUXlpTElvTXc4ZDl5cmE2bEU4VjUtVGUtcVdGTEVBNGI4MEZsVlA2QnhSVEtRM0Q3NHpld2p6YVhqV2I2U05uNzZYVzRzNktnMWVtQjVtUUlVT1ZEOWwtWWV5R2xYX09UZHlDSWwyNDRlYkdZYndWdF9lR1lJ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۶. منبع: آمریکا و اسرائیل حملات بزرگی را علیه ایران انجام دادند</b>\n<blockquote><b>Source: US and Israel launch major strikes against Iran</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUQ5RGNDNDN3aHAyS01VZC1hM3RvRTV4M2YxSkxqTmU5cU5sOUxBcV9iY2ZmX1VNVkdQcnhlMUF3M0hxOEFTcWpVSV9NRHY2a3p1VGNtLUF6N1pEd0s2NUkyZUZMcHFGUDdEUUpXVDdLTW5ZeE41clA3dUdmd0wwTElJOA?oc=5\">خبر اصلی، عکس و متن کامل</a>",
+   "🟪🟪🟪🟪🟪🟪🟪🟪🟪\n📺 <b><u>بخش ۷ از ۸: اخبار CNN</u></b>  <i>(ادامه)</i>\n🟪🟪🟪🟪🟪🟪🟪🟪🟪\n\n<b>۷. منابع می گویند ایران در حال توسعه سلاح های شیمیایی است و می خواهد از آنها علیه اهداف ایالات متحده استفاده کند، اما اطلاعات هیچ تهدیدی قریب الوقوع نشان نمی دهد.</b>\n<blockquote><b>Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. ترامپ: آمریکا در حمله موشکی، هوایی و پهپادی به ایران حمله کرد - پیشتاز با جیک تاپر - پادکست در پادکست CNN</b>\n<blockquote><b>Trump: U.S. Struck Iran in Missile, Aerial and Drone Attack - The Lead with Jake Tapper - Podcast on CNN Podcasts</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTXV6SGl5UjVMYURDZi1mQzU0a3hTSHRXR04wOTJabk9rdHgzTllWdHlBbW1qR1o0WTY5Q3J2ZTFKWS11S3V2WmV3aTc1ZVlZVXg1S1pxdTctY3Z4b184eWdrT3dMbzE2ZjZSVGlHRFctanBxaFNUbmxxblU1XzZQa19fUGswRDNBSlZvS1dKZ3FGWlBpSWRJNHVMQ2NaTUdqWU0xV1MzVndCQQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n\n🟪 <i>پایان بخش اخبار CNN</i>"
+  ],
+  "analysts": [
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n<i>۷ روز اخیر — پیش‌بینی بانک‌ها در ۲۰۲۶ بارها اصلاح شد؛ جهت کلی را ببین، نه عدد دقیق را.</i>\n\n👤 <b><u>Goldman Sachs</u></b>\n• قیمت طلا در سال 2027: بانک های بزرگ پس از افت 36 درصدی از اوج خود چه پیش بینی می کنند؟\n<blockquote>Gold prices in 2027: What do major banks predict after the 36% drop from its peak?</blockquote><a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOLThlbF9Ia0YwMUJzenlWRDBJeUozRkZldzVxTXVjUzhBU0V6ZmpXZjAzem1pQjNPSzV2MHlnbTNXMENvbDZsYm4zYzdFQjh3TmFOWTNPVXB1WXZrRDBZY05DSnNLaGhpdjgtUG1RZnZwUEV0S0hsUWZvSHJvWkR6eng5X1gxd0h5cWZlQ29Vem4xYWhy?oc=5\">Vietnam.vn</a> · 2027-01-02\n• در سال 2027 کجا سرمایه گذاری کنیم؟: طلا با 2.25 لک / 10 گرم، Nifty از 30000 عبور می کند و املاک و مستغلات تا 10٪ افزایش می یابد - ...\n<blockquote>Where to invest in 2027?: Gold at ₹2.25 lakh/10gm, Nifty to cross 30,000 &amp; real estate to soar up to 10% — ...</blockquote><a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQR0dvdURGc0RFUl85QzNyRjFwdHRlZ3BVYzJ1d1JSU3I1bWIzcTNoR1hHRVF0Vi1xOXJHVEtxdVZxSUhzTThSZnlaVzVBa25STmlqVHJmb3NDVFBXeFFXWmU4anV6Znp0YlBXZGNneG5JSG1pNnZsSjFneE9OVGFDZ2NSV05mTTFaYVR4blpwd1ZUY3VMVXpxVGRTblhaM2pVOXhjNDNXeVhEZEZveWxCamwzYk00SmdpZUgyeFZNT1hPYm9a0gHKAUFVX3lxTE9xUEp5Vl8yNnh5UFg0MXoxb1EwbGtaNEdQUEtJLWx6d2RNZlZLakhpRnpYN0dka3NnZXk2bjktRzNnZFZGQUkwQ2xQa0p5eHJUTzBiUmNnaWJVWjhlVVVoX0s3bFNpa1lDUjRXcnhoZmlzaGtJZ3FZSDZDVmhTOEh5SUJIeVVWSUdIWGhPT3QtRW5CanBVdmNTVmw5S2dKZlB0cEViMEt2R3FLQU9yUTYybDhqaG81aEcwbmJjMTZOTmh5TEZiM2pmdGc?oc=5\">Bhaskar English</a> · 2027-01-02\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>J.P. Morgan</u></b>\n• حملات از سر گرفته شده است. سرمایه گذار طلا به شدت نگران است.\n<blockquote>The attacks have resumed; the gold investor is deeply worried.</blockquote><a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3VXbFp0aXdsVXhSZ2dOQ0ZMakdhdFRhejg5VnUxZzQ5a2YyeFRERG84MTlBVHpwTjNlWTVKUkc2QTV3d0NZcWMyYW8xWU8zM2tPQjhLblhGRXpWYXQ4U3hsR3dyMlg4dHJpWXNnTWJQbVFsZVhzMWJ1aUFTS290YUZrVUM?oc=5\">Haberler.com</a> · 2027-01-02\n• افزایش قیمت طلا\n<blockquote>Gold prices gain</blockquote><a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPZXhBM1lVLThXY3kxeU1EMGN6cGtXaGJOblhfREJxUWg5ZXFaM2FjOVQ0eEVpc1ozV3RuZk9Qd1pjLUtFUVR4MVpQMUp3dTRnOC04RmM5cUp2U2xOVFUtX3lHcUdVZnBOQk01Q3A2TmFXYmNfeTdLRkp2ck5xRmV2ag?oc=5\">VnExpress International</a> · 2027-01-02",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>UBS</u></b>\n• جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟\n<blockquote>US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5\">NDTV Profit</a> · 2027-01-02\n• قیمت طلا و ارز خارجی 2.1: قیمت جهانی طلا کمی تعدیل می‌شود، دلار همچنان به افزایش خود ادامه می‌دهد\n<blockquote>Gold and foreign currency prices 2.1: World gold prices slightly adjust, USD continues to increase</blockquote><a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpwLTZLYmtyTG41am8wcTQyS1NwVlJvQ2ZJZjl1dlZUcUIzR1hFNjRxUE0tZEZCblo0NnlSQUxaRk50VU9UcURtN1VnTmdGQWZYWnYwVVN3V3FXOW1scDZ1N2ZtaVBoekxjMTVLSGVoY3RSd0FhNjJreFY5UVV5ZEQzTWU3Q0VVMmU4R2x4WnpGRUdoYlRyYW5RalNUS29VdTA5ZFcwU0s1Q3JVTVRIZjVGeDVVSms?oc=5\">Laodong.vn</a> · 2027-01-02\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Morgan Stanley</u></b>\n• جنگ ایران و آمریکا: چرا طلا در هند با افزایش قیمت‌های جهانی و تضعیف روپیه می‌تواند گران‌تر شود\n<blockquote>US-Iran War: Why Gold in India Could Become More Expensive as Global Prices Rise and the Rupee Weakens</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcmhPYkprUmZWUkVGX2VRYUdBTUpsdTlOS3lYczRJMkRFNk9pV05IeU5GY2lzZUJBaUJGRkoyRGZ3YXdiTkFNTEJJaWJTZkxyQk45ZXpTY3JRdkxGTmVuQl9JdkdudzNQZDBablc2LUdIUkRwMF83WFkwS0FVdzNMYzhhcUZJWUhMVzNsZ0JHdUhIVUk3bWMxbjFXZDBKOFJ3N2JEUnk0N2xESVVneWhvUEhHUV9KZE1UZGVsd1EySUdsZ3pzNnBja3ZaX3NvWk1Xb1N6WVdLT1NSXzdX?oc=5\">Kotak Neo</a> · 2027-01-02\n• جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟\n<blockquote>US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5\">NDTV Profit</a> · 2027-01-02",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Citi</u></b>\n• جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟\n<blockquote>US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5\">NDTV Profit</a> · 2027-01-02\n• پیش بینی سیتی گروپ و گلدمن ساکس در سال 2027 توسط فدرال رزرو با وجود حمایت 17 مقام از افزایش نرخ بهره\n<blockquote>Citigroup and Goldman Sachs Forecast 2027 Fed Rate Cuts Despite 17 Officials Backing Hikes</blockquote><a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWJNS1M1RmZvWlVSMU5oQmI2VHNXS19vai1Dd0dNMmIwYmhia1lBWDYydHFpZ2VzajZsa0JhbVluTlhHd1o4WGFfNjMwN0NWYkQ1QjJqZmtuZ2hqbGVoWUxobE5ZOUNkOWxzaktMNWJJbDVXYzNWT1kzeU4yT25nMU9LNnZzSzZEdkJfa3ROWHdOTWhld0IwTWJITDM3VHNqRlEzWFZMbHpWeWNGdy05ZVA1Vmo1c2xvY2JTRDRMR1NKMGU4T29WMw?oc=5\">JournalArta</a> · 2027-01-01\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Bank of America</u></b>\n• قیمت طلا در سال 2027: بانک های بزرگ پس از افت 36 درصدی از اوج خود چه پیش بینی می کنند؟\n<blockquote>Gold prices in 2027: What do major banks predict after the 36% drop from its peak?</blockquote><a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOLThlbF9Ia0YwMUJzenlWRDBJeUozRkZldzVxTXVjUzhBU0V6ZmpXZjAzem1pQjNPSzV2MHlnbTNXMENvbDZsYm4zYzdFQjh3TmFOWTNPVXB1WXZrRDBZY05DSnNLaGhpdjgtUG1RZnZwUEV0S0hsUWZvSHJvWkR6eng5X1gxd0h5cWZlQ29Vem4xYWhy?oc=5\">Vietnam.vn</a> · 2027-01-02\n• UBS پس از کاهش 16 درصدی در سال 2026، طلا را به 5000 دلار تا دسامبر 2027 می بیند\n<blockquote>UBS Sees Gold at $5,000 by December 2027 After 16% 2026 Drop</blockquote><a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFBQY2oxdFNBdEdTVmJmRzhNaHRKSkctUG1oNVVHZjJPRExUZzZpcGdfaEpoSlJ4MWsxXzRnS2F3cndvYU1WMTN4SlAzcFRYdmJxdjljWFl6aURmMF9VT29lVFBMU181TExmT1VlRm8tZ25MSTVFaURlc0xTRTdmYk55OTVlRWZXc2EzQ0pwSFJZMGFacXFKYUlvSkpaYzYyRlNCU2s3bXR0b19GcGR6UUJOdExIa3FwdUIyRDNR?oc=5\">TradingView</a> · 2027-01-01\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>World Gold Council</u></b>\n• پیش بینی قیمت طلا: تقاضای بانک مرکزی و هدف 5000 دلاری\n<blockquote>Gold Price Prediction: Central Bank Demand and $5,000 Target</blockquote><a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXVvQ2dqN1pZVl9xYzNSVUgtMk9MalE0TjFWVmJvbFoyQzBxUGFadjE3bzY0enEzMkgzQTM2cGlWSU44MjNpb3Q5SzRBcHRZU09kN0FzVGNWbkxTVG9CZkVUbHY1dmZFMFliel9TLWlpYU9oLXVUTzQxZnU0b2dnYzFWTC1zbDgwNS00NTRlVVhoSTAzRTZkQlVn?oc=5\">Coinpaper</a> · 2027-01-01\n• WGC می گوید طلا در سال 2027 ممکن است 15 درصد کاهش یابد یا 20 درصد افزایش یابد\n<blockquote>Gold Could Fall 15% Or Gain 20% In 2027, Says WGC</blockquote><a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNU3FCakZma2Zyd1p6cXB0d2pfdktfSURzcmNyZzRGZG1xVzItX3duMkFfVVhqSk51bWlrMTVnSkpNY3dnUF9sY0kwLVlhdFBNdTIzX2RmRlRPRTRrbXlac20xMzVDOWhGWE5peElIRDlsZFZ6N1p2QVdONDZBOHY1YWxYVzU4ZEFHZDdpOUJzNnhJU1JC?oc=5\">BW Businessworld</a> · 2027-01-01",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Saxo – Ole Hansen</u></b>\n• طلا 37 درصد از بالاترین رکورد سقوط کرد زیرا دلار آمریکا قوی تر شد و افزایش نرخ ها بر فلزات گرانبها تاثیر گذاشت.\n<blockquote>Gold falls 37pc from record high as stronger US dollar and rising rates weigh on precious metals</blockquote><a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM0FUeWQyN3hDYW1nQmMtU3pFTXpfR2ZfTEFmdlVzTS1Jb0tucm5EZG9EaDdTNG9CWTdadk5YYW9wa0VMZG9BWlVBZi1XSHQ5VnVMOXhabTRrOWpuX2VzalpGMEh1ZXZPTTVkV212dUZSNXlWVklvU1laYmo1Q0NvQkpKZllsZDBYa0ZzNGI4T1c3RWpuMkIxMW5ZamNVbWJLUjZsaVJ5U0NFa0Z4OEQxb1MtQjJYNS05a1dHVUYydElnSTZTSTE0ZThjMXhISnJxeDM2TndoQTF6VmQ1bFgxRC1pUXNqbnRSc1ctOC1qdDBQeFVGb1Vn?oc=5\">Irish Independent</a> · 2027-01-02\n• نفت در سال 2026 در میان بحران تنگه هرمز به عنوان برترین سودآور ظاهر می شود. طلا نسبت به پیک نزدیک به 37 درصد کاهش یافت\n<blockquote>Oil Emerges as Top Gainer in 2026 Amidst Strait of Hormuz Crisis; Gold Declines Nearly 37% from Peak</blockquote><a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0NUQTRnYkdGYmhMMnBBR0JuZnIzWW40dkRBTmszWkZZQkFVRTYzVk1fdElMWXpxVHNMWVRNQ0QxZW9nTXZvOHE2WlJWWmxFYzdSX1pGVjFYbW1xc3lEcEdITzJ0NVdZY2pGcGRQWTdrajg5MjFBMERXdHRLNEppM3NLbERSVnZiaHBfLUM2aVk3c2lYdzk4?oc=5\">صحيفة مال</a> · 2027-01-01\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Ray Dalio</u></b>\n• دالیوس 60 میلیون دلار به بچه های سی تی کمک می کند. در اینجا نحوه مطالبه سهم آورده شده است\n<blockquote>Dalios donate $60 million to CT kids. Here’s how to claim your share</blockquote><a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHZGc3FKWU5iVkRKSHVON0JNSlpndXFNb01IWkpDdElYMERoNEYwTUJlbWdWNGxUQk5TQ0RsWmw4UnhmbkpWbDdIelJuNDBXMmlyQi1Ld1NHSlpEM1Z6WW1feXFNMnZ4VDRLWTZjOC1SbnhWWnpsZWlhTG9BWmlZZDJPMURDOVNZRzNjbHo3WUk3UENtTTd2TFh6Y2xOb3N6Nm1r?oc=5\">Hartford Courant</a> · 2027-01-02\n• ری دالیو هشدار می‌دهد که هوش مصنوعی ممکن است به گونه‌ای جدید قدرتمندتر و باهوش‌تر تبدیل شود\n<blockquote>Ray Dalio Warns AI May Become a More Powerful and Intelligent New Species</blockquote><a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPRnMteXY3VU1TN3R5Rl9zWWRZOGQyaGF2RndFcERhekU1Q3Z2d1VBSzlYVV9JYm42ZV9uZmQ2TnVwcFZueUpKUEJjYzlBc0lXaXVPVzBlczY1OTQ3dDljZGNFNFY4a3Q1NEJxSXQxRFc0UTdONmhKZ3NjMEdGaHZ5YmxFWkxvOXJJZ09SQXlwbjc5b0VrbEZkVkh2empJb2M?oc=5\">gadget.qoo10.co.id</a> · 2027-01-02\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Mohamed El-Erian</u></b>\n• هشدار اقتصاددانان درباره خطر رکود جهانی در بحبوحه تشدید درگیری ایران، آمریکا و اسرائیل\n<blockquote>Economists Warn of Global Recession Risk Amidst Escalating Iran-US/Israel Conflict</blockquote><a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT0gtY1dJMzVrZ2h4RnhaUWI1VEF1Qm9GYzl6d2ZBZ090VkFsZ2hiZzZBelp5MVZLRG5QNTJSOTZMcUN1N05DNWFGWjQwWkY5bnVra2JXRkJuVER6Y3paUU9kY0dFOTBTS19CYWpfYmRBSzN2SVV5dk5MY21NaUlESmthWHVpLUd6TWpxb3BOWDNiMlROS1UycU5kZDJfR0w0QndwcVktc3J2MHJPNUZ0X0RjS3hpM3AzVW1wdFB4TFhmWTVEZ2ZwYzBHVVJZY3R1TDhmVHJR?oc=5\">Ratopati</a> · 2027-01-02\n• اکونومیست هشدار داد که اعتصابات جدید می تواند اقتصاد جهانی را به سمت رکود سوق دهد\n<blockquote>Economist warns fresh strikes could push global economy into recession</blockquote><a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakFoNHk4V3FwUFJHNU1FQzRPNVl2NnFTUExWSF9xWUpOX2hFN0hzSWFkZVg5WGt0aC00cHFXdzgyRHF4Q3o5cTJSQzhxR0xzTnltZ2RKU0JENTl4bmZFTDRYeVZTTjlmV0xSMUtWblBfSEVmWlhMSWpocXlZNjRwX1l4RzZQSGFrTUlxUjhMZW9Rc2EtUnhrTTBib3YzU2tYR2JYeW8yeFE?oc=5\">Hiru News</a> · 2027-01-02",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Nouriel Roubini</u></b>\n• آیا هوش مصنوعی کارل مارکس را تأیید می کند؟\n<blockquote>Will AI vindicate Karl Marx?</blockquote><a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUkhEX1BuaUl6VHpsWnNESFhuQlkwaVFFM1BFUVRoamM2djlzTGhmTHdWa2VqMmpyV0ZPNzBBT1NKbFFVSWIxU2duME5GQ3RQWC1ySVFid2lzcVdDZWEyNXNLVGdWcXNhN0ZRZnJxVEF1em9pRG9Gdkstc0hRb1ZPOWZneDd1ZWhFZUtEVS1jZWg4cUNuM3c2UmRNY2Jwbmhzd1lJMjdRZy1mVVVzbWREeXgyaWh5c1g0OThOVHlmR3dCQ2tCanhCV3Z3dHk0ODlrVGstTHlKWTDSAd4BQVVfeXFMTnVuMFBLN25xeV9mRnJibTRCbUZKZXNtUzZIaHRnQXNlaDNlT0JvbDlDSVpZc2dtYlpwYThVbVJWVjdVSDJzSm1LZjhrVGRqQ3NySzZOR3M3cThOaXpmY0pwV0VzcEpua29xMjhqN2FWRG9JU0ptM1EyZjhla1YxbENIdVF2SHZ1UTBpYUtLR2wzbkdJemJTeUtXc3BnYWt0OTJXdG9qNF9RdkFKZzNSUER6MmltT0ktRE9wLXFRcGtyUHB4Z015UFFfMml6RHJxOUtfYnpqSVMzUW12NmNR?oc=5\">Livemint</a> · 2026-12-31\n• بیت کوین در سال جاری ۷۳ بار به طور عمومی «مرده» اعلام شد، یعنی بیش از دو برابر سال گذشته\n<blockquote>Bitcoin publicly declared “dead” 73 times this year, more than twice as often as last year</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY1VjbWVlZ0Qyc0RIaXN6TFgza0Y0Nmg5WG10RTdYNXkxX3F6VVpYME11a25Fb2l2OVA2SV9MQ1VucEJaekYwYmZHZlh0MWdqakp1RTBtWUdfd1gtVzFCc1hSeWR6YlNNYWp6UVZUUHphX0dhSTFiUHBKbC1JUzktaXJrcGpOOXprTHpnV1EySnRQOHVLMEFRMXJZM2RSVnU3V1hUU2d6UTZhWDhSRUVmOFdWbHFkbjlBUDlqWllSR1E5a2ktVzlncEdkUG5yd2I2SEowa3BNWDdUNTZ3dlE?oc=5\">WEEX</a> · 2026-12-31\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Kenneth Rogoff</u></b>\n• تلفات بحران املاک و مستغلات چین، توسط صاحبان خانه در زمین بیان شده است\n<blockquote>The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground</blockquote><a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkUtMnd4aFdHWlFmbFJaemxFcjBNSzJOQ29xcVB1eWxMVUdaaDh6a1pOMGlrY05QNWxvcmRKNlZ2QXJhbmJtLXRhLXlWa29SQ1RhY2Izb1FUTFA4NmQyWENFYWtFLUJpbWg4NWJZQ3hzM2k3bEFIcnlCTERCMjFTa2FLY0s4NF9mald1dkoxQWFPeGJ6aVdfaklMRUZWZlBVaFp5T2h1OUFCOHktZjNJQQ?oc=5\">WSJ</a> · 2027-01-01\n• با ناشر ما در استقبال از سال جدید با قطعنامه های قطب شمال همراه باشید\n<blockquote>Join our publisher in welcoming a new year with Arctic resolutions</blockquote><a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnE5THRjVDVzQ0hSUXZxTVBlV3VPLWEwXzhQaWRRSmVrSXV5bUhpOTlkMnc1RzRMTlU1Ny01WldRZjFlbllianJJODVCOVVadVNyVkZfT3VraHJERXJyYTdzR0pFVVpPVEg2VG9vQnljTFl4NDlYcG14cUdtdVNyZnVCZ05fa2FXTHBwZTdNVnFRMEpaLUxHQ2drOA?oc=5\">Arctic Today</a> · 2026-12-29\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Larry Summers</u></b>\n• وزارت دادگستری کلینتون‌ها را در پرونده‌های اپشتاین هدف قرار داد تا از 2 خویشاوند ترامپ محافظت کند\n<blockquote>DOJ targeted Clintons in Epstein files to 'protect' 2 Trump relatives: spox</blockquote><a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1GOV9HR3E4VjNRelg5S1Q5aGVpUldjTmdUOEhGT3ZfQXNKajdRV0QzbThVaFJOa3RrbmE5b1VrLU94VjR3Z2xwUm5PYnEzN3p0UWthZUI0bjR5eWFHNzdMdHhJQi01MGxpOFE?oc=5\">Alternet</a> · 2027-01-01\n• شمارش معکوس کرایسلر: معامله فیات تا آخر هفته مورد نیاز است\n<blockquote>Chrysler countdown: Fiat deal needed by weekend</blockquote><a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPblNSRWtWSmhSOXloZjgzcURqaHRRSmh0TV9fZzJEMmE0XzctQi13Vnl4dFFsSlYtWnB0Q0VzWllfcU9PclAxcUNsZ2ZvcWRBMVF5UV9USXB1cDRVVWgzZjY2Zjc1aEZOUjFZUGp3V1NYMTRiTUFSWkoweTMxNEJ6bnNCb0w5MTUweDZCaEh4WHFFeGl5NDJDekx3YWc?oc=5\">Gasgoo</a> · 2027-01-01\n\n🟫 <i>پایان بخش دیدگاه تحلیلگران</i>"
+  ],
+  "analysis": [
+   "🟨🟨🟨🟨🟨🟨🟨🟨🟨\n🟡 <b><u>بخش ۱ از ۸: طلا (اونس جهانی)</u></b>\n🟨🟨🟨🟨🟨🟨🟨🟨🟨\n\n▫️ قیمت: <b>۳٬۵۸۸٫۹</b> دلار\n▫️ روزانه: 🟢▲ ۱٫۵۶٪\n▫️ هفتگی: 🔴▼ ۰٫۸۲٪\n▫️ ماهانه: 🔴▼ ۱٫۰۷٪\n▫️ از ابتدای سال: 🔴▼ ۱۷٫۱۱٪\n▫️ سقف / کف ۵۲ هفته: ۵٬۳۱۸ / ۳٬۵۱۵\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>جهت کوتاه‌مدت</u></b>\n<b>نزولی</b>  (امتیاز -۴٫۵ از -۵ تا +۵)\n• قیمت زیر میانگین ۵۰ روزه است (روند کوتاه‌مدت منفی).\n• میانگین ۵۰ روزه زیر ۲۰۰ روزه است (روند میان‌مدت نزولی).\n• RSI برابر ۳۸ و در محدودهٔ خنثی است.\n• دلار جهانی در هفتهٔ گذشته قوی شده که به ضرر طلاست.\n• بازده اوراق ۱۰ ساله آمریکا بالا رفته؛ فشار بر طلا بیشتر شده.\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سطح‌های کلیدی</u></b>\n▫️ مقاومت: ۳٬۸۰۲  ،  ۴٬۲۱۶\n▫️ حمایت: ۳٬۵۳۴  ،  ۳٬۴۰۹\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سناریوها (۲ تا ۶ هفته)</u></b>\n⚪ <b>پایه — ۴۲٪</b>\nنوسان بین ۳٬۵۳۴ و ۳٬۸۰۲ دلار در چند هفتهٔ آینده.\n\n🟢 <b>صعودی — ۱۰٪</b>\nعبور از ۳٬۸۰۲ و حرکت به سمت ۴٬۲۱۶ دلار؛ محرک: ضعیف شدن دلار، افت بازده اوراق یا لحن ملایم فدرال رزرو.\n\n🔴 <b>نزولی — ۴۸٪</b>\nشکست ۳٬۵۳۴ و افت به سمت ۳٬۴۰۹ دلار؛ محرک: تورم داغ آمریکا، افزایش بیشتر نرخ بهره یا فروش صندوق‌ها.\n\n🟨 <i>پایان بخش طلا (اونس جهانی)</i>",
+   "━━━━━━━━━━━━━━\n✅ <b>پایان گزارش نوبت ۱ ظهر</b>\n<i>این تحلیل صرفاً جهت اطلاع است و توصیهٔ مالی برای خرید یا فروش نیست.</i>"
+  ],
+  "sequence": [
+   "📊 <b><u>گزارش بازار — 2027-01-02 — نوبت ۱ ظهر</u></b>\n━━━━━━━━━━━━━━\n🟡 طلا: <b>۳٬۵۸۸٫۹</b> دلار  🟢▲ ۱٫۵۶٪\n💵 دلار آزاد: <b>۲۹۲٬۶۹۰</b> تومان\n🪙 سکه امامی: <b>۲۵۱٬۱۰۵٬۰۰۰</b> تومان\n📈 جهت کوتاه‌مدت طلا: <b>نزولی</b>\n\n📌 <b>مهم‌ترین خبرها:</b>\n• چه سایت هایی توسط آمریکا، اسرائیل و ایران هدف قرار گرفته اند؟\n• به روز رسانی زنده: ایران به تلافی حملات آمریکا و اسرائیل، در سراسر خاورمیانه موشک شلیک می کند.\n• هشدار رئیس جمهور لبنان\n• جنگ ایران و آمریکا: چرا طلا در هند با افزایش قیمت‌های جهانی و تضعیف روپیه می‌تواند گران‌تر شود\n\n📑 <b><u>فهرست بخش‌ها</u></b>\n🟨 ۱. طلا (اونس جهانی)\n🟩 ۲. دلار و تومان\n🟧 ۳. سکه و طلای داخلی\n🟦 ۴. بازارهای جهانی\n🟥 ۵. اخبار سیاسی و جنگ\n⬜ ۶. اخبار اقتصادی و بازار\n🟪 ۷. اخبار CNN\n🟫 ۸. دیدگاه تحلیلگران\n\n🌐 <a href=\"https://jahanbanioffice-ship-it.github.io/bazaar/\">نسخهٔ کامل با نمودار در سایت</a>",
+   "🟨🟨🟨🟨🟨🟨🟨🟨🟨\n🟡 <b><u>بخش ۱ از ۸: طلا (اونس جهانی)</u></b>\n🟨🟨🟨🟨🟨🟨🟨🟨🟨\n\n▫️ قیمت: <b>۳٬۵۸۸٫۹</b> دلار\n▫️ روزانه: 🟢▲ ۱٫۵۶٪\n▫️ هفتگی: 🔴▼ ۰٫۸۲٪\n▫️ ماهانه: 🔴▼ ۱٫۰۷٪\n▫️ از ابتدای سال: 🔴▼ ۱۷٫۱۱٪\n▫️ سقف / کف ۵۲ هفته: ۵٬۳۱۸ / ۳٬۵۱۵\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>جهت کوتاه‌مدت</u></b>\n<b>نزولی</b>  (امتیاز -۴٫۵ از -۵ تا +۵)\n• قیمت زیر میانگین ۵۰ روزه است (روند کوتاه‌مدت منفی).\n• میانگین ۵۰ روزه زیر ۲۰۰ روزه است (روند میان‌مدت نزولی).\n• RSI برابر ۳۸ و در محدودهٔ خنثی است.\n• دلار جهانی در هفتهٔ گذشته قوی شده که به ضرر طلاست.\n• بازده اوراق ۱۰ ساله آمریکا بالا رفته؛ فشار بر طلا بیشتر شده.\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سطح‌های کلیدی</u></b>\n▫️ مقاومت: ۳٬۸۰۲  ،  ۴٬۲۱۶\n▫️ حمایت: ۳٬۵۳۴  ،  ۳٬۴۰۹\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>سناریوها (۲ تا ۶ هفته)</u></b>\n⚪ <b>پایه — ۴۲٪</b>\nنوسان بین ۳٬۵۳۴ و ۳٬۸۰۲ دلار در چند هفتهٔ آینده.\n\n🟢 <b>صعودی — ۱۰٪</b>\nعبور از ۳٬۸۰۲ و حرکت به سمت ۴٬۲۱۶ دلار؛ محرک: ضعیف شدن دلار، افت بازده اوراق یا لحن ملایم فدرال رزرو.\n\n🔴 <b>نزولی — ۴۸٪</b>\nشکست ۳٬۵۳۴ و افت به سمت ۳٬۴۰۹ دلار؛ محرک: تورم داغ آمریکا، افزایش بیشتر نرخ بهره یا فروش صندوق‌ها.\n\n🟨 <i>پایان بخش طلا (اونس جهانی)</i>",
+   "🟩🟩🟩🟩🟩🟩🟩🟩🟩\n💵 <b><u>بخش ۲ از ۸: دلار و تومان</u></b>\n🟩🟩🟩🟩🟩🟩🟩🟩🟩\n<i>بازار آزاد</i>\n\n▫️ دلار آزاد: <b>۲۹۲٬۶۹۰</b> تومان\n▫️ نسبت به نوبت قبل: 🔴▼ ۰٫۷۶٪\n▫️ یک هفته: 🟢▲ ۱٫۶۴٪\n▫️ یورو: ۳۱۱٬۹۷۰ تومان\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<i>منبع: tgju.org</i>\n\n🟩 <i>پایان بخش دلار و تومان</i>",
+   "🟧🟧🟧🟧🟧🟧🟧🟧🟧\n🪙 <b><u>بخش ۳ از ۸: سکه و طلای داخلی</u></b>\n🟧🟧🟧🟧🟧🟧🟧🟧🟧\n\n▫️ سکه امامی: <b>۲۵۱٬۱۰۵٬۰۰۰</b> تومان\n▫️ ارزش ذاتی سکه: ۲۴۷٬۲۰۲٬۷۳۰ تومان\n▫️ حباب سکه: <b>۱٫۶٪</b>\n▫️ طلای ۱۸ عیار (گرم): <b>۲۴٬۸۱۵٬۵۰۰</b> تومان\n▫️ حباب طلای ۱۸: -۲٫۰٪\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n💡 قیمت طلا و سکه در ایران ≈ اونس جهانی × دلار آزاد + حباب. افت اونس می‌تواند با گران شدن دلار خنثی شود.\n\n🟧 <i>پایان بخش سکه و طلای داخلی</i>",
+   "🟦🟦🟦🟦🟦🟦🟦🟦🟦\n🌍 <b><u>بخش ۴ از ۸: بازارهای جهانی</u></b>\n🟦🟦🟦🟦🟦🟦🟦🟦🟦\n\n▫️ <b>شاخص دلار (DXY)</b>: ۱۰۷٫۴\n      روز 🟢▲ ۰٫۴۲٪ · هفته 🟢▲ ۱٫۰۱٪\n▫️ <b>بازده اوراق ۱۰ ساله آمریکا</b>: ۵٫۲۰٪\n      روز 🟢▲ ۲٫۸۵٪ · هفته 🟢▲ ۳٫۴۲٪\n▫️ <b>نفت برنت</b>: ۹۰٫۳\n      روز 🟢▲ ۳٫۷۱٪ · هفته 🔴▼ ۰٫۴۳٪\n▫️ <b>نقره (اونس)</b>: ۴۲٫۵\n      روز 🟢▲ ۵٫۶۳٪ · هفته 🟢▲ ۲٫۶۰٪\n▫️ <b>شاخص S&amp;P 500</b>: ۷٬۲۶۵٫۶\n      روز 🔴▼ ۰٫۹۰٪ · هفته 🔴▼ ۱٫۵۳٪\n\n🟦 <i>پایان بخش بازارهای جهانی</i>",
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n<i>BBC، رویترز، AP، الجزیره، نیویورک‌تایمز، گاردین، وال‌استریت ژورنال، فرانس۲۴، NPR، بلومبرگ، ایران اینترنشنال</i>\n\n▶️ <b><u>⚔️ جنگ و درگیری</u></b>\n\n<b>۱. چه سایت هایی توسط آمریکا، اسرائیل و ایران هدف قرار گرفته اند؟</b>\nپس از حمله شدید آمریکا و اسرائیل به ایران، تهران اعلام کرد که حملات تلافی جویانه ای را به اهداف نظامی آمریکا در منطقه انجام داده است. حداقل شش کشور از شلیک موشک های دریافتی خبر دادند.\n<blockquote><b>What sites have been targeted by the U.S., Israel and Iran?</b>\n“After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 New York Times · <a href=\"https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۲. به روز رسانی زنده: ایران به تلافی حملات آمریکا و اسرائیل، در سراسر خاورمیانه موشک شلیک می کند.</b>\nحمله گسترده ایالات متحده و اسرائیل، بدون پایان بازی مشخص، منطقه را در بلاتکلیفی فرو برد. پرزیدنت ترامپ هنوز به روشنی اهداف جنگی خود را تعریف نکرده است، به جز اینکه به نیویورک تایمز گفته است که او \"پیروزی\" می خواهد.\n<blockquote><b>Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes</b>\n“The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.””</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 New York Times · <a href=\"https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. آنچه در مورد حملات اخیر آمریکا و اسرائیل به ایران می دانیم</b>\nآمریکا می‌گوید «مادر همه بمب‌ها» را که قوی‌ترین مهمات غیرهسته‌ای آن‌ها گزارش شده، روی ایران انداخته است.\n<blockquote><b>What we know about US and Israel's latest strikes on Iran</b>\n“US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.”</blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 BBC World · <a href=\"https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۴. هشدارهایی در هنگام حمله ایران به کشورهای خلیج فارس در پاسخ به حملات آمریکا و اسرائیل صادر شد</b>\nسپاه ایران می گوید که پایگاه های آمریکا و یک سایت راداری را در چهار کشور خلیج فارس هدف قرار داده است.\n<blockquote><b>Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes</b>\n“Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. تماشا کنید: حملات لحظه ای ایران را اصابت کرد و ابرهای دود را به آسمان فرستاد</b>\nآمریکا و اسرائیل جمعه شب حملات موشکی و پهپادی را علیه ایران انجام دادند.\n<blockquote><b>Watch: Moment strikes hit Iran, sending clouds of smoke into sky</b>\n“The US and Israel launched missile and drone strikes on Friday night against Iran.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 BBC World · <a href=\"https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>",
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>  <i>(ادامه)</i>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n\n<b>۶. دموکرات‌های آمریکا متعهد شدند که «جنگ انتخابی» دونالد ترامپ در ایران را متوقف کنند</b>\nدموکرات‌های آمریکا روز شنبه متعهد شدند که با از سرگیری حملات آمریکا و اسرائیل به ایران، «جنگ انتخابی» رئیس‌جمهور دونالد ترامپ را متوقف کنند. دموکرات‌ها ظرف چند روز دیگر کنترل مجلس نمایندگان و ...\n<blockquote><b>US Democrats vow to stop Donald Trump's 'war of choice' in Iran</b>\n“US Democrats vowed on Saturday to stop President Donald Trump's \"war of choice\" as the US and Israel resumed strikes on Iran. \"In a couple of days Democrats will take control of the House of Representatives and the…”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 France 24 · <a href=\"https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۷. حملات گسترده در ایران و پایان نامشخص بازی ترامپ</b>\nپرزیدنت ترامپ ملت را به جنگ علیه ایران بازگرداند بدون اینکه توضیح دهد که این دور چگونه به آنچه بمباران قبلی انجام نداده است، دست خواهد یافت.\n<blockquote><b>Massive Strikes in Iran and Trump’s Unclear End Game</b>\n“President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 New York Times · <a href=\"https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. آنچه می دانیم: با از سرگیری جنگ آمریکا و اسرائیل علیه ایران، سرنوشت خامنه ای نامعلوم است</b>\n<blockquote><b>What we know: Khamenei's fate unknown as US and Israel resume war on Iran</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Iran International · <a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rNVFTLVJZdndHMEFTY1poQ2NQR3l3NDZpblVlZDZmSUk5QVh3WlZJNy10N1g3bTduUzVkTHlKNXhkbjhzZVNCMkM5c1FDTFZubHc?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>🏛 سیاست و دیپلماسی</u></b>\n\n<b>۹. آکسیوس گزارش داد که اسرائیل سعی کرد مجتبی خامنه ای رهبر ایران را ترور کند</b>\n<blockquote><b>Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Reuters · <a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۰. ایالات متحده پشتیبانی ترانزیت هرمز را با شعله‌ور شدن درگیری‌ها با ایران به حالت تعلیق درآورد</b>\n<blockquote><b>US Suspends Hormuz Transit Support as Iran Conflict Reignites</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Bloomberg.com · <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5\">خبر اصلی، عکس و متن کامل</a>",
+   "🟥🟥🟥🟥🟥🟥🟥🟥🟥\n⚔️ <b><u>بخش ۵ از ۸: اخبار سیاسی و جنگ</u></b>  <i>(ادامه)</i>\n🟥🟥🟥🟥🟥🟥🟥🟥🟥\n\n<b>۱۱. حملات هوایی آمریکا و اسرائیل علیه ایران</b>\nرسانه‌های دولتی ایران از انفجارهایی در تهران، مشهد مقدس و استان اصفهان، محل استقرار سایت هسته‌ای نطنز خبر دادند.\n<blockquote><b>U.S. and Israel Launch Airstrikes Against Iran</b>\n“Iranian state media reported explosions in Tehran, the holy city of Mashdad and Isfahan province, home to the Natanz nuclear site.”</blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 WSJ World · <a href=\"https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۲. پرزیدنت ترامپ می گوید آمریکا و اسرائیل کارزار مشترکی را علیه ایران آغاز کرده اند</b>\n<blockquote><b>President Trump says US and Israel have launched joint campaign against Iran</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 AP News · <a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQdlFEWlBBSEZadkJobjZfcXhQRXYwN1RrREQwTU01LVBSWjFsMjVXQWhfUzlIUE5QVE9uaWFRMldlNEw4dV9ISS1rMEI5V1lnNWlvaDF6V0dNNkFiTW82Mkl6cy1hNU9DNTlPdTM4TjROSXZUSS1ZSWhyRC1JVk5Iak5BZjJsaE8wV0hVUjdfanktYTcxTWVDVDBLc3RXakxJd3hLSkRpOUdDaWVfNmZndG1FZlZzakhFNFJ4aFNvVVdFeHpwa2pyQThkRzVUUFU?oc=5\">خبر اصلی، عکس و متن کامل</a>\n\n🟥 <i>پایان بخش اخبار سیاسی و جنگ</i>",
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n▶️ <b><u>🇮🇷 ایران و منطقه</u></b>\n\n<b>۱. هشدار رئیس جمهور لبنان</b>\nرئیس جمهور جوزف عون از مردم می خواهد که با حمله مجدد آمریکا و اسرائیل به ایران، لبنان را درگیر جنگ های دیگر مردم نکنند.\n<blockquote><b>Lebanon president warns country cannot be drawn into new ‘confrontation’</b>\n“President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۲. جنگ ایران و آمریکا: چرا طلا در هند با افزایش قیمت‌های جهانی و تضعیف روپیه می‌تواند گران‌تر شود</b>\n<blockquote><b>US-Iran War: Why Gold in India Could Become More Expensive as Global Prices Rise and the Rupee Weakens</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Kotak Neo · <a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcmhPYkprUmZWUkVGX2VRYUdBTUpsdTlOS3lYczRJMkRFNk9pV05IeU5GY2lzZUJBaUJGRkoyRGZ3YXdiTkFNTEJJaWJTZkxyQk45ZXpTY3JRdkxGTmVuQl9JdkdudzNQZDBablc2LUdIUkRwMF83WFkwS0FVdzNMYzhhcUZJWUhMVzNsZ0JHdUhIVUk3bWMxbjFXZDBKOFJ3N2JEUnk0N2xESVVneWhvUEhHUV9KZE1UZGVsd1EySUdsZ3pzNnBja3ZaX3NvWk1Xb1N6WVdLT1NSXzdX?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟</b>\n<blockquote><b>US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 NDTV Profit · <a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۴. آمریکا و اسرائیل در تشدید جنگ 10 ماهه به ایران حمله کردند</b>\n<blockquote><b>US, Israel strike Iran in major escalation of 10-month-old war</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Reuters · <a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. همزمان با شعله ور شدن جنگ خاورمیانه، آمریکا و اسرائیل حملاتی را علیه ایران انجام می دهند</b>\nتهران با حمله به اسرائیل و کشورهای خلیج فارس پس از هدف قرار گرفتن رهبر معظم انقلاب، مجتبی خامنه ای، تلافی کرد.\n<blockquote><b>US and Israel launch strikes against Iran as Middle East war reignites</b>\n“Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Financial Times · <a href=\"https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1\">خبر اصلی، عکس و متن کامل</a>",
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>  <i>(ادامه)</i>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n<b>۶. حملات مجدد به ایران فشار صعودی جدیدی بر قیمت نفت وارد کرد</b>\n<blockquote><b>Renewed attacks on Iran put fresh upward pressure on oil prices</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Reuters · <a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۷. حملات آمریکا/اسرائیل در ایران ادامه دارد، ایران پایانه های نفتی خلیج فارس را تهدید می کند، بیشتر</b>\n<blockquote><b>US/Israel Strikes in Iran Continue, Iran Threatens Gulf Oil Terminals, More</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Bloomberg · <a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3dqT090Q3hMWldaWlRCSDBWNG1CanQ2dVBXSG9XSGxmOGZPNnRmaFpRS0FsYlhlVGt4dWNjWW44T3dRelV5RVhGNzhJMVhXOFZJQTJmQUQtU0dCaXBfSFNuOGRlWm0wanpLdld5QUF6YTFac3BHa2VQX1lISmxvXzRSbnhUVHo5V2xoZHNSMkI3U2Q5Si1seS1yLVNDOG1ZQVZXMmdKaWozRG1QWjlNZw?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. مجتبی خامنه ای، رهبر ایران در بحبوحه جنگ آمریکا و اسرائیل کیست؟</b>\nمجتبی خامنه ای جانشین پدرش آیت الله علی خامنه ای شد که در حملات مشترک آمریکا و اسرائیل ترور شد.\n<blockquote><b>Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?</b>\n“Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۹. دموکرات ها متعهد شدند که کنگره علیه حملات جدید آمریکا و اسرائیل به ایران فشار وارد کند</b>\nنمایندگان خانا و گونزالس-تورس مقالات استیضاح را معرفی می کنند زیرا کنگره به ممانعت از بودجه جنگ چشم دوخته است.\n<blockquote><b>Democrats pledge congressional push against new US-Israeli attacks on Iran</b>\n“Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.”</blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۰. سه دلیل که آمریکا از «مادر همه بمب‌ها» علیه ایران استفاده کرد</b>\nآمریکا از بزرگترین بمب غیرهسته ای خود علیه جزیره ای ایرانی در تنگه هرمز استفاده کرد.\n<blockquote><b>Three reasons the US used the ‘Mother of All Bombs’ on Iran</b>\n“The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.”</blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 Al Jazeera · <a href=\"https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۱. طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید</b>\nشبکه ۱۲ تلویزیون اسرائیل در گفتگو با داوید برنع، رئیس پیشین موساد، به طرح این دستگاه اطلاعاتی-امنیتی برای سرگونی حکومت ایران در سال گذشته میلادی پرداخته است. در این مصاحبه، رئیس پیشین موساد گفت که طرح او پیش‌تر پذیرفته…\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/c6y44klxp29zo?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>",
+   "⬜⬜⬜⬜⬜⬜⬜⬜⬜\n📰 <b><u>بخش ۶ از ۸: اخبار اقتصادی و بازار</u></b>  <i>(ادامه)</i>\n⬜⬜⬜⬜⬜⬜⬜⬜⬜\n\n<b>۱۲. نت‌بلاکس از «قطع تقریبا کامل اینترنت» در ایران خبر داد</b>\nنت بلاکس، نهاد ناظر بر وضعیت اینترنت اعلام کرد که داده‌های این نهاد نشان‌دهنده «قطعی تقریباً کامل اینترنت» در ایران است. شرایطی که بخش عمده جمعیت کشور را از ارتباط با جهان خارج محروم می‌کند.\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/c9rkk2r74jgno?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۱۳. «مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟</b>\nفرماندهی مرکزی ارتش آمریکا (سنتکام) تایید کرده است که در حملات تازه به ایران از بمب موسوم به «مادر همه بمب‌ها» استفاده کرده است؛ سلاحی غیرهسته‌ای که پیش از این تنها یک مورد استفاده از آن در جنگ ثبت شده بود.\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 BBC فارسی · <a href=\"https://www.bbc.com/persian/articles/cwm223lrngk5o?at_medium=RSS&amp;at_campaign=rss\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n▶️ <b><u>🛢 نفت و انرژی</u></b>\n\n<b>۱۴. کمیسیون پرداخت هشتم، طلا، نفت، روپیه، هزینه‌های هوش مصنوعی، نرخ‌های بهره و موارد دیگر: عوامل کلیدی که باید مراقب پول خود در سال 2027 باشید</b>\n<blockquote><b>8th Pay Commission, gold, oil, rupee, AI spending, interest rates and more: Key factors to watch for your money in 2027</b></blockquote>\n🔎 اثر مستقیم مشخصی ندارد\n🗞 Livemint · <a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxOYXVhSThfTnNHR2xsRjE2Y3NQUUdhbjU0dXR1QkRJZkRaRHloUTFhUkd1QURqQXJiUjREWmZvajhPSVVEVVlpZ2dCSUU1azZlaG9hR3lLd1NBdzRQTjAydzI3TTdiQm9DTWgzYkpNZjQ0dXhIb2ZHb292MVAwRU9nMGxkdzhzZWlac293T1NLb3lzdUFiZ2pBc1dvYTRPVDU3TzhIZlg0QWpWUTJWcENXNEZpX3NKRlVCbkJ0X1lXdWd2eTF4ZzkwVnprd205ckVGM1BPYmFXVi1YU29aME5jNWVXOTRMNGdIbjdGalJDQk5sM3FLanpnRWZMdXQ2X3FFeGwzRDg4TnFTcEN3Z2fSAZMCQVVfeXFMTjNtMHZXb1g3U3EybGQ0X2dIRjJkQzJBR21fNm9TdEh0SERiWWZOaXRNdV9CMXBLLTZ1YnhSQUJzdHc3SnNEOEZUNW5aaUdOWmZ1TXlGUy1xNWtfbWNRYXYzRkRXWDgydVdRX29ZRDFPSmIyUUZSd0tFQ25Qai1CYy1tc3R2NERfQi1rNEQxZHRRMDc1SWItSnNLYUowb1hmaUc3OFl3QkVaaGs4ZnR6ZGVkQXNYT1oyY2pFNHZ1SEZKQmtacXlZWl9YWlM5Y2o2VjlWZFpkeFF1LU04LXhJSGpydHBpNmVaNWRXaGNyTjZGRHBPNDJLWUE4OVlQcWlOWU5uUEdmWGJ5OEp3VUhkRVVkZ1k?oc=5\">خبر اصلی، عکس و متن کامل</a>\n\n⬜ <i>پایان بخش اخبار اقتصادی و بازار</i>",
+   "🟪🟪🟪🟪🟪🟪🟪🟪🟪\n📺 <b><u>بخش ۷ از ۸: اخبار CNN</u></b>\n🟪🟪🟪🟪🟪🟪🟪🟪🟪\n\n<b>۱. خساراتی که پس از حملات مجدد آمریکا و اسرائیل در سراسر ایران مشاهده شد</b>\n<blockquote><b>Damage seen across Iran after renewed US-Israeli strikes</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlhzY0E2MHhSbWM5dnN0ZlJxLU53T2xSWHBtclhmckxENDJ4bUFvUm9QZlZTcmR2TWI4eVZOWDlQbkg0YnI5VFQyN25NUEdpUG5XWkxTaE5oaUpza0VVRzRZNktOc2RiUUhaMzVDMWFrcXZZWFJqQUZjcWY4RDc5bm5OdVYtdDl3c01NNzREanNRd0lEZGx2dnBfY2lVd1RhZkloTERSMFM1ZkYtbWRz?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۲. به گفته این تحلیلگر جنگ، ترامپ معتقد است حمله به ایران «اقدام پایانی او» است</b>\n<blockquote><b>Trump believes Iran attack is ‘his closing act’ of the war analyst says</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUl2ajBldDRsNWRWYjF0RUdEX294Mmdhem9FWlFBTVl5elVEZFF0REdWNkFsX0trY1J2bXl6bGZxTjF4N2k2cGpUMXRuWU1qSDdPa21MNG9lcTdaaEFmbFBCN2JsWmlqRXZIV3lSd3lxV2VOS0FsQUEyWFVIdHN3LTBLOVI1UHFKY2ZvZkVfNUdKczB3VXEybFF2SQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۳. آمریکا و اسرائیل حملات جدیدی را علیه ایران انجام دادند</b>\n<blockquote><b>US and Israel launch new strikes against Iran</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxORnZJcnM0QVhnMC1zWlZqVE1BeHlUUE8wRGgtZ2kwMG5UTl90ZkhSaXNwdFh1Z2g3bWlVT3VONmF0OENfbXkxNG1wOE5qOHlpZ2FmdnJfLWxpRi1JTzlNVjlvYlpPV2pRWmtiLVd1NUdBb0hVU2JJbktnTnIyYzlncTRmdGQ5X0dFN3BramhaaVhVTXU3cTNVc09qa0FuSVg2b19V?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۴. شومر و جفریس قول دادند دموکرات‌ها از هر ابزاری برای مهار جنگ ترامپ با ایران در روزهای آینده استفاده خواهند کرد.</b>\n<blockquote><b>Schumer, Jeffries vow Democrats will use every tool to rein in Trump’s Iran war in coming days</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5UT0xQcWhUVTRqUF9hRkctR3U0N2J0Y0twZ2xJNUtJb1lRZzBwck4yZ1oxdXFhYnBUTG4yaFBpbndjdmU2TFljOWhuX2liZVZCc05FQ1RKcGpOSjF2dkVPeC1SUjhPcDlwcW1TZk5WeENNUnE2N3hQajltZWRwdw?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۵. منبع: مقام معظم رهبری در میان اهداف حملات اسرائیل</b>\n<blockquote><b>Source: Iran’s Supreme Leader among targets of Israeli strikes</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnBUS2JBZGMzRUZXR2RjUXlpTElvTXc4ZDl5cmE2bEU4VjUtVGUtcVdGTEVBNGI4MEZsVlA2QnhSVEtRM0Q3NHpld2p6YVhqV2I2U05uNzZYVzRzNktnMWVtQjVtUUlVT1ZEOWwtWWV5R2xYX09UZHlDSWwyNDRlYkdZYndWdF9lR1lJ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۶. منبع: آمریکا و اسرائیل حملات بزرگی را علیه ایران انجام دادند</b>\n<blockquote><b>Source: US and Israel launch major strikes against Iran</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOYUQ5RGNDNDN3aHAyS01VZC1hM3RvRTV4M2YxSkxqTmU5cU5sOUxBcV9iY2ZmX1VNVkdQcnhlMUF3M0hxOEFTcWpVSV9NRHY2a3p1VGNtLUF6N1pEd0s2NUkyZUZMcHFGUDdEUUpXVDdLTW5ZeE41clA3dUdmd0wwTElJOA?oc=5\">خبر اصلی، عکس و متن کامل</a>",
+   "🟪🟪🟪🟪🟪🟪🟪🟪🟪\n📺 <b><u>بخش ۷ از ۸: اخبار CNN</u></b>  <i>(ادامه)</i>\n🟪🟪🟪🟪🟪🟪🟪🟪🟪\n\n<b>۷. منابع می گویند ایران در حال توسعه سلاح های شیمیایی است و می خواهد از آنها علیه اهداف ایالات متحده استفاده کند، اما اطلاعات هیچ تهدیدی قریب الوقوع نشان نمی دهد.</b>\n<blockquote><b>Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say</b></blockquote>\n🔎 تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5samx3OTFNWnRFTWNjRGlQUk5kNVNWaThQZG52b2hwejlFYVpNSUg3UnROWjVEZmgwX1hpTEMtYjk5dkhVeTBzaVo0YkNwOW9JdGxEQkdZZk83RV81SWIxejZZeFpteGdXWlNQWnc2WEhmSXgzeEcwdi1n?oc=5\">خبر اصلی، عکس و متن کامل</a>\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n<b>۸. ترامپ: آمریکا در حمله موشکی، هوایی و پهپادی به ایران حمله کرد - پیشتاز با جیک تاپر - پادکست در پادکست CNN</b>\n<blockquote><b>Trump: U.S. Struck Iran in Missile, Aerial and Drone Attack - The Lead with Jake Tapper - Podcast on CNN Podcasts</b></blockquote>\n🔎 طلا: احتمالاً مثبت ▲ | تومان: حساس به این خبر (تنش بیشتر ← فشار بر تومان)\n🗞 CNN · <a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTXV6SGl5UjVMYURDZi1mQzU0a3hTSHRXR04wOTJabk9rdHgzTllWdHlBbW1qR1o0WTY5Q3J2ZTFKWS11S3V2WmV3aTc1ZVlZVXg1S1pxdTctY3Z4b184eWdrT3dMbzE2ZjZSVGlHRFctanBxaFNUbmxxblU1XzZQa19fUGswRDNBSlZvS1dKZ3FGWlBpSWRJNHVMQ2NaTUdqWU0xV1MzVndCQQ?oc=5\">خبر اصلی، عکس و متن کامل</a>\n\n🟪 <i>پایان بخش اخبار CNN</i>",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n<i>۷ روز اخیر — پیش‌بینی بانک‌ها در ۲۰۲۶ بارها اصلاح شد؛ جهت کلی را ببین، نه عدد دقیق را.</i>\n\n👤 <b><u>Goldman Sachs</u></b>\n• قیمت طلا در سال 2027: بانک های بزرگ پس از افت 36 درصدی از اوج خود چه پیش بینی می کنند؟\n<blockquote>Gold prices in 2027: What do major banks predict after the 36% drop from its peak?</blockquote><a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOLThlbF9Ia0YwMUJzenlWRDBJeUozRkZldzVxTXVjUzhBU0V6ZmpXZjAzem1pQjNPSzV2MHlnbTNXMENvbDZsYm4zYzdFQjh3TmFOWTNPVXB1WXZrRDBZY05DSnNLaGhpdjgtUG1RZnZwUEV0S0hsUWZvSHJvWkR6eng5X1gxd0h5cWZlQ29Vem4xYWhy?oc=5\">Vietnam.vn</a> · 2027-01-02\n• در سال 2027 کجا سرمایه گذاری کنیم؟: طلا با 2.25 لک / 10 گرم، Nifty از 30000 عبور می کند و املاک و مستغلات تا 10٪ افزایش می یابد - ...\n<blockquote>Where to invest in 2027?: Gold at ₹2.25 lakh/10gm, Nifty to cross 30,000 &amp; real estate to soar up to 10% — ...</blockquote><a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQR0dvdURGc0RFUl85QzNyRjFwdHRlZ3BVYzJ1d1JSU3I1bWIzcTNoR1hHRVF0Vi1xOXJHVEtxdVZxSUhzTThSZnlaVzVBa25STmlqVHJmb3NDVFBXeFFXWmU4anV6Znp0YlBXZGNneG5JSG1pNnZsSjFneE9OVGFDZ2NSV05mTTFaYVR4blpwd1ZUY3VMVXpxVGRTblhaM2pVOXhjNDNXeVhEZEZveWxCamwzYk00SmdpZUgyeFZNT1hPYm9a0gHKAUFVX3lxTE9xUEp5Vl8yNnh5UFg0MXoxb1EwbGtaNEdQUEtJLWx6d2RNZlZLakhpRnpYN0dka3NnZXk2bjktRzNnZFZGQUkwQ2xQa0p5eHJUTzBiUmNnaWJVWjhlVVVoX0s3bFNpa1lDUjRXcnhoZmlzaGtJZ3FZSDZDVmhTOEh5SUJIeVVWSUdIWGhPT3QtRW5CanBVdmNTVmw5S2dKZlB0cEViMEt2R3FLQU9yUTYybDhqaG81aEcwbmJjMTZOTmh5TEZiM2pmdGc?oc=5\">Bhaskar English</a> · 2027-01-02\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>J.P. Morgan</u></b>\n• حملات از سر گرفته شده است. سرمایه گذار طلا به شدت نگران است.\n<blockquote>The attacks have resumed; the gold investor is deeply worried.</blockquote><a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNT3VXbFp0aXdsVXhSZ2dOQ0ZMakdhdFRhejg5VnUxZzQ5a2YyeFRERG84MTlBVHpwTjNlWTVKUkc2QTV3d0NZcWMyYW8xWU8zM2tPQjhLblhGRXpWYXQ4U3hsR3dyMlg4dHJpWXNnTWJQbVFsZVhzMWJ1aUFTS290YUZrVUM?oc=5\">Haberler.com</a> · 2027-01-02\n• افزایش قیمت طلا\n<blockquote>Gold prices gain</blockquote><a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPZXhBM1lVLThXY3kxeU1EMGN6cGtXaGJOblhfREJxUWg5ZXFaM2FjOVQ0eEVpc1ozV3RuZk9Qd1pjLUtFUVR4MVpQMUp3dTRnOC04RmM5cUp2U2xOVFUtX3lHcUdVZnBOQk01Q3A2TmFXYmNfeTdLRkp2ck5xRmV2ag?oc=5\">VnExpress International</a> · 2027-01-02",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>UBS</u></b>\n• جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟\n<blockquote>US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5\">NDTV Profit</a> · 2027-01-02\n• قیمت طلا و ارز خارجی 2.1: قیمت جهانی طلا کمی تعدیل می‌شود، دلار همچنان به افزایش خود ادامه می‌دهد\n<blockquote>Gold and foreign currency prices 2.1: World gold prices slightly adjust, USD continues to increase</blockquote><a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpwLTZLYmtyTG41am8wcTQyS1NwVlJvQ2ZJZjl1dlZUcUIzR1hFNjRxUE0tZEZCblo0NnlSQUxaRk50VU9UcURtN1VnTmdGQWZYWnYwVVN3V3FXOW1scDZ1N2ZtaVBoekxjMTVLSGVoY3RSd0FhNjJreFY5UVV5ZEQzTWU3Q0VVMmU4R2x4WnpGRUdoYlRyYW5RalNUS29VdTA5ZFcwU0s1Q3JVTVRIZjVGeDVVSms?oc=5\">Laodong.vn</a> · 2027-01-02\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Morgan Stanley</u></b>\n• جنگ ایران و آمریکا: چرا طلا در هند با افزایش قیمت‌های جهانی و تضعیف روپیه می‌تواند گران‌تر شود\n<blockquote>US-Iran War: Why Gold in India Could Become More Expensive as Global Prices Rise and the Rupee Weakens</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcmhPYkprUmZWUkVGX2VRYUdBTUpsdTlOS3lYczRJMkRFNk9pV05IeU5GY2lzZUJBaUJGRkoyRGZ3YXdiTkFNTEJJaWJTZkxyQk45ZXpTY3JRdkxGTmVuQl9JdkdudzNQZDBablc2LUdIUkRwMF83WFkwS0FVdzNMYzhhcUZJWUhMVzNsZ0JHdUhIVUk3bWMxbjFXZDBKOFJ3N2JEUnk0N2xESVVneWhvUEhHUV9KZE1UZGVsd1EySUdsZ3pzNnBja3ZaX3NvWk1Xb1N6WVdLT1NSXzdX?oc=5\">Kotak Neo</a> · 2027-01-02\n• جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟\n<blockquote>US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5\">NDTV Profit</a> · 2027-01-02",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Citi</u></b>\n• جنگ ایران و آمریکا: روپیه ضعیف، حق بیمه جنگ؟ چرا طلا در هند می تواند قیمت بیشتری داشته باشد؟\n<blockquote>US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5\">NDTV Profit</a> · 2027-01-02\n• پیش بینی سیتی گروپ و گلدمن ساکس در سال 2027 توسط فدرال رزرو با وجود حمایت 17 مقام از افزایش نرخ بهره\n<blockquote>Citigroup and Goldman Sachs Forecast 2027 Fed Rate Cuts Despite 17 Officials Backing Hikes</blockquote><a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdWJNS1M1RmZvWlVSMU5oQmI2VHNXS19vai1Dd0dNMmIwYmhia1lBWDYydHFpZ2VzajZsa0JhbVluTlhHd1o4WGFfNjMwN0NWYkQ1QjJqZmtuZ2hqbGVoWUxobE5ZOUNkOWxzaktMNWJJbDVXYzNWT1kzeU4yT25nMU9LNnZzSzZEdkJfa3ROWHdOTWhld0IwTWJITDM3VHNqRlEzWFZMbHpWeWNGdy05ZVA1Vmo1c2xvY2JTRDRMR1NKMGU4T29WMw?oc=5\">JournalArta</a> · 2027-01-01\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Bank of America</u></b>\n• قیمت طلا در سال 2027: بانک های بزرگ پس از افت 36 درصدی از اوج خود چه پیش بینی می کنند؟\n<blockquote>Gold prices in 2027: What do major banks predict after the 36% drop from its peak?</blockquote><a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOLThlbF9Ia0YwMUJzenlWRDBJeUozRkZldzVxTXVjUzhBU0V6ZmpXZjAzem1pQjNPSzV2MHlnbTNXMENvbDZsYm4zYzdFQjh3TmFOWTNPVXB1WXZrRDBZY05DSnNLaGhpdjgtUG1RZnZwUEV0S0hsUWZvSHJvWkR6eng5X1gxd0h5cWZlQ29Vem4xYWhy?oc=5\">Vietnam.vn</a> · 2027-01-02\n• UBS پس از کاهش 16 درصدی در سال 2026، طلا را به 5000 دلار تا دسامبر 2027 می بیند\n<blockquote>UBS Sees Gold at $5,000 by December 2027 After 16% 2026 Drop</blockquote><a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFBQY2oxdFNBdEdTVmJmRzhNaHRKSkctUG1oNVVHZjJPRExUZzZpcGdfaEpoSlJ4MWsxXzRnS2F3cndvYU1WMTN4SlAzcFRYdmJxdjljWFl6aURmMF9VT29lVFBMU181TExmT1VlRm8tZ25MSTVFaURlc0xTRTdmYk55OTVlRWZXc2EzQ0pwSFJZMGFacXFKYUlvSkpaYzYyRlNCU2s3bXR0b19GcGR6UUJOdExIa3FwdUIyRDNR?oc=5\">TradingView</a> · 2027-01-01\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>World Gold Council</u></b>\n• پیش بینی قیمت طلا: تقاضای بانک مرکزی و هدف 5000 دلاری\n<blockquote>Gold Price Prediction: Central Bank Demand and $5,000 Target</blockquote><a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXVvQ2dqN1pZVl9xYzNSVUgtMk9MalE0TjFWVmJvbFoyQzBxUGFadjE3bzY0enEzMkgzQTM2cGlWSU44MjNpb3Q5SzRBcHRZU09kN0FzVGNWbkxTVG9CZkVUbHY1dmZFMFliel9TLWlpYU9oLXVUTzQxZnU0b2dnYzFWTC1zbDgwNS00NTRlVVhoSTAzRTZkQlVn?oc=5\">Coinpaper</a> · 2027-01-01\n• WGC می گوید طلا در سال 2027 ممکن است 15 درصد کاهش یابد یا 20 درصد افزایش یابد\n<blockquote>Gold Could Fall 15% Or Gain 20% In 2027, Says WGC</blockquote><a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNU3FCakZma2Zyd1p6cXB0d2pfdktfSURzcmNyZzRGZG1xVzItX3duMkFfVVhqSk51bWlrMTVnSkpNY3dnUF9sY0kwLVlhdFBNdTIzX2RmRlRPRTRrbXlac20xMzVDOWhGWE5peElIRDlsZFZ6N1p2QVdONDZBOHY1YWxYVzU4ZEFHZDdpOUJzNnhJU1JC?oc=5\">BW Businessworld</a> · 2027-01-01",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Saxo – Ole Hansen</u></b>\n• طلا 37 درصد از بالاترین رکورد سقوط کرد زیرا دلار آمریکا قوی تر شد و افزایش نرخ ها بر فلزات گرانبها تاثیر گذاشت.\n<blockquote>Gold falls 37pc from record high as stronger US dollar and rising rates weigh on precious metals</blockquote><a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM0FUeWQyN3hDYW1nQmMtU3pFTXpfR2ZfTEFmdlVzTS1Jb0tucm5EZG9EaDdTNG9CWTdadk5YYW9wa0VMZG9BWlVBZi1XSHQ5VnVMOXhabTRrOWpuX2VzalpGMEh1ZXZPTTVkV212dUZSNXlWVklvU1laYmo1Q0NvQkpKZllsZDBYa0ZzNGI4T1c3RWpuMkIxMW5ZamNVbWJLUjZsaVJ5U0NFa0Z4OEQxb1MtQjJYNS05a1dHVUYydElnSTZTSTE0ZThjMXhISnJxeDM2TndoQTF6VmQ1bFgxRC1pUXNqbnRSc1ctOC1qdDBQeFVGb1Vn?oc=5\">Irish Independent</a> · 2027-01-02\n• نفت در سال 2026 در میان بحران تنگه هرمز به عنوان برترین سودآور ظاهر می شود. طلا نسبت به پیک نزدیک به 37 درصد کاهش یافت\n<blockquote>Oil Emerges as Top Gainer in 2026 Amidst Strait of Hormuz Crisis; Gold Declines Nearly 37% from Peak</blockquote><a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0NUQTRnYkdGYmhMMnBBR0JuZnIzWW40dkRBTmszWkZZQkFVRTYzVk1fdElMWXpxVHNMWVRNQ0QxZW9nTXZvOHE2WlJWWmxFYzdSX1pGVjFYbW1xc3lEcEdITzJ0NVdZY2pGcGRQWTdrajg5MjFBMERXdHRLNEppM3NLbERSVnZiaHBfLUM2aVk3c2lYdzk4?oc=5\">صحيفة مال</a> · 2027-01-01\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Ray Dalio</u></b>\n• دالیوس 60 میلیون دلار به بچه های سی تی کمک می کند. در اینجا نحوه مطالبه سهم آورده شده است\n<blockquote>Dalios donate $60 million to CT kids. Here’s how to claim your share</blockquote><a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQZHZGc3FKWU5iVkRKSHVON0JNSlpndXFNb01IWkpDdElYMERoNEYwTUJlbWdWNGxUQk5TQ0RsWmw4UnhmbkpWbDdIelJuNDBXMmlyQi1Ld1NHSlpEM1Z6WW1feXFNMnZ4VDRLWTZjOC1SbnhWWnpsZWlhTG9BWmlZZDJPMURDOVNZRzNjbHo3WUk3UENtTTd2TFh6Y2xOb3N6Nm1r?oc=5\">Hartford Courant</a> · 2027-01-02\n• ری دالیو هشدار می‌دهد که هوش مصنوعی ممکن است به گونه‌ای جدید قدرتمندتر و باهوش‌تر تبدیل شود\n<blockquote>Ray Dalio Warns AI May Become a More Powerful and Intelligent New Species</blockquote><a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPRnMteXY3VU1TN3R5Rl9zWWRZOGQyaGF2RndFcERhekU1Q3Z2d1VBSzlYVV9JYm42ZV9uZmQ2TnVwcFZueUpKUEJjYzlBc0lXaXVPVzBlczY1OTQ3dDljZGNFNFY4a3Q1NEJxSXQxRFc0UTdONmhKZ3NjMEdGaHZ5YmxFWkxvOXJJZ09SQXlwbjc5b0VrbEZkVkh2empJb2M?oc=5\">gadget.qoo10.co.id</a> · 2027-01-02\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Mohamed El-Erian</u></b>\n• هشدار اقتصاددانان درباره خطر رکود جهانی در بحبوحه تشدید درگیری ایران، آمریکا و اسرائیل\n<blockquote>Economists Warn of Global Recession Risk Amidst Escalating Iran-US/Israel Conflict</blockquote><a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT0gtY1dJMzVrZ2h4RnhaUWI1VEF1Qm9GYzl6d2ZBZ090VkFsZ2hiZzZBelp5MVZLRG5QNTJSOTZMcUN1N05DNWFGWjQwWkY5bnVra2JXRkJuVER6Y3paUU9kY0dFOTBTS19CYWpfYmRBSzN2SVV5dk5MY21NaUlESmthWHVpLUd6TWpxb3BOWDNiMlROS1UycU5kZDJfR0w0QndwcVktc3J2MHJPNUZ0X0RjS3hpM3AzVW1wdFB4TFhmWTVEZ2ZwYzBHVVJZY3R1TDhmVHJR?oc=5\">Ratopati</a> · 2027-01-02\n• اکونومیست هشدار داد که اعتصابات جدید می تواند اقتصاد جهانی را به سمت رکود سوق دهد\n<blockquote>Economist warns fresh strikes could push global economy into recession</blockquote><a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakFoNHk4V3FwUFJHNU1FQzRPNVl2NnFTUExWSF9xWUpOX2hFN0hzSWFkZVg5WGt0aC00cHFXdzgyRHF4Q3o5cTJSQzhxR0xzTnltZ2RKU0JENTl4bmZFTDRYeVZTTjlmV0xSMUtWblBfSEVmWlhMSWpocXlZNjRwX1l4RzZQSGFrTUlxUjhMZW9Rc2EtUnhrTTBib3YzU2tYR2JYeW8yeFE?oc=5\">Hiru News</a> · 2027-01-02",
+   "🟫🟫🟫🟫🟫🟫🟫🟫🟫\n🧠 <b><u>بخش ۸ از ۸: دیدگاه تحلیلگران</u></b>  <i>(ادامه)</i>\n🟫🟫🟫🟫🟫🟫🟫🟫🟫\n\n👤 <b><u>Nouriel Roubini</u></b>\n• آیا هوش مصنوعی کارل مارکس را تأیید می کند؟\n<blockquote>Will AI vindicate Karl Marx?</blockquote><a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUkhEX1BuaUl6VHpsWnNESFhuQlkwaVFFM1BFUVRoamM2djlzTGhmTHdWa2VqMmpyV0ZPNzBBT1NKbFFVSWIxU2duME5GQ3RQWC1ySVFid2lzcVdDZWEyNXNLVGdWcXNhN0ZRZnJxVEF1em9pRG9Gdkstc0hRb1ZPOWZneDd1ZWhFZUtEVS1jZWg4cUNuM3c2UmRNY2Jwbmhzd1lJMjdRZy1mVVVzbWREeXgyaWh5c1g0OThOVHlmR3dCQ2tCanhCV3Z3dHk0ODlrVGstTHlKWTDSAd4BQVVfeXFMTnVuMFBLN25xeV9mRnJibTRCbUZKZXNtUzZIaHRnQXNlaDNlT0JvbDlDSVpZc2dtYlpwYThVbVJWVjdVSDJzSm1LZjhrVGRqQ3NySzZOR3M3cThOaXpmY0pwV0VzcEpua29xMjhqN2FWRG9JU0ptM1EyZjhla1YxbENIdVF2SHZ1UTBpYUtLR2wzbkdJemJTeUtXc3BnYWt0OTJXdG9qNF9RdkFKZzNSUER6MmltT0ktRE9wLXFRcGtyUHB4Z015UFFfMml6RHJxOUtfYnpqSVMzUW12NmNR?oc=5\">Livemint</a> · 2026-12-31\n• بیت کوین در سال جاری ۷۳ بار به طور عمومی «مرده» اعلام شد، یعنی بیش از دو برابر سال گذشته\n<blockquote>Bitcoin publicly declared “dead” 73 times this year, more than twice as often as last year</blockquote><a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY1VjbWVlZ0Qyc0RIaXN6TFgza0Y0Nmg5WG10RTdYNXkxX3F6VVpYME11a25Fb2l2OVA2SV9MQ1VucEJaekYwYmZHZlh0MWdqakp1RTBtWUdfd1gtVzFCc1hSeWR6YlNNYWp6UVZUUHphX0dhSTFiUHBKbC1JUzktaXJrcGpOOXprTHpnV1EySnRQOHVLMEFRMXJZM2RSVnU3V1hUU2d6UTZhWDhSRUVmOFdWbHFkbjlBUDlqWllSR1E5a2ktVzlncEdkUG5yd2I2SEowa3BNWDdUNTZ3dlE?oc=5\">WEEX</a> · 2026-12-31\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Kenneth Rogoff</u></b>\n• تلفات بحران املاک و مستغلات چین، توسط صاحبان خانه در زمین بیان شده است\n<blockquote>The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground</blockquote><a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkUtMnd4aFdHWlFmbFJaemxFcjBNSzJOQ29xcVB1eWxMVUdaaDh6a1pOMGlrY05QNWxvcmRKNlZ2QXJhbmJtLXRhLXlWa29SQ1RhY2Izb1FUTFA4NmQyWENFYWtFLUJpbWg4NWJZQ3hzM2k3bEFIcnlCTERCMjFTa2FLY0s4NF9mald1dkoxQWFPeGJ6aVdfaklMRUZWZlBVaFp5T2h1OUFCOHktZjNJQQ?oc=5\">WSJ</a> · 2027-01-01\n• با ناشر ما در استقبال از سال جدید با قطعنامه های قطب شمال همراه باشید\n<blockquote>Join our publisher in welcoming a new year with Arctic resolutions</blockquote><a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnE5THRjVDVzQ0hSUXZxTVBlV3VPLWEwXzhQaWRRSmVrSXV5bUhpOTlkMnc1RzRMTlU1Ny01WldRZjFlbllianJJODVCOVVadVNyVkZfT3VraHJERXJyYTdzR0pFVVpPVEg2VG9vQnljTFl4NDlYcG14cUdtdVNyZnVCZ05fa2FXTHBwZTdNVnFRMEpaLUxHQ2drOA?oc=5\">Arctic Today</a> · 2026-12-29\n┄┄┄┄┄┄┄┄┄┄┄┄┄┄\n👤 <b><u>Larry Summers</u></b>\n• وزارت دادگستری کلینتون‌ها را در پرونده‌های اپشتاین هدف قرار داد تا از 2 خویشاوند ترامپ محافظت کند\n<blockquote>DOJ targeted Clintons in Epstein files to 'protect' 2 Trump relatives: spox</blockquote><a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1GOV9HR3E4VjNRelg5S1Q5aGVpUldjTmdUOEhGT3ZfQXNKajdRV0QzbThVaFJOa3RrbmE5b1VrLU94VjR3Z2xwUm5PYnEzN3p0UWthZUI0bjR5eWFHNzdMdHhJQi01MGxpOFE?oc=5\">Alternet</a> · 2027-01-01\n• شمارش معکوس کرایسلر: معامله فیات تا آخر هفته مورد نیاز است\n<blockquote>Chrysler countdown: Fiat deal needed by weekend</blockquote><a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPblNSRWtWSmhSOXloZjgzcURqaHRRSmh0TV9fZzJEMmE0XzctQi13Vnl4dFFsSlYtWnB0Q0VzWllfcU9PclAxcUNsZ2ZvcWRBMVF5UV9USXB1cDRVVWgzZjY2Zjc1aEZOUjFZUGp3V1NYMTRiTUFSWkoweTMxNEJ6bnNCb0w5MTUweDZCaEh4WHFFeGl5NDJDekx3YWc?oc=5\">Gasgoo</a> · 2027-01-01\n\n🟫 <i>پایان بخش دیدگاه تحلیلگران</i>",
+   "━━━━━━━━━━━━━━\n✅ <b>پایان گزارش نوبت ۱ ظهر</b>\n<i>این تحلیل صرفاً جهت اطلاع است و توصیهٔ مالی برای خرید یا فروش نیست.</i>"
+  ]
+ }
+}
